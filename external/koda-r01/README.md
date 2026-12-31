@@ -144,10 +144,12 @@ quantisation, and the cause of the missing label has not been established.
 * The gold labels are the author's. There was no independent human annotation and no check for
   overlap with the models' training data. The author describes the set as small and template-based
   and does not present it as a measure of general model quality.
-* The primary score mixes two things: whether the model decided correctly and whether it stopped
-  after the label. Four of the six models fail on the second, which is why they score 0 or 1. Base
-  models asked to follow an instruction without examples often do not stop; the main benchmark
-  avoids this with few-shot prompts and stop strings.
+* The primary score mixes two things: whether the model decided correctly, and whether it kept to
+  the output format and ended where it should (one label, nothing before or after it). Four of the
+  six models fail on the second, which is why they score 0 or 1. Ministral, Granite and, on most
+  items, Gemma do not end the answer after the label; Qwen3.5 stops by itself on 22 items but writes
+  a reasoning block before the label. Base models asked to follow an instruction without examples
+  often behave this way; the main benchmark avoids it with few-shot prompts and stop strings.
 * One greedy run per model, with a fixed budget of 256 new tokens.
 * This is not a ranking of the six models, and it is not endorsed by TÜBİTAK BİLGEM or by any of
   the model publishers.

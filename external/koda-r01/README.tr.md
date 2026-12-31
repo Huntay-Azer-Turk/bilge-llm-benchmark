@@ -137,10 +137,13 @@ nedeni de belirlenmiş değil.
 * Doğru etiketler set sahibine ait. Bağımsız insan etiketlemesi yapılmadı, modellerin eğitim
   verisiyle örtüşme de denetlenmedi. Set sahibi seti küçük ve şablonlu olarak tanımlıyor ve genel
   model kalitesinin ölçüsü olarak sunmuyor.
-* Birincil puan iki şeyi birlikte ölçüyor: model doğru karar verdi mi ve etiketten sonra durdu mu.
-  Altı modelin dördü ikincisinde takılıyor; 0 ya da 1 almaları bundan. Örnek verilmeden bir
-  talimata uyması istenen temel modeller çoğu zaman durmaz; ana karşılaştırma bunu az örnekli
-  istemlerle ve durdurma dizileriyle önlüyor.
+* Birincil puan iki şeyi birlikte ölçüyor: model doğru karar verdi mi, ve çıktı biçimine ve bitiş
+  koşuluna uydu mu (tek etiket; öncesinde ve sonrasında hiçbir şey yok). Altı modelin dördü
+  ikincisinde takılıyor; 0 ya da 1 almaları bundan. Ministral, Granite ve maddelerin çoğunda Gemma
+  yanıtı etiketten sonra bitirmiyor; Qwen3.5 ise 22 maddede kendiliğinden duruyor ama etiketten
+  önce bir düşünme bölümü yazıyor. Örnek verilmeden bir talimata uyması istenen temel modeller
+  çoğu zaman böyle davranır; ana karşılaştırma bunu az örnekli istemlerle ve durdurma dizileriyle
+  önlüyor.
 * Her model için tek açgözlü koşu; yeni token bütçesi 256 ile sabit.
 * Bu, altı modelin bir sıralaması değildir; TÜBİTAK BİLGEM ya da model yayıncılarından herhangi
   biri tarafından onaylanmış bir çalışma da değildir.
