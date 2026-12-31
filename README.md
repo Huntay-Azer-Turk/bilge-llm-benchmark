@@ -143,6 +143,7 @@ results/<model>/       per-item JSONL + summaries; results/lm_eval/<model>/ (sco
                        results/summary.json is the single source for the report
 logs/                  gpu_telemetry.csv (run logs are written here but not kept in the repository)
 external/koda-r01/     scores on a third-party Turkish evidence-labelling set (the items are not included)
+figures/               summary cards used in the write-ups, in Turkish (tr/) and English (en/)
 NOTICE.md              third-party data and model licences
 ```
 
