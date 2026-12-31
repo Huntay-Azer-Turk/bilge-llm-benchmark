@@ -1,0 +1,4369 @@
+{
+  "results": {
+    "global_mmlu_full_tr_abstract_algebra": {
+      "name": "global_mmlu_full_tr_abstract_algebra",
+      "alias": "global_mmlu_full_tr_abstract_algebra",
+      "sample_len": 100,
+      "acc,none": 0.44,
+      "acc_stderr,none": 0.049888765156985884
+    },
+    "global_mmlu_full_tr_anatomy": {
+      "name": "global_mmlu_full_tr_anatomy",
+      "alias": "global_mmlu_full_tr_anatomy",
+      "sample_len": 135,
+      "acc,none": 0.5333333333333333,
+      "acc_stderr,none": 0.043097329010363616
+    },
+    "global_mmlu_full_tr_astronomy": {
+      "name": "global_mmlu_full_tr_astronomy",
+      "alias": "global_mmlu_full_tr_astronomy",
+      "sample_len": 152,
+      "acc,none": 0.7236842105263158,
+      "acc_stderr,none": 0.03639057569952929
+    },
+    "global_mmlu_full_tr_college_biology": {
+      "name": "global_mmlu_full_tr_college_biology",
+      "alias": "global_mmlu_full_tr_college_biology",
+      "sample_len": 144,
+      "acc,none": 0.6875,
+      "acc_stderr,none": 0.038760854559127644
+    },
+    "global_mmlu_full_tr_college_chemistry": {
+      "name": "global_mmlu_full_tr_college_chemistry",
+      "alias": "global_mmlu_full_tr_college_chemistry",
+      "sample_len": 100,
+      "acc,none": 0.5,
+      "acc_stderr,none": 0.050251890762960605
+    },
+    "global_mmlu_full_tr_college_computer_science": {
+      "name": "global_mmlu_full_tr_college_computer_science",
+      "alias": "global_mmlu_full_tr_college_computer_science",
+      "sample_len": 100,
+      "acc,none": 0.55,
+      "acc_stderr,none": 0.05
+    },
+    "global_mmlu_full_tr_college_mathematics": {
+      "name": "global_mmlu_full_tr_college_mathematics",
+      "alias": "global_mmlu_full_tr_college_mathematics",
+      "sample_len": 100,
+      "acc,none": 0.44,
+      "acc_stderr,none": 0.049888765156985884
+    },
+    "global_mmlu_full_tr_college_physics": {
+      "name": "global_mmlu_full_tr_college_physics",
+      "alias": "global_mmlu_full_tr_college_physics",
+      "sample_len": 102,
+      "acc,none": 0.4215686274509804,
+      "acc_stderr,none": 0.04913595201274502
+    },
+    "global_mmlu_full_tr_computer_security": {
+      "name": "global_mmlu_full_tr_computer_security",
+      "alias": "global_mmlu_full_tr_computer_security",
+      "sample_len": 100,
+      "acc,none": 0.61,
+      "acc_stderr,none": 0.04902071300001973
+    },
+    "global_mmlu_full_tr_conceptual_physics": {
+      "name": "global_mmlu_full_tr_conceptual_physics",
+      "alias": "global_mmlu_full_tr_conceptual_physics",
+      "sample_len": 235,
+      "acc,none": 0.6170212765957447,
+      "acc_stderr,none": 0.03177821250236923
+    },
+    "global_mmlu_full_tr_electrical_engineering": {
+      "name": "global_mmlu_full_tr_electrical_engineering",
+      "alias": "global_mmlu_full_tr_electrical_engineering",
+      "sample_len": 145,
+      "acc,none": 0.696551724137931,
+      "acc_stderr,none": 0.03831226048850335
+    },
+    "global_mmlu_full_tr_elementary_mathematics": {
+      "name": "global_mmlu_full_tr_elementary_mathematics",
+      "alias": "global_mmlu_full_tr_elementary_mathematics",
+      "sample_len": 378,
+      "acc,none": 0.6084656084656085,
+      "acc_stderr,none": 0.025138091388851137
+    },
+    "global_mmlu_full_tr_high_school_biology": {
+      "name": "global_mmlu_full_tr_high_school_biology",
+      "alias": "global_mmlu_full_tr_high_school_biology",
+      "sample_len": 310,
+      "acc,none": 0.7870967741935484,
+      "acc_stderr,none": 0.023287665127268594
+    },
+    "global_mmlu_full_tr_high_school_chemistry": {
+      "name": "global_mmlu_full_tr_high_school_chemistry",
+      "alias": "global_mmlu_full_tr_high_school_chemistry",
+      "sample_len": 203,
+      "acc,none": 0.645320197044335,
+      "acc_stderr,none": 0.03366124489051447
+    },
+    "global_mmlu_full_tr_high_school_computer_science": {
+      "name": "global_mmlu_full_tr_high_school_computer_science",
+      "alias": "global_mmlu_full_tr_high_school_computer_science",
+      "sample_len": 100,
+      "acc,none": 0.82,
+      "acc_stderr,none": 0.03861229196653691
+    },
+    "global_mmlu_full_tr_high_school_mathematics": {
+      "name": "global_mmlu_full_tr_high_school_mathematics",
+      "alias": "global_mmlu_full_tr_high_school_mathematics",
+      "sample_len": 270,
+      "acc,none": 0.48518518518518516,
+      "acc_stderr,none": 0.030472153249328608
+    },
+    "global_mmlu_full_tr_high_school_physics": {
+      "name": "global_mmlu_full_tr_high_school_physics",
+      "alias": "global_mmlu_full_tr_high_school_physics",
+      "sample_len": 151,
+      "acc,none": 0.4900662251655629,
+      "acc_stderr,none": 0.040816771072484305
+    },
+    "global_mmlu_full_tr_high_school_statistics": {
+      "name": "global_mmlu_full_tr_high_school_statistics",
+      "alias": "global_mmlu_full_tr_high_school_statistics",
+      "sample_len": 216,
+      "acc,none": 0.5648148148148148,
+      "acc_stderr,none": 0.033812000056435254
+    },
+    "global_mmlu_full_tr_machine_learning": {
+      "name": "global_mmlu_full_tr_machine_learning",
+      "alias": "global_mmlu_full_tr_machine_learning",
+      "sample_len": 112,
+      "acc,none": 0.42857142857142855,
+      "acc_stderr,none": 0.04697113923010208
+    },
+    "global_mmlu_full_tr_business_ethics": {
+      "name": "global_mmlu_full_tr_business_ethics",
+      "alias": "global_mmlu_full_tr_business_ethics",
+      "sample_len": 100,
+      "acc,none": 0.61,
+      "acc_stderr,none": 0.04902071300001973
+    },
+    "global_mmlu_full_tr_clinical_knowledge": {
+      "name": "global_mmlu_full_tr_clinical_knowledge",
+      "alias": "global_mmlu_full_tr_clinical_knowledge",
+      "sample_len": 265,
+      "acc,none": 0.690566037735849,
+      "acc_stderr,none": 0.028450154794118682
+    },
+    "global_mmlu_full_tr_college_medicine": {
+      "name": "global_mmlu_full_tr_college_medicine",
+      "alias": "global_mmlu_full_tr_college_medicine",
+      "sample_len": 173,
+      "acc,none": 0.6994219653179191,
+      "acc_stderr,none": 0.03496101481191176
+    },
+    "global_mmlu_full_tr_global_facts": {
+      "name": "global_mmlu_full_tr_global_facts",
+      "alias": "global_mmlu_full_tr_global_facts",
+      "sample_len": 100,
+      "acc,none": 0.3,
+      "acc_stderr,none": 0.04605661864718382
+    },
+    "global_mmlu_full_tr_human_aging": {
+      "name": "global_mmlu_full_tr_human_aging",
+      "alias": "global_mmlu_full_tr_human_aging",
+      "sample_len": 223,
+      "acc,none": 0.57847533632287,
+      "acc_stderr,none": 0.033141902221106585
+    },
+    "global_mmlu_full_tr_management": {
+      "name": "global_mmlu_full_tr_management",
+      "alias": "global_mmlu_full_tr_management",
+      "sample_len": 103,
+      "acc,none": 0.5825242718446602,
+      "acc_stderr,none": 0.04882840548212234
+    },
+    "global_mmlu_full_tr_marketing": {
+      "name": "global_mmlu_full_tr_marketing",
+      "alias": "global_mmlu_full_tr_marketing",
+      "sample_len": 234,
+      "acc,none": 0.8376068376068376,
+      "acc_stderr,none": 0.024161618127987734
+    },
+    "global_mmlu_full_tr_medical_genetics": {
+      "name": "global_mmlu_full_tr_medical_genetics",
+      "alias": "global_mmlu_full_tr_medical_genetics",
+      "sample_len": 100,
+      "acc,none": 0.73,
+      "acc_stderr,none": 0.04461960433384737
+    },
+    "global_mmlu_full_tr_miscellaneous": {
+      "name": "global_mmlu_full_tr_miscellaneous",
+      "alias": "global_mmlu_full_tr_miscellaneous",
+      "sample_len": 783,
+      "acc,none": 0.6360153256704981,
+      "acc_stderr,none": 0.01720568480903216
+    },
+    "global_mmlu_full_tr_nutrition": {
+      "name": "global_mmlu_full_tr_nutrition",
+      "alias": "global_mmlu_full_tr_nutrition",
+      "sample_len": 306,
+      "acc,none": 0.6830065359477124,
+      "acc_stderr,none": 0.02664327847450882
+    },
+    "global_mmlu_full_tr_professional_accounting": {
+      "name": "global_mmlu_full_tr_professional_accounting",
+      "alias": "global_mmlu_full_tr_professional_accounting",
+      "sample_len": 282,
+      "acc,none": 0.39361702127659576,
+      "acc_stderr,none": 0.029144544781596126
+    },
+    "global_mmlu_full_tr_professional_medicine": {
+      "name": "global_mmlu_full_tr_professional_medicine",
+      "alias": "global_mmlu_full_tr_professional_medicine",
+      "sample_len": 272,
+      "acc,none": 0.6727941176470589,
+      "acc_stderr,none": 0.028501452860396626
+    },
+    "global_mmlu_full_tr_virology": {
+      "name": "global_mmlu_full_tr_virology",
+      "alias": "global_mmlu_full_tr_virology",
+      "sample_len": 166,
+      "acc,none": 0.45180722891566266,
+      "acc_stderr,none": 0.0387437155658795
+    },
+    "global_mmlu_full_tr_econometrics": {
+      "name": "global_mmlu_full_tr_econometrics",
+      "alias": "global_mmlu_full_tr_econometrics",
+      "sample_len": 114,
+      "acc,none": 0.4824561403508772,
+      "acc_stderr,none": 0.04700708033551044
+    },
+    "global_mmlu_full_tr_high_school_geography": {
+      "name": "global_mmlu_full_tr_high_school_geography",
+      "alias": "global_mmlu_full_tr_high_school_geography",
+      "sample_len": 198,
+      "acc,none": 0.6414141414141414,
+      "acc_stderr,none": 0.034169036403915276
+    },
+    "global_mmlu_full_tr_high_school_government_and_politics": {
+      "name": "global_mmlu_full_tr_high_school_government_and_politics",
+      "alias": "global_mmlu_full_tr_high_school_government_and_politics",
+      "sample_len": 193,
+      "acc,none": 0.5699481865284974,
+      "acc_stderr,none": 0.03572954333144807
+    },
+    "global_mmlu_full_tr_high_school_macroeconomics": {
+      "name": "global_mmlu_full_tr_high_school_macroeconomics",
+      "alias": "global_mmlu_full_tr_high_school_macroeconomics",
+      "sample_len": 390,
+      "acc,none": 0.6256410256410256,
+      "acc_stderr,none": 0.024537591572830485
+    },
+    "global_mmlu_full_tr_high_school_microeconomics": {
+      "name": "global_mmlu_full_tr_high_school_microeconomics",
+      "alias": "global_mmlu_full_tr_high_school_microeconomics",
+      "sample_len": 238,
+      "acc,none": 0.7226890756302521,
+      "acc_stderr,none": 0.029079374539480007
+    },
+    "global_mmlu_full_tr_high_school_psychology": {
+      "name": "global_mmlu_full_tr_high_school_psychology",
+      "alias": "global_mmlu_full_tr_high_school_psychology",
+      "sample_len": 545,
+      "acc,none": 0.7247706422018348,
+      "acc_stderr,none": 0.01914909374315518
+    },
+    "global_mmlu_full_tr_human_sexuality": {
+      "name": "global_mmlu_full_tr_human_sexuality",
+      "alias": "global_mmlu_full_tr_human_sexuality",
+      "sample_len": 131,
+      "acc,none": 0.6259541984732825,
+      "acc_stderr,none": 0.04243869242230518
+    },
+    "global_mmlu_full_tr_professional_psychology": {
+      "name": "global_mmlu_full_tr_professional_psychology",
+      "alias": "global_mmlu_full_tr_professional_psychology",
+      "sample_len": 612,
+      "acc,none": 0.545751633986928,
+      "acc_stderr,none": 0.020142974553795136
+    },
+    "global_mmlu_full_tr_public_relations": {
+      "name": "global_mmlu_full_tr_public_relations",
+      "alias": "global_mmlu_full_tr_public_relations",
+      "sample_len": 110,
+      "acc,none": 0.5272727272727272,
+      "acc_stderr,none": 0.04782001791380065
+    },
+    "global_mmlu_full_tr_security_studies": {
+      "name": "global_mmlu_full_tr_security_studies",
+      "alias": "global_mmlu_full_tr_security_studies",
+      "sample_len": 245,
+      "acc,none": 0.6530612244897959,
+      "acc_stderr,none": 0.03047252602672653
+    },
+    "global_mmlu_full_tr_sociology": {
+      "name": "global_mmlu_full_tr_sociology",
+      "alias": "global_mmlu_full_tr_sociology",
+      "sample_len": 201,
+      "acc,none": 0.736318407960199,
+      "acc_stderr,none": 0.03115715086935557
+    },
+    "global_mmlu_full_tr_us_foreign_policy": {
+      "name": "global_mmlu_full_tr_us_foreign_policy",
+      "alias": "global_mmlu_full_tr_us_foreign_policy",
+      "sample_len": 100,
+      "acc,none": 0.75,
+      "acc_stderr,none": 0.04351941398892446
+    },
+    "global_mmlu_full_tr_formal_logic": {
+      "name": "global_mmlu_full_tr_formal_logic",
+      "alias": "global_mmlu_full_tr_formal_logic",
+      "sample_len": 126,
+      "acc,none": 0.5,
+      "acc_stderr,none": 0.04472135954999579
+    },
+    "global_mmlu_full_tr_high_school_european_history": {
+      "name": "global_mmlu_full_tr_high_school_european_history",
+      "alias": "global_mmlu_full_tr_high_school_european_history",
+      "sample_len": 165,
+      "acc,none": 0.7090909090909091,
+      "acc_stderr,none": 0.03546563019624338
+    },
+    "global_mmlu_full_tr_high_school_us_history": {
+      "name": "global_mmlu_full_tr_high_school_us_history",
+      "alias": "global_mmlu_full_tr_high_school_us_history",
+      "sample_len": 204,
+      "acc,none": 0.7254901960784313,
+      "acc_stderr,none": 0.03132179803083291
+    },
+    "global_mmlu_full_tr_high_school_world_history": {
+      "name": "global_mmlu_full_tr_high_school_world_history",
+      "alias": "global_mmlu_full_tr_high_school_world_history",
+      "sample_len": 237,
+      "acc,none": 0.7383966244725738,
+      "acc_stderr,none": 0.028609516716994906
+    },
+    "global_mmlu_full_tr_international_law": {
+      "name": "global_mmlu_full_tr_international_law",
+      "alias": "global_mmlu_full_tr_international_law",
+      "sample_len": 121,
+      "acc,none": 0.6942148760330579,
+      "acc_stderr,none": 0.04205953933884123
+    },
+    "global_mmlu_full_tr_jurisprudence": {
+      "name": "global_mmlu_full_tr_jurisprudence",
+      "alias": "global_mmlu_full_tr_jurisprudence",
+      "sample_len": 108,
+      "acc,none": 0.6388888888888888,
+      "acc_stderr,none": 0.0464345460890627
+    },
+    "global_mmlu_full_tr_logical_fallacies": {
+      "name": "global_mmlu_full_tr_logical_fallacies",
+      "alias": "global_mmlu_full_tr_logical_fallacies",
+      "sample_len": 163,
+      "acc,none": 0.50920245398773,
+      "acc_stderr,none": 0.03927705600787439
+    },
+    "global_mmlu_full_tr_moral_disputes": {
+      "name": "global_mmlu_full_tr_moral_disputes",
+      "alias": "global_mmlu_full_tr_moral_disputes",
+      "sample_len": 346,
+      "acc,none": 0.5751445086705202,
+      "acc_stderr,none": 0.0266133508402617
+    },
+    "global_mmlu_full_tr_moral_scenarios": {
+      "name": "global_mmlu_full_tr_moral_scenarios",
+      "alias": "global_mmlu_full_tr_moral_scenarios",
+      "sample_len": 895,
+      "acc,none": 0.27039106145251396,
+      "acc_stderr,none": 0.014854993938010158
+    },
+    "global_mmlu_full_tr_philosophy": {
+      "name": "global_mmlu_full_tr_philosophy",
+      "alias": "global_mmlu_full_tr_philosophy",
+      "sample_len": 311,
+      "acc,none": 0.6109324758842444,
+      "acc_stderr,none": 0.02769033753648534
+    },
+    "global_mmlu_full_tr_prehistory": {
+      "name": "global_mmlu_full_tr_prehistory",
+      "alias": "global_mmlu_full_tr_prehistory",
+      "sample_len": 324,
+      "acc,none": 0.5895061728395061,
+      "acc_stderr,none": 0.027371350925124785
+    },
+    "global_mmlu_full_tr_professional_law": {
+      "name": "global_mmlu_full_tr_professional_law",
+      "alias": "global_mmlu_full_tr_professional_law",
+      "sample_len": 1534,
+      "acc,none": 0.39765319426336376,
+      "acc_stderr,none": 0.012499840347460737
+    },
+    "global_mmlu_full_tr_world_religions": {
+      "name": "global_mmlu_full_tr_world_religions",
+      "alias": "global_mmlu_full_tr_world_religions",
+      "sample_len": 171,
+      "acc,none": 0.6900584795321637,
+      "acc_stderr,none": 0.03546976959393168
+    },
+    "global_mmlu_full_tr_stem": {
+      "alias": "global_mmlu_full_tr_stem",
+      "name": "global_mmlu_full_tr_stem",
+      "sample_len": 3153,
+      "acc,none": 0.5981604820805582,
+      "acc_stderr,none": 0.008522518616169114,
+      "sample_count": {
+        "acc,none": 3153
+      }
+    },
+    "global_mmlu_full_tr_other": {
+      "alias": "global_mmlu_full_tr_other",
+      "name": "global_mmlu_full_tr_other",
+      "sample_len": 3107,
+      "acc,none": 0.6208561313163824,
+      "acc_stderr,none": 0.008438740023201647,
+      "sample_count": {
+        "acc,none": 3107
+      }
+    },
+    "global_mmlu_full_tr_social_sciences": {
+      "alias": "global_mmlu_full_tr_social_sciences",
+      "name": "global_mmlu_full_tr_social_sciences",
+      "sample_len": 3077,
+      "acc,none": 0.6369840753981151,
+      "acc_stderr,none": 0.008566921348133857,
+      "sample_count": {
+        "acc,none": 3077
+      }
+    },
+    "global_mmlu_full_tr_humanities": {
+      "alias": "global_mmlu_full_tr_humanities",
+      "name": "global_mmlu_full_tr_humanities",
+      "sample_len": 4705,
+      "acc,none": 0.4865037194473964,
+      "acc_stderr,none": 0.006931750456184271,
+      "sample_count": {
+        "acc,none": 4705
+      }
+    },
+    "global_mmlu_full_tr": {
+      "alias": "global_mmlu_full_tr",
+      "name": "global_mmlu_full_tr",
+      "sample_len": 14042,
+      "acc,none": 0.5742771684945165,
+      "acc_stderr,none": 0.004008358435156259,
+      "sample_count": {
+        "acc,none": 14042
+      }
+    }
+  },
+  "groups": {
+    "global_mmlu_full_tr_stem": {
+      "alias": "global_mmlu_full_tr_stem",
+      "name": "global_mmlu_full_tr_stem",
+      "sample_len": 3153,
+      "acc,none": 0.5981604820805582,
+      "acc_stderr,none": 0.008522518616169114,
+      "sample_count": {
+        "acc,none": 3153
+      }
+    },
+    "global_mmlu_full_tr_other": {
+      "alias": "global_mmlu_full_tr_other",
+      "name": "global_mmlu_full_tr_other",
+      "sample_len": 3107,
+      "acc,none": 0.6208561313163824,
+      "acc_stderr,none": 0.008438740023201647,
+      "sample_count": {
+        "acc,none": 3107
+      }
+    },
+    "global_mmlu_full_tr_social_sciences": {
+      "alias": "global_mmlu_full_tr_social_sciences",
+      "name": "global_mmlu_full_tr_social_sciences",
+      "sample_len": 3077,
+      "acc,none": 0.6369840753981151,
+      "acc_stderr,none": 0.008566921348133857,
+      "sample_count": {
+        "acc,none": 3077
+      }
+    },
+    "global_mmlu_full_tr_humanities": {
+      "alias": "global_mmlu_full_tr_humanities",
+      "name": "global_mmlu_full_tr_humanities",
+      "sample_len": 4705,
+      "acc,none": 0.4865037194473964,
+      "acc_stderr,none": 0.006931750456184271,
+      "sample_count": {
+        "acc,none": 4705
+      }
+    },
+    "global_mmlu_full_tr": {
+      "alias": "global_mmlu_full_tr",
+      "name": "global_mmlu_full_tr",
+      "sample_len": 14042,
+      "acc,none": 0.5742771684945165,
+      "acc_stderr,none": 0.004008358435156259,
+      "sample_count": {
+        "acc,none": 14042
+      }
+    }
+  },
+  "group_subtasks": {
+    "global_mmlu_full_tr": [
+      "global_mmlu_full_tr_stem",
+      "global_mmlu_full_tr_other",
+      "global_mmlu_full_tr_social_sciences",
+      "global_mmlu_full_tr_humanities"
+    ],
+    "global_mmlu_full_tr_stem": [
+      "global_mmlu_full_tr_abstract_algebra",
+      "global_mmlu_full_tr_anatomy",
+      "global_mmlu_full_tr_astronomy",
+      "global_mmlu_full_tr_college_biology",
+      "global_mmlu_full_tr_college_chemistry",
+      "global_mmlu_full_tr_college_computer_science",
+      "global_mmlu_full_tr_college_mathematics",
+      "global_mmlu_full_tr_college_physics",
+      "global_mmlu_full_tr_computer_security",
+      "global_mmlu_full_tr_conceptual_physics",
+      "global_mmlu_full_tr_electrical_engineering",
+      "global_mmlu_full_tr_elementary_mathematics",
+      "global_mmlu_full_tr_high_school_biology",
+      "global_mmlu_full_tr_high_school_chemistry",
+      "global_mmlu_full_tr_high_school_computer_science",
+      "global_mmlu_full_tr_high_school_mathematics",
+      "global_mmlu_full_tr_high_school_physics",
+      "global_mmlu_full_tr_high_school_statistics",
+      "global_mmlu_full_tr_machine_learning"
+    ],
+    "global_mmlu_full_tr_other": [
+      "global_mmlu_full_tr_business_ethics",
+      "global_mmlu_full_tr_clinical_knowledge",
+      "global_mmlu_full_tr_college_medicine",
+      "global_mmlu_full_tr_global_facts",
+      "global_mmlu_full_tr_human_aging",
+      "global_mmlu_full_tr_management",
+      "global_mmlu_full_tr_marketing",
+      "global_mmlu_full_tr_medical_genetics",
+      "global_mmlu_full_tr_miscellaneous",
+      "global_mmlu_full_tr_nutrition",
+      "global_mmlu_full_tr_professional_accounting",
+      "global_mmlu_full_tr_professional_medicine",
+      "global_mmlu_full_tr_virology"
+    ],
+    "global_mmlu_full_tr_social_sciences": [
+      "global_mmlu_full_tr_econometrics",
+      "global_mmlu_full_tr_high_school_geography",
+      "global_mmlu_full_tr_high_school_government_and_politics",
+      "global_mmlu_full_tr_high_school_macroeconomics",
+      "global_mmlu_full_tr_high_school_microeconomics",
+      "global_mmlu_full_tr_high_school_psychology",
+      "global_mmlu_full_tr_human_sexuality",
+      "global_mmlu_full_tr_professional_psychology",
+      "global_mmlu_full_tr_public_relations",
+      "global_mmlu_full_tr_security_studies",
+      "global_mmlu_full_tr_sociology",
+      "global_mmlu_full_tr_us_foreign_policy"
+    ],
+    "global_mmlu_full_tr_humanities": [
+      "global_mmlu_full_tr_formal_logic",
+      "global_mmlu_full_tr_high_school_european_history",
+      "global_mmlu_full_tr_high_school_us_history",
+      "global_mmlu_full_tr_high_school_world_history",
+      "global_mmlu_full_tr_international_law",
+      "global_mmlu_full_tr_jurisprudence",
+      "global_mmlu_full_tr_logical_fallacies",
+      "global_mmlu_full_tr_moral_disputes",
+      "global_mmlu_full_tr_moral_scenarios",
+      "global_mmlu_full_tr_philosophy",
+      "global_mmlu_full_tr_prehistory",
+      "global_mmlu_full_tr_professional_law",
+      "global_mmlu_full_tr_world_religions"
+    ]
+  },
+  "configs": {
+    "global_mmlu_full_tr_abstract_algebra": {
+      "task": "global_mmlu_full_tr_abstract_algebra",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='abstract_algebra')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='abstract_algebra')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_abstract_algebra.yaml"
+      }
+    },
+    "global_mmlu_full_tr_anatomy": {
+      "task": "global_mmlu_full_tr_anatomy",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='anatomy')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='anatomy')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_anatomy.yaml"
+      }
+    },
+    "global_mmlu_full_tr_astronomy": {
+      "task": "global_mmlu_full_tr_astronomy",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='astronomy')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='astronomy')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_astronomy.yaml"
+      }
+    },
+    "global_mmlu_full_tr_business_ethics": {
+      "task": "global_mmlu_full_tr_business_ethics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='business_ethics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='business_ethics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_business_ethics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_clinical_knowledge": {
+      "task": "global_mmlu_full_tr_clinical_knowledge",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='clinical_knowledge')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='clinical_knowledge')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_clinical_knowledge.yaml"
+      }
+    },
+    "global_mmlu_full_tr_college_biology": {
+      "task": "global_mmlu_full_tr_college_biology",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_biology')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_biology')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_college_biology.yaml"
+      }
+    },
+    "global_mmlu_full_tr_college_chemistry": {
+      "task": "global_mmlu_full_tr_college_chemistry",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_chemistry')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_chemistry')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_college_chemistry.yaml"
+      }
+    },
+    "global_mmlu_full_tr_college_computer_science": {
+      "task": "global_mmlu_full_tr_college_computer_science",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_computer_science')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_computer_science')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_college_computer_science.yaml"
+      }
+    },
+    "global_mmlu_full_tr_college_mathematics": {
+      "task": "global_mmlu_full_tr_college_mathematics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_mathematics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_mathematics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_college_mathematics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_college_medicine": {
+      "task": "global_mmlu_full_tr_college_medicine",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_medicine')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_medicine')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_college_medicine.yaml"
+      }
+    },
+    "global_mmlu_full_tr_college_physics": {
+      "task": "global_mmlu_full_tr_college_physics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_physics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='college_physics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_college_physics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_computer_security": {
+      "task": "global_mmlu_full_tr_computer_security",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='computer_security')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='computer_security')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_computer_security.yaml"
+      }
+    },
+    "global_mmlu_full_tr_conceptual_physics": {
+      "task": "global_mmlu_full_tr_conceptual_physics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='conceptual_physics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='conceptual_physics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_conceptual_physics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_econometrics": {
+      "task": "global_mmlu_full_tr_econometrics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='econometrics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='econometrics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_econometrics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_electrical_engineering": {
+      "task": "global_mmlu_full_tr_electrical_engineering",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='electrical_engineering')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='electrical_engineering')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_electrical_engineering.yaml"
+      }
+    },
+    "global_mmlu_full_tr_elementary_mathematics": {
+      "task": "global_mmlu_full_tr_elementary_mathematics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='elementary_mathematics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='elementary_mathematics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_elementary_mathematics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_formal_logic": {
+      "task": "global_mmlu_full_tr_formal_logic",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='formal_logic')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='formal_logic')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_formal_logic.yaml"
+      }
+    },
+    "global_mmlu_full_tr_global_facts": {
+      "task": "global_mmlu_full_tr_global_facts",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='global_facts')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='global_facts')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_global_facts.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_biology": {
+      "task": "global_mmlu_full_tr_high_school_biology",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_biology')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_biology')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_biology.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_chemistry": {
+      "task": "global_mmlu_full_tr_high_school_chemistry",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_chemistry')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_chemistry')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_chemistry.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_computer_science": {
+      "task": "global_mmlu_full_tr_high_school_computer_science",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_computer_science')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_computer_science')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_computer_science.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_european_history": {
+      "task": "global_mmlu_full_tr_high_school_european_history",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_european_history')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_european_history')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_european_history.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_geography": {
+      "task": "global_mmlu_full_tr_high_school_geography",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_geography')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_geography')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_geography.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_government_and_politics": {
+      "task": "global_mmlu_full_tr_high_school_government_and_politics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_government_and_politics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_government_and_politics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_government_and_politics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_macroeconomics": {
+      "task": "global_mmlu_full_tr_high_school_macroeconomics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_macroeconomics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_macroeconomics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_macroeconomics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_mathematics": {
+      "task": "global_mmlu_full_tr_high_school_mathematics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_mathematics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_mathematics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_mathematics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_microeconomics": {
+      "task": "global_mmlu_full_tr_high_school_microeconomics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_microeconomics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_microeconomics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_microeconomics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_physics": {
+      "task": "global_mmlu_full_tr_high_school_physics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_physics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_physics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_physics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_psychology": {
+      "task": "global_mmlu_full_tr_high_school_psychology",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_psychology')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_psychology')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_psychology.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_statistics": {
+      "task": "global_mmlu_full_tr_high_school_statistics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_statistics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_statistics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_statistics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_us_history": {
+      "task": "global_mmlu_full_tr_high_school_us_history",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_us_history')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_us_history')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_us_history.yaml"
+      }
+    },
+    "global_mmlu_full_tr_high_school_world_history": {
+      "task": "global_mmlu_full_tr_high_school_world_history",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_world_history')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='high_school_world_history')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_high_school_world_history.yaml"
+      }
+    },
+    "global_mmlu_full_tr_human_aging": {
+      "task": "global_mmlu_full_tr_human_aging",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='human_aging')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='human_aging')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_human_aging.yaml"
+      }
+    },
+    "global_mmlu_full_tr_human_sexuality": {
+      "task": "global_mmlu_full_tr_human_sexuality",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='human_sexuality')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='human_sexuality')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_human_sexuality.yaml"
+      }
+    },
+    "global_mmlu_full_tr_international_law": {
+      "task": "global_mmlu_full_tr_international_law",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='international_law')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='international_law')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_international_law.yaml"
+      }
+    },
+    "global_mmlu_full_tr_jurisprudence": {
+      "task": "global_mmlu_full_tr_jurisprudence",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='jurisprudence')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='jurisprudence')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_jurisprudence.yaml"
+      }
+    },
+    "global_mmlu_full_tr_logical_fallacies": {
+      "task": "global_mmlu_full_tr_logical_fallacies",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='logical_fallacies')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='logical_fallacies')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_logical_fallacies.yaml"
+      }
+    },
+    "global_mmlu_full_tr_machine_learning": {
+      "task": "global_mmlu_full_tr_machine_learning",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='machine_learning')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='machine_learning')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_machine_learning.yaml"
+      }
+    },
+    "global_mmlu_full_tr_management": {
+      "task": "global_mmlu_full_tr_management",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='management')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='management')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_management.yaml"
+      }
+    },
+    "global_mmlu_full_tr_marketing": {
+      "task": "global_mmlu_full_tr_marketing",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='marketing')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='marketing')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_marketing.yaml"
+      }
+    },
+    "global_mmlu_full_tr_medical_genetics": {
+      "task": "global_mmlu_full_tr_medical_genetics",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='medical_genetics')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='medical_genetics')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_medical_genetics.yaml"
+      }
+    },
+    "global_mmlu_full_tr_miscellaneous": {
+      "task": "global_mmlu_full_tr_miscellaneous",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='miscellaneous')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='miscellaneous')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_miscellaneous.yaml"
+      }
+    },
+    "global_mmlu_full_tr_moral_disputes": {
+      "task": "global_mmlu_full_tr_moral_disputes",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='moral_disputes')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='moral_disputes')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_moral_disputes.yaml"
+      }
+    },
+    "global_mmlu_full_tr_moral_scenarios": {
+      "task": "global_mmlu_full_tr_moral_scenarios",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='moral_scenarios')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='moral_scenarios')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_moral_scenarios.yaml"
+      }
+    },
+    "global_mmlu_full_tr_nutrition": {
+      "task": "global_mmlu_full_tr_nutrition",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='nutrition')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='nutrition')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_nutrition.yaml"
+      }
+    },
+    "global_mmlu_full_tr_philosophy": {
+      "task": "global_mmlu_full_tr_philosophy",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='philosophy')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='philosophy')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_philosophy.yaml"
+      }
+    },
+    "global_mmlu_full_tr_prehistory": {
+      "task": "global_mmlu_full_tr_prehistory",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='prehistory')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='prehistory')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_prehistory.yaml"
+      }
+    },
+    "global_mmlu_full_tr_professional_accounting": {
+      "task": "global_mmlu_full_tr_professional_accounting",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_accounting')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_accounting')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_professional_accounting.yaml"
+      }
+    },
+    "global_mmlu_full_tr_professional_law": {
+      "task": "global_mmlu_full_tr_professional_law",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_law')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_law')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_professional_law.yaml"
+      }
+    },
+    "global_mmlu_full_tr_professional_medicine": {
+      "task": "global_mmlu_full_tr_professional_medicine",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_medicine')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_medicine')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_professional_medicine.yaml"
+      }
+    },
+    "global_mmlu_full_tr_professional_psychology": {
+      "task": "global_mmlu_full_tr_professional_psychology",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_psychology')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='professional_psychology')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_professional_psychology.yaml"
+      }
+    },
+    "global_mmlu_full_tr_public_relations": {
+      "task": "global_mmlu_full_tr_public_relations",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='public_relations')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='public_relations')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_public_relations.yaml"
+      }
+    },
+    "global_mmlu_full_tr_security_studies": {
+      "task": "global_mmlu_full_tr_security_studies",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='security_studies')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='security_studies')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_security_studies.yaml"
+      }
+    },
+    "global_mmlu_full_tr_sociology": {
+      "task": "global_mmlu_full_tr_sociology",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='sociology')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='sociology')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_sociology.yaml"
+      }
+    },
+    "global_mmlu_full_tr_us_foreign_policy": {
+      "task": "global_mmlu_full_tr_us_foreign_policy",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='us_foreign_policy')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='us_foreign_policy')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_us_foreign_policy.yaml"
+      }
+    },
+    "global_mmlu_full_tr_virology": {
+      "task": "global_mmlu_full_tr_virology",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='virology')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='virology')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_virology.yaml"
+      }
+    },
+    "global_mmlu_full_tr_world_religions": {
+      "task": "global_mmlu_full_tr_world_religions",
+      "dataset_path": "CohereForAI/Global-MMLU",
+      "dataset_name": "tr",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='world_religions')",
+      "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+      "doc_to_target": "answer",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n",
+        "split": "dev",
+        "process_docs": "functools.partial(<function process_docs at 0x7d05b9dcede0>, subject='world_religions')",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question.strip()}}\nA. {{option_a}}\nB. {{option_b}}\nC. {{option_c}}\nD. {{option_d}}\nAnswer:",
+        "doc_to_choice": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "doc_to_target": "answer",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 0.0,
+        "pretrained": "Qwen/Qwen3-8B-Base",
+        "dtype": "bfloat16",
+        "config_source": "/opt/llm-bench/venv-bench/lib/python3.12/site-packages/lm_eval/tasks/global_mmlu/full/tr/global_mmlu_full_tr_world_religions.yaml"
+      }
+    }
+  },
+  "versions": {
+    "global_mmlu_full_tr": "0.0",
+    "global_mmlu_full_tr_abstract_algebra": 0.0,
+    "global_mmlu_full_tr_anatomy": 0.0,
+    "global_mmlu_full_tr_astronomy": 0.0,
+    "global_mmlu_full_tr_business_ethics": 0.0,
+    "global_mmlu_full_tr_clinical_knowledge": 0.0,
+    "global_mmlu_full_tr_college_biology": 0.0,
+    "global_mmlu_full_tr_college_chemistry": 0.0,
+    "global_mmlu_full_tr_college_computer_science": 0.0,
+    "global_mmlu_full_tr_college_mathematics": 0.0,
+    "global_mmlu_full_tr_college_medicine": 0.0,
+    "global_mmlu_full_tr_college_physics": 0.0,
+    "global_mmlu_full_tr_computer_security": 0.0,
+    "global_mmlu_full_tr_conceptual_physics": 0.0,
+    "global_mmlu_full_tr_econometrics": 0.0,
+    "global_mmlu_full_tr_electrical_engineering": 0.0,
+    "global_mmlu_full_tr_elementary_mathematics": 0.0,
+    "global_mmlu_full_tr_formal_logic": 0.0,
+    "global_mmlu_full_tr_global_facts": 0.0,
+    "global_mmlu_full_tr_high_school_biology": 0.0,
+    "global_mmlu_full_tr_high_school_chemistry": 0.0,
+    "global_mmlu_full_tr_high_school_computer_science": 0.0,
+    "global_mmlu_full_tr_high_school_european_history": 0.0,
+    "global_mmlu_full_tr_high_school_geography": 0.0,
+    "global_mmlu_full_tr_high_school_government_and_politics": 0.0,
+    "global_mmlu_full_tr_high_school_macroeconomics": 0.0,
+    "global_mmlu_full_tr_high_school_mathematics": 0.0,
+    "global_mmlu_full_tr_high_school_microeconomics": 0.0,
+    "global_mmlu_full_tr_high_school_physics": 0.0,
+    "global_mmlu_full_tr_high_school_psychology": 0.0,
+    "global_mmlu_full_tr_high_school_statistics": 0.0,
+    "global_mmlu_full_tr_high_school_us_history": 0.0,
+    "global_mmlu_full_tr_high_school_world_history": 0.0,
+    "global_mmlu_full_tr_human_aging": 0.0,
+    "global_mmlu_full_tr_human_sexuality": 0.0,
+    "global_mmlu_full_tr_humanities": "0.0",
+    "global_mmlu_full_tr_international_law": 0.0,
+    "global_mmlu_full_tr_jurisprudence": 0.0,
+    "global_mmlu_full_tr_logical_fallacies": 0.0,
+    "global_mmlu_full_tr_machine_learning": 0.0,
+    "global_mmlu_full_tr_management": 0.0,
+    "global_mmlu_full_tr_marketing": 0.0,
+    "global_mmlu_full_tr_medical_genetics": 0.0,
+    "global_mmlu_full_tr_miscellaneous": 0.0,
+    "global_mmlu_full_tr_moral_disputes": 0.0,
+    "global_mmlu_full_tr_moral_scenarios": 0.0,
+    "global_mmlu_full_tr_nutrition": 0.0,
+    "global_mmlu_full_tr_other": "0.0",
+    "global_mmlu_full_tr_philosophy": 0.0,
+    "global_mmlu_full_tr_prehistory": 0.0,
+    "global_mmlu_full_tr_professional_accounting": 0.0,
+    "global_mmlu_full_tr_professional_law": 0.0,
+    "global_mmlu_full_tr_professional_medicine": 0.0,
+    "global_mmlu_full_tr_professional_psychology": 0.0,
+    "global_mmlu_full_tr_public_relations": 0.0,
+    "global_mmlu_full_tr_security_studies": 0.0,
+    "global_mmlu_full_tr_social_sciences": "0.0",
+    "global_mmlu_full_tr_sociology": 0.0,
+    "global_mmlu_full_tr_stem": "0.0",
+    "global_mmlu_full_tr_us_foreign_policy": 0.0,
+    "global_mmlu_full_tr_virology": 0.0,
+    "global_mmlu_full_tr_world_religions": 0.0
+  },
+  "n-shot": {
+    "global_mmlu_full_tr_abstract_algebra": 0,
+    "global_mmlu_full_tr_anatomy": 0,
+    "global_mmlu_full_tr_astronomy": 0,
+    "global_mmlu_full_tr_business_ethics": 0,
+    "global_mmlu_full_tr_clinical_knowledge": 0,
+    "global_mmlu_full_tr_college_biology": 0,
+    "global_mmlu_full_tr_college_chemistry": 0,
+    "global_mmlu_full_tr_college_computer_science": 0,
+    "global_mmlu_full_tr_college_mathematics": 0,
+    "global_mmlu_full_tr_college_medicine": 0,
+    "global_mmlu_full_tr_college_physics": 0,
+    "global_mmlu_full_tr_computer_security": 0,
+    "global_mmlu_full_tr_conceptual_physics": 0,
+    "global_mmlu_full_tr_econometrics": 0,
+    "global_mmlu_full_tr_electrical_engineering": 0,
+    "global_mmlu_full_tr_elementary_mathematics": 0,
+    "global_mmlu_full_tr_formal_logic": 0,
+    "global_mmlu_full_tr_global_facts": 0,
+    "global_mmlu_full_tr_high_school_biology": 0,
+    "global_mmlu_full_tr_high_school_chemistry": 0,
+    "global_mmlu_full_tr_high_school_computer_science": 0,
+    "global_mmlu_full_tr_high_school_european_history": 0,
+    "global_mmlu_full_tr_high_school_geography": 0,
+    "global_mmlu_full_tr_high_school_government_and_politics": 0,
+    "global_mmlu_full_tr_high_school_macroeconomics": 0,
+    "global_mmlu_full_tr_high_school_mathematics": 0,
+    "global_mmlu_full_tr_high_school_microeconomics": 0,
+    "global_mmlu_full_tr_high_school_physics": 0,
+    "global_mmlu_full_tr_high_school_psychology": 0,
+    "global_mmlu_full_tr_high_school_statistics": 0,
+    "global_mmlu_full_tr_high_school_us_history": 0,
+    "global_mmlu_full_tr_high_school_world_history": 0,
+    "global_mmlu_full_tr_human_aging": 0,
+    "global_mmlu_full_tr_human_sexuality": 0,
+    "global_mmlu_full_tr_humanities": 0,
+    "global_mmlu_full_tr_international_law": 0,
+    "global_mmlu_full_tr_jurisprudence": 0,
+    "global_mmlu_full_tr_logical_fallacies": 0,
+    "global_mmlu_full_tr_machine_learning": 0,
+    "global_mmlu_full_tr_management": 0,
+    "global_mmlu_full_tr_marketing": 0,
+    "global_mmlu_full_tr_medical_genetics": 0,
+    "global_mmlu_full_tr_miscellaneous": 0,
+    "global_mmlu_full_tr_moral_disputes": 0,
+    "global_mmlu_full_tr_moral_scenarios": 0,
+    "global_mmlu_full_tr_nutrition": 0,
+    "global_mmlu_full_tr_other": 0,
+    "global_mmlu_full_tr_philosophy": 0,
+    "global_mmlu_full_tr_prehistory": 0,
+    "global_mmlu_full_tr_professional_accounting": 0,
+    "global_mmlu_full_tr_professional_law": 0,
+    "global_mmlu_full_tr_professional_medicine": 0,
+    "global_mmlu_full_tr_professional_psychology": 0,
+    "global_mmlu_full_tr_public_relations": 0,
+    "global_mmlu_full_tr_security_studies": 0,
+    "global_mmlu_full_tr_social_sciences": 0,
+    "global_mmlu_full_tr_sociology": 0,
+    "global_mmlu_full_tr_stem": 0,
+    "global_mmlu_full_tr_us_foreign_policy": 0,
+    "global_mmlu_full_tr_virology": 0,
+    "global_mmlu_full_tr_world_religions": 0
+  },
+  "higher_is_better": {
+    "global_mmlu_full_tr_abstract_algebra": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_anatomy": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_astronomy": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_business_ethics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_clinical_knowledge": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_college_biology": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_college_chemistry": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_college_computer_science": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_college_mathematics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_college_medicine": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_college_physics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_computer_security": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_conceptual_physics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_econometrics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_electrical_engineering": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_elementary_mathematics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_formal_logic": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_global_facts": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_biology": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_chemistry": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_computer_science": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_european_history": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_geography": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_government_and_politics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_macroeconomics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_mathematics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_microeconomics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_physics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_psychology": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_statistics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_us_history": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_high_school_world_history": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_human_aging": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_human_sexuality": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_humanities": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_international_law": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_jurisprudence": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_logical_fallacies": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_machine_learning": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_management": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_marketing": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_medical_genetics": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_miscellaneous": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_moral_disputes": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_moral_scenarios": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_nutrition": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_other": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_philosophy": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_prehistory": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_professional_accounting": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_professional_law": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_professional_medicine": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_professional_psychology": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_public_relations": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_security_studies": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_social_sciences": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_sociology": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_stem": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_us_foreign_policy": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_virology": {
+      "acc": true
+    },
+    "global_mmlu_full_tr_world_religions": {
+      "acc": true
+    }
+  },
+  "n-samples": {
+    "global_mmlu_full_tr_abstract_algebra": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_anatomy": {
+      "original": 135,
+      "effective": 135
+    },
+    "global_mmlu_full_tr_astronomy": {
+      "original": 152,
+      "effective": 152
+    },
+    "global_mmlu_full_tr_college_biology": {
+      "original": 144,
+      "effective": 144
+    },
+    "global_mmlu_full_tr_college_chemistry": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_college_computer_science": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_college_mathematics": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_college_physics": {
+      "original": 102,
+      "effective": 102
+    },
+    "global_mmlu_full_tr_computer_security": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_conceptual_physics": {
+      "original": 235,
+      "effective": 235
+    },
+    "global_mmlu_full_tr_electrical_engineering": {
+      "original": 145,
+      "effective": 145
+    },
+    "global_mmlu_full_tr_elementary_mathematics": {
+      "original": 378,
+      "effective": 378
+    },
+    "global_mmlu_full_tr_high_school_biology": {
+      "original": 310,
+      "effective": 310
+    },
+    "global_mmlu_full_tr_high_school_chemistry": {
+      "original": 203,
+      "effective": 203
+    },
+    "global_mmlu_full_tr_high_school_computer_science": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_high_school_mathematics": {
+      "original": 270,
+      "effective": 270
+    },
+    "global_mmlu_full_tr_high_school_physics": {
+      "original": 151,
+      "effective": 151
+    },
+    "global_mmlu_full_tr_high_school_statistics": {
+      "original": 216,
+      "effective": 216
+    },
+    "global_mmlu_full_tr_machine_learning": {
+      "original": 112,
+      "effective": 112
+    },
+    "global_mmlu_full_tr_business_ethics": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_clinical_knowledge": {
+      "original": 265,
+      "effective": 265
+    },
+    "global_mmlu_full_tr_college_medicine": {
+      "original": 173,
+      "effective": 173
+    },
+    "global_mmlu_full_tr_global_facts": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_human_aging": {
+      "original": 223,
+      "effective": 223
+    },
+    "global_mmlu_full_tr_management": {
+      "original": 103,
+      "effective": 103
+    },
+    "global_mmlu_full_tr_marketing": {
+      "original": 234,
+      "effective": 234
+    },
+    "global_mmlu_full_tr_medical_genetics": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_miscellaneous": {
+      "original": 783,
+      "effective": 783
+    },
+    "global_mmlu_full_tr_nutrition": {
+      "original": 306,
+      "effective": 306
+    },
+    "global_mmlu_full_tr_professional_accounting": {
+      "original": 282,
+      "effective": 282
+    },
+    "global_mmlu_full_tr_professional_medicine": {
+      "original": 272,
+      "effective": 272
+    },
+    "global_mmlu_full_tr_virology": {
+      "original": 166,
+      "effective": 166
+    },
+    "global_mmlu_full_tr_econometrics": {
+      "original": 114,
+      "effective": 114
+    },
+    "global_mmlu_full_tr_high_school_geography": {
+      "original": 198,
+      "effective": 198
+    },
+    "global_mmlu_full_tr_high_school_government_and_politics": {
+      "original": 193,
+      "effective": 193
+    },
+    "global_mmlu_full_tr_high_school_macroeconomics": {
+      "original": 390,
+      "effective": 390
+    },
+    "global_mmlu_full_tr_high_school_microeconomics": {
+      "original": 238,
+      "effective": 238
+    },
+    "global_mmlu_full_tr_high_school_psychology": {
+      "original": 545,
+      "effective": 545
+    },
+    "global_mmlu_full_tr_human_sexuality": {
+      "original": 131,
+      "effective": 131
+    },
+    "global_mmlu_full_tr_professional_psychology": {
+      "original": 612,
+      "effective": 612
+    },
+    "global_mmlu_full_tr_public_relations": {
+      "original": 110,
+      "effective": 110
+    },
+    "global_mmlu_full_tr_security_studies": {
+      "original": 245,
+      "effective": 245
+    },
+    "global_mmlu_full_tr_sociology": {
+      "original": 201,
+      "effective": 201
+    },
+    "global_mmlu_full_tr_us_foreign_policy": {
+      "original": 100,
+      "effective": 100
+    },
+    "global_mmlu_full_tr_formal_logic": {
+      "original": 126,
+      "effective": 126
+    },
+    "global_mmlu_full_tr_high_school_european_history": {
+      "original": 165,
+      "effective": 165
+    },
+    "global_mmlu_full_tr_high_school_us_history": {
+      "original": 204,
+      "effective": 204
+    },
+    "global_mmlu_full_tr_high_school_world_history": {
+      "original": 237,
+      "effective": 237
+    },
+    "global_mmlu_full_tr_international_law": {
+      "original": 121,
+      "effective": 121
+    },
+    "global_mmlu_full_tr_jurisprudence": {
+      "original": 108,
+      "effective": 108
+    },
+    "global_mmlu_full_tr_logical_fallacies": {
+      "original": 163,
+      "effective": 163
+    },
+    "global_mmlu_full_tr_moral_disputes": {
+      "original": 346,
+      "effective": 346
+    },
+    "global_mmlu_full_tr_moral_scenarios": {
+      "original": 895,
+      "effective": 895
+    },
+    "global_mmlu_full_tr_philosophy": {
+      "original": 311,
+      "effective": 311
+    },
+    "global_mmlu_full_tr_prehistory": {
+      "original": 324,
+      "effective": 324
+    },
+    "global_mmlu_full_tr_professional_law": {
+      "original": 1534,
+      "effective": 1534
+    },
+    "global_mmlu_full_tr_world_religions": {
+      "original": 171,
+      "effective": 171
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": {
+      "pretrained": "Qwen/Qwen3-8B-Base",
+      "dtype": "bfloat16"
+    },
+    "model_num_parameters": 8190735360,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "batch_size": "auto",
+    "batch_sizes": [
+      19
+    ],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {},
+    "random_seed": 1234,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1798665307.2236528,
+  "pretty_env_info": "PyTorch version: 2.16.0+cu132\nIs debug build: False\nCUDA used to build PyTorch: 13.2\nROCm SDK used to build PyTorch: N/A\nHIP used to build PyTorch: N/A\n\nOS: Ubuntu 24.04.4 LTS (x86_64)\nGCC version: (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\nClang version: Could not collect\nCMake version: Could not collect\nLibc version: glibc-2.39\n\nPython version: 3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0] (64-bit runtime)\nPython platform: Linux-7.0.0-56-generic-x86_64-with-glibc2.39\nIs CUDA available: True\nCUDA runtime version: Could not collect\nCUDA_MODULE_LOADING set to: \nGPU models and configuration: GPU 0: NVIDIA RTX 6000 Ada Generation\nNvidia driver version: Could not collect\ncuDNN version: Could not collect\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: False\nCaching allocator config: N/A\n\nCPU:\nArchitecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  32\nOn-line CPU(s) list:                     0-31\nVendor ID:                               GenuineIntel\nBIOS Vendor ID:                          Intel(R) Corporation\nModel name:                              Intel(R) Core(TM) i9-14900KF\nBIOS Model name:                         Intel(R) Core(TM) i9-14900KF To Be Filled By O.E.M. CPU @ 5.6GHz\nBIOS CPU family:                         207\nCPU family:                              6\nModel:                                   183\nThread(s) per core:                      2\nCore(s) per socket:                      24\nSocket(s):                               1\nStepping:                                1\nCPU(s) scaling MHz:                      25%\nCPU max MHz:                             6000.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                6374.40\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               896 KiB (24 instances)\nL1i cache:                               1.3 MiB (24 instances)\nL2 cache:                                32 MiB (12 instances)\nL3 cache:                                36 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-31\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Mitigation; Clear Register File\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n\nVersions of relevant libraries:\n[pip3] numpy==2.6.0\n[pip3] nvidia-cublas==13.4.3.11\n[pip3] nvidia-cuda-cupti==13.2.86\n[pip3] nvidia-cuda-nvrtc==13.2.86\n[pip3] nvidia-cuda-runtime==13.2.86\n[pip3] nvidia-cudnn-cu13==9.28.1.4\n[pip3] nvidia-cufft==12.2.0.57\n[pip3] nvidia-cusolver==12.2.0.11\n[pip3] nvidia-cusparse==12.7.10.12\n[pip3] nvidia-cusparselt-cu13==0.8.1.post1\n[pip3] nvidia-nccl-cu13==2.32.3\n[pip3] nvidia-nvjitlink==13.5.79\n[pip3] nvidia-nvtx==13.2.86\n[pip3] torch==2.16.0\n[pip3] triton==3.9.0\n[conda] Could not collect",
+  "transformers_version": "5.27.1",
+  "lm_eval_version": "0.4.13",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|endoftext|>",
+    "151643"
+  ],
+  "tokenizer_eos_token": [
+    "<|endoftext|>",
+    "151643"
+  ],
+  "tokenizer_bos_token": [
+    null,
+    "None"
+  ],
+  "eot_token_id": 151643,
+  "max_length": 32768,
+  "task_hashes": {
+    "global_mmlu_full_tr_abstract_algebra": "88485da07c3875c5cf4845de9ef0604305cabf9dbc35796673953b91b33551e0",
+    "global_mmlu_full_tr_anatomy": "03c5165921d86cc9d767ac2cd3364516480576632fe1fd4446f331bfb77690ac",
+    "global_mmlu_full_tr_astronomy": "be5046a2d79f951439c98668e17adb68e551eb3452b0c3b405af4f5c16ecaafa",
+    "global_mmlu_full_tr_college_biology": "0c0e8f17eec69fa158d87841181fc8a1c2ba07a5a99643ae03db4dc34936a4e1",
+    "global_mmlu_full_tr_college_chemistry": "df770c41734613cc1402d8d5f6776ef14936b40eae202dd5d416a75f23a04d80",
+    "global_mmlu_full_tr_college_computer_science": "20a3aff2505d426b29f1b5aaf42fe404b6d62c8251dea2600429c88a25e148b2",
+    "global_mmlu_full_tr_college_mathematics": "c9625c4d437562f56af3241ac5fbda4f3a21e76c8d7dc1c7a69b5629dd52a528",
+    "global_mmlu_full_tr_college_physics": "5540fe24e268f7110c41ae3850b73d77be2a7ad2d48b1f5970096c97dab36c5b",
+    "global_mmlu_full_tr_computer_security": "0d6278863fe4e9769f45da0cdf5e3443314102d1947a1f07029b0c856a5ca341",
+    "global_mmlu_full_tr_conceptual_physics": "055d6031ab0a2c1c6ca5f82b5c1eea49fbfe35ec73a37b6cc7de78e14dfea0f6",
+    "global_mmlu_full_tr_electrical_engineering": "42f1f7c8d7ba5088c72a9f4ef0a7e12ce7d250a8c33b399afc66cf6698245189",
+    "global_mmlu_full_tr_elementary_mathematics": "70430d548b1d4eac152ac69bf7bd0645d2e35e59708fe807f68b6f1c13f27ec2",
+    "global_mmlu_full_tr_high_school_biology": "116877793b9312990f32d81b54905f7dd1081cc0cff3548a95e773afbf2fd59d",
+    "global_mmlu_full_tr_high_school_chemistry": "e596b28a5e7707670aab8e1497ee173170b5ae329ee2bab56cfc4c30f3bf3b86",
+    "global_mmlu_full_tr_high_school_computer_science": "7aa8042dea01036b4766432f6f9af69d5f619a4ea7228c2c6b9e0c484ffaac94",
+    "global_mmlu_full_tr_high_school_mathematics": "5e180f81eda4b6d92f018d96755b89b5fa5e58f884641fdaad37ec3a1846a2bd",
+    "global_mmlu_full_tr_high_school_physics": "2216cacace9f721063b1dbfc3610d3951d585a3f96b5e977a60aec721a2ddf56",
+    "global_mmlu_full_tr_high_school_statistics": "080ec56879e7da804eae2738a2d6ef42949633ea2a09d49ba70335f6e1cacbd1",
+    "global_mmlu_full_tr_machine_learning": "4199ae333f668a796dc4dc268f2327daf29c86c6f20e51a46cc85eecb02557b1",
+    "global_mmlu_full_tr_business_ethics": "4b7f1063bd252e49210bd517dd49e9772dafcb7f2e3728fce70049896c57ec7d",
+    "global_mmlu_full_tr_clinical_knowledge": "ce8f23204b065772d88bc23acf9317daddde5f58b338aabf23e408b9b28dd594",
+    "global_mmlu_full_tr_college_medicine": "ecda21399f67848fbf7328f96f86f8b0997a47a2c2235c925f131cd4f648eea5",
+    "global_mmlu_full_tr_global_facts": "8b361e05119e8d60f3133b140e40f566f0ac6d49a07d3619395915d478ba2e3d",
+    "global_mmlu_full_tr_human_aging": "abbc26f3f232bef5bb621b675e55932a6499d7c25ca3432ab376e55c75a786f4",
+    "global_mmlu_full_tr_management": "a7a1f57c453ea5e7d082e298e8264cd7ce32e041537b1af44f50a823613cfbca",
+    "global_mmlu_full_tr_marketing": "842519c51a988c3a7a7a3b03e7d65fce535018d41411b3b2204365e489d34d9e",
+    "global_mmlu_full_tr_medical_genetics": "19892c24d8199f4894f0431ca53804d71d666cc1fde41a47f106162e7f91ed03",
+    "global_mmlu_full_tr_miscellaneous": "d334f5457fe32f463b63c15bd484490298159d05cc9f35c4c4172d78d475c8e9",
+    "global_mmlu_full_tr_nutrition": "9df756f7a4bca6a1782f47c77e306647de20d101f0833b74f387e760d548788a",
+    "global_mmlu_full_tr_professional_accounting": "6cd67ab0c62747f9ed02262834b1d210a1aa426928ad66f1a6ee6bc896a0c840",
+    "global_mmlu_full_tr_professional_medicine": "e2c72e4bebd1491a488a7df3032c7a83b65cf3fbb3b48c2100b1d85af2b86d88",
+    "global_mmlu_full_tr_virology": "75738f779b7c8ac894b6e2cc800010724e7ca675cf49c99415d177037b068bbe",
+    "global_mmlu_full_tr_econometrics": "01c3eb934a3f7a75afc7bab8175986f6fd27d8ccb341d80466451cf81ab3dbe3",
+    "global_mmlu_full_tr_high_school_geography": "8bbba5396bf8c5922a8c8ed3093d08810985f45d765e94fee829d9849f5974ed",
+    "global_mmlu_full_tr_high_school_government_and_politics": "73de1043922c992f044c3f8a4fdfa639c306c4782bb0da005e7479c1f2090b9b",
+    "global_mmlu_full_tr_high_school_macroeconomics": "c979e7226b02b2b8076dab573b9fc234de56986af7dd6376bc3f99e2c0c13435",
+    "global_mmlu_full_tr_high_school_microeconomics": "3209e4a276dd362706f6568660818e194bbe945c7f2ae22ff231eab511bcc06d",
+    "global_mmlu_full_tr_high_school_psychology": "a0535185412d3b2c63bc450d2021ba4ee3e1094033dbb3e39f478860b6e3624e",
+    "global_mmlu_full_tr_human_sexuality": "e3d4b8bff8bd1b9206a6ff0b23bacb1880fd243bdc9e149819a599d92451e265",
+    "global_mmlu_full_tr_professional_psychology": "33fb9c1e4165f23e1288b04013c979c0ace04d2387bea28ce87e9007b044a5a9",
+    "global_mmlu_full_tr_public_relations": "0e42fdeb2d804e25706f3af2b0d3e8323dc4c6971cd39a001bd212be1f809fbd",
+    "global_mmlu_full_tr_security_studies": "7bf18357855ae3b25ec955f174427c2c3bc9240c8548c41061451a741b2a0955",
+    "global_mmlu_full_tr_sociology": "bfdc2877ca4626bed5eb6f4514a5a3f4130ceaae46a8e1465b07ee7727abbfee",
+    "global_mmlu_full_tr_us_foreign_policy": "77d32a7b235a454904e5e4efebf3b1dc3ac9c99d25a3e4a3a01037136422c14f",
+    "global_mmlu_full_tr_formal_logic": "c6f1a2111ee196c291cc18cce0ba32d768ae2c4fb6442eab16af36520ee7c027",
+    "global_mmlu_full_tr_high_school_european_history": "499cba1bb1321ffe874fa829340c1eab8b27ada2aec5dcd032ce2fb233c13d37",
+    "global_mmlu_full_tr_high_school_us_history": "719fbe8e149f3c69cea2275d75d7e56ae848a083a15d7027d53a767d1cd660dd",
+    "global_mmlu_full_tr_high_school_world_history": "2a52c1e2743722f9ab1042538c3d40b6f519a1e7bd84d3b99009ee93271ab975",
+    "global_mmlu_full_tr_international_law": "1c4c863e12bceed31568c0e34c57e604e55ca2197afc55c68fd6600e4aca54ed",
+    "global_mmlu_full_tr_jurisprudence": "0390ce656d119b0d40299865ba432d5faecdb0259dc111fc7b220b4a25709c1e",
+    "global_mmlu_full_tr_logical_fallacies": "1ad8176c79f4c91f50533fbc7efbe177983a804581c499fb6a86474cd2cae450",
+    "global_mmlu_full_tr_moral_disputes": "16f712f894a777e1aa05906088e042570dc8a63caca8c7254b8bed7933ba12e2",
+    "global_mmlu_full_tr_moral_scenarios": "35da519b033d6e318ee8f53216d169cabb8ad74d543e546d21299d08f2e24122",
+    "global_mmlu_full_tr_philosophy": "82cece436065ce6d48fc00bedd9657228ba3e3d7ea9e215a208ab4bf9730e3de",
+    "global_mmlu_full_tr_prehistory": "6501247cba601ee4ecf029e93ae0d954a56cd4d0272494870497b041e2dcd6c5",
+    "global_mmlu_full_tr_professional_law": "2bb3fbdcb599cfdb5763ffb50e98606d9684b01d4b5326d8bc54b084f70cab7f",
+    "global_mmlu_full_tr_world_religions": "f74d8016e075a2cd9ff56a42ea0cf9549c260f70b700cb023f946f7bc36fa028"
+  },
+  "model_source": "hf",
+  "model_name": "Qwen/Qwen3-8B-Base",
+  "model_name_sanitized": "Qwen__Qwen3-8B-Base",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": null,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "total_evaluation_time_seconds": "657.337178310001"
+}

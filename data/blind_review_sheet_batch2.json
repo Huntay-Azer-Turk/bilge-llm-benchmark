@@ -1,0 +1,1522 @@
+[
+ {
+  "lang": "tr",
+  "id": "how-1",
+  "question": "Bir kişi evindeki elektrik tüketimini nasıl azaltabilir? Üç öneri verin.",
+  "key_points": "Any three sensible measures (LED bulbs, switching off standby devices, efficient appliances, insulation, sensible heating/cooling, full washing loads). Must give three.",
+  "answers": [
+   {
+    "code": "batch2-tr-034",
+    "answer": "Birinci öneri, enerji verimli ampuller kullanmaktır. İkinci öneri, cihazları kullanmadığınız zamanlarda kapatmaktır. Üçüncü öneri, ısıtma ve soğutma sistemlerini düzenli olarak bakım ettirmektir."
+   },
+   {
+    "code": "batch2-tr-052",
+    "answer": "Birinci olarak enerji tasarruflu ampuller kullanın. İkinci olarak gereksiz yere açık olan cihazları kapatın. Üçüncü olarak ısıtma ve soğutma sistemlerini düzenli olarak bakım yaptırın."
+   },
+   {
+    "code": "batch2-tr-062",
+    "answer": "Bir kişi evindeki elektrik tüketimini azaltmak için şunları yapabilir:\n1. Elektrik tüketen cihazları kullanmadan önce kapatın.\n2. Elektrik tüketen cihazları kullanırken, gereksiz aydınlatma ve aygıtları kapatın.\n3. Elektrik tüketen cihazları kullanırken, gereksiz aydınlatma ve aygıtları kapatın."
+   },
+   {
+    "code": "batch2-tr-063",
+    "answer": "İlk olarak, ışıkları ve elektronik cihazları kullanmadığınız odalarda kapatın; bu, gereksiz enerji harcamasını önler. İkinci olarak, enerji tasarruflu LED ampuller ve düşük güç tüketen beyaz eşyalar tercih edin; bu cihazlar aynı işi daha az enerjiyle yapar. Üçüncü olarak, buzdolabı gibi sürekli çalışan cihazların kapılarını sık sık açmayın ve dolabı düzenli temizleyin; bu, soğutma sisteminin daha verimli çalışmasını sağlar."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "how-2",
+  "question": "Güçlü bir parola oluştururken nelere dikkat edilmelidir?",
+  "key_points": "Long; mix of character types or passphrase; unique per account; no personal or guessable information; optionally password manager and two-factor authentication.",
+  "answers": [
+   {
+    "code": "batch2-tr-035",
+    "answer": "Parolanız en az 12 karakter uzunluğunda olmalı, büyük ve küçük harfler, rakamlar ve özel karakterler içermelidir. Kişisel bilgilerinizi (doğum tarihi, isim vb.) veya yaygın kelimeleri kullanmaktan kaçının. Her hesap için farklı bir parola kullanın ve parolalarınızı güvenli bir şekilde saklamak için bir parola yöneticisi kullanmayı düşünün. Ayrıca, iki faktörlü kimlik doğrulamayı etkinleştirmek de ek bir güvenlik katmanı sağlar."
+   },
+   {
+    "code": "batch2-tr-056",
+    "answer": "Parolada en az bir harf, bir rakam ve bir sembol kullanın. Parolayı değiştirirken eski parolayı hatırlamak için bir not tutun. Parolayı güvenli bir şekilde saklayın, örneğin parolayı bilgisayarınızın parola yöneticisine kaydedin. Parolayı sık sık değiştirin, örneğin her ay bir kez veya her ayda bir kez."
+   },
+   {
+    "code": "batch2-tr-074",
+    "answer": "Parola en az sekiz karakter uzunluğunda olmalı ve büyük harf, küçük harf, rakam ve özel karakter içermelidir. Aynı zamanda kişisel bilgilerinizi (ad, doğum tarihi vb.) kullanmamalısınız. Parolayı düzenli olarak değiştirmeli ve farklı hesaplar için farklı parolalar kullanmalısınız."
+   },
+   {
+    "code": "batch2-tr-075",
+    "answer": "Güçlü bir parola oluştururken en az 12 karakter uzunluğunda, büyük ve küçük harfler, rakamlar ve özel karakterler içeren bir kombinasyon kullanın. Ayrıca kişisel bilgilerinizi, doğum tarihlerinizi veya kelime sözlükteki kelimeleri kullanmayın. Ayrıca farklı hesaplar için farklı parolalar kullanın ve düzenli olarak parolalarınızı değiştirin."
+   },
+   {
+    "code": "batch2-tr-128",
+    "answer": "Güçlü bir parola oluştururken büyük ve küçük harfleri, rakamları ve özel karakterleri içeren bir kombinasyon kullanın. Parolanızı kişisel bilgilerinizi içerecek şekilde seçmeyin. Parolanızı düzenli olarak değiştirin ve aynı parolanın birden fazla hesabı korumak için kullanmamanız önemlidir."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "how-3",
+  "question": "Hafif bir yanıkta ilk yardımın temel adımları nelerdir?",
+  "key_points": "Cool under cool running water for 10-20 minutes; no ice, butter or toothpaste; cover with clean non-stick dressing; do not pop blisters; seek medical care if large or severe.",
+  "answers": [
+   {
+    "code": "batch2-tr-002",
+    "answer": "Yanık bölgesini soğuk suyla 10-15 dakika boyunca durulayın. Yanık bölgesini örtmek için temiz bir bez veya gazlı bez kullanın. Yanık bölgesine kremler veya merhemler uygulamayın. Yanık bölgesini hareket ettirmeyin. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık bölgesine su veya buz uygulamayın. Yanık"
+   },
+   {
+    "code": "batch2-tr-013",
+    "answer": "Yanıkta bulunan kişiye hafif bir yanık olduğunu söyleyin ve ona rahatlatıcı sözler söyleyin. Yanıkta bulunan kişiyi yanıltıcı bir şekilde sıcak hava içine getirmeyin. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişinin giysilerini çıkartın. Yanıkta bulunan kişinin gözlerini kapalı tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun. Yanıkta bulunan kişiyi sıcak bir yerde tutun"
+   },
+   {
+    "code": "batch2-tr-018",
+    "answer": "İlk olarak yanık bölgesini soğuk suyla 10‑15 dakika yıkayın, bu ağrıyı azaltır ve şişliği önler. Ardından temiz bir bezle hafifçe kurulayın ve yanık bölgesini açık tutun; gerekirse steril bir bandajla örtün. Eğer yanık derin, geniş veya yüz, eller, ayaklar gibi kritik bölgelerdeyse, hemen bir sağlık kuruluşuna başvurun."
+   },
+   {
+    "code": "batch2-tr-105",
+    "answer": "İlk olarak yanık bölgeyi soğuk su altında 10-15 dakika boyunca tutun. Bu, ağrıyı hafifletir ve yanığın derinleşmesini engeller. Ardından, yanık bölgeyi temiz bir bezle kaplayın ve bandajlayın. Yanık bölgesi şişmişse, soğuk kompres uygulayın. Son olarak, ağrıyı hafifletmek için ibuprofen gibi bir ağrı kesici alabilirsiniz. Ciddi yanıklar için hemen tıbbi yardım alın."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "how-4",
+  "question": "Bir iş görüşmesine nasıl hazırlanılmalıdır?",
+  "key_points": "Research the company and role; review own CV and prepare answers/examples; prepare questions to ask; be punctual and dress appropriately.",
+  "answers": [
+   {
+    "code": "batch2-tr-027",
+    "answer": "Öncelikle iş ilanını dikkatlice okuyun ve şirketin web sitesini ziyaret edin. İkinci olarak, kendinizi ve geçmişinizi tanıtacak bir özgeçmiş hazırlayın. Üçüncü olarak, işe uygun giysiler seçin ve görüşme günü erken kalkın. Son olarak, görüşme günü kendinizi rahatlatın ve sorulara açık ve özlü cevaplar vermeye hazır olun."
+   },
+   {
+    "code": "batch2-tr-031",
+    "answer": "Önce iş ilanını dikkatlice okuyun ve işin gerektirdiği becerilere sahip olduğunuzu gösterin. İkinci olarak şirketi ve işi araştırın, işinize uygun bir pozisyon için neden uygun olduğunuzu açıklayın. Üçüncü olarak özgeçmişinizi ve referanslarınızı hazırlayın, işe alım yöneticisiyle ilgili bilgi edinin. Son olarak giyim kuşamınıza dikkat edin, pozitif ve güvenilir bir izlenim bırakın."
+   },
+   {
+    "code": "batch2-tr-100",
+    "answer": "Öncelikle şirket hakkında bilgi toplayın, iş tanımını ve beklentileri öğrenin. Ardından özgeçmişinizi ve motivasyon mektubunuzu güncelleyin, olası sorulara hazırlıklı olun. Görüşme günü temiz ve uygun kıyafet giyin, zamanında varın ve pozitif, profesyonel bir tutum sergileyin."
+   },
+   {
+    "code": "batch2-tr-107",
+    "answer": "İş görüşmesine hazırlanmak için, öncelikle işin gerektirdiği becerileri ve bilgileri öğrenin. İkinci olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Üçüncü olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Dördüncü olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Beşinci olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Altıncı olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Yedinci olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Sekizinci olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Dokuzuncu olarak, işin gerektirdiği becerileri ve bilgileri öğrenin. Onuncu olarak, işin gerektirdiği becerileri ve bilgileri öğrenin."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "how-5",
+  "question": "Geleneksel Türk usulü çay nasıl demlenir, açıklayın.",
+  "key_points": "Double teapot (çaydanlık): water boils in the lower pot, tea leaves in the upper pot; boiling water poured over leaves; steeps about 10-15 minutes over low heat/steam; served in small tulip glasses, strong brew diluted with hot water to taste.",
+  "answers": [
+   {
+    "code": "batch2-tr-061",
+    "answer": "Geleneksel Türk usulü çay demlenirken önce tencereye su konur ve kaynatılır. Kaynayan suya bir miktar çay konur ve kısık ateşte 5-10 dakika demlenir. Demlenen çay süzgeçten geçirilir ve fincanlara doldurulur. Çay, sıcak olarak servis edilir."
+   },
+   {
+    "code": "batch2-tr-091",
+    "answer": "Çay demlendirirken, çay çantası üzerine 1-2 dökme çay çantası kadar çay tozu alın ve 1 litre sıcak su ile karıştırın. Çayı 3-4 dakika boyunca 100-120 dereceye kadar yüksek ateşte demlendirin. Çayı 1-2 dakika boyunca ateşten alın ve servis için hazırlayın. Çayı içerken, çay çantası üzerine 1-2 dökme çay çantası kadar çay tozu alın ve 1 litre sıcak su ile karıştırın. Çayı 3-4 dakika boyunca 100-120 dereceye kadar yüksek ateşte demlendirin. Çayı 1-2 dakika boyunca ateşten alın ve servis için hazırlayın."
+   },
+   {
+    "code": "batch2-tr-099",
+    "answer": "Çay demlemek için çaydanlık, çay fincanları ve çay kaşığı gereklidir. Önce çaydanlığın içini suyla doldurun ve ateşe koyun. Su kaynamaya başlayınca çay kaşığıyla çay yaprağını ekleyin ve 2‑3 dakika demlenmesini bekleyin. Çayın rengi koyulaştığında çaydanlığı ocaktan alın, çay fincanlarını ılık suyla yıkayın ve çayı fincanlara dökün. Çayın üzerine limon, şeker veya nane gibi istediğiniz malzemeleri ekleyebilirsiniz."
+   },
+   {
+    "code": "batch2-tr-108",
+    "answer": "Geleneksel Türk usulü çay demlemek için öncelikle çaydanlıkta kaynar su koyun. Çaydanlıkta çayın 1/3’ü kadar çay koyun ve kaynar su ekleyin. Çaydanlığı kapatın ve 3-5 dakika bekletin. Çayın demlenme süresi, kişinin tercihine göre ayarlanabilir. Çayın demlenme süresi uzadıkça daha yoğun bir tat elde edersiniz. Çaydanlığı açtığınızda çayın üstünde oluşan köpüğü çıkarın. Çaydanlığı kapatın ve çayın demlenme süresini 1-2 dakika daha uzatın. Çayın demlenme süresi uzadıkça daha yoğun bir tat elde edersiniz. Çaydanlığı açtığınızda çayın üstünde oluşan köpüğü çıkarın. Çaydanlığı kapatın ve çayın demlenme süresini 1-2 dakika daha uzatın. Çayın demlenme süresi uzadıkça daha yoğun bir tat elde edersiniz. Çaydanlığı açtığınızda çayın üstünde oluşan köpüğü çıkarın. Çaydanlığı kapatın ve çayın demlenme süresini 1-2 dakika daha uzatın. Çayın demlenme süresi uzadıkça daha yoğun bir tat elde edersiniz. Çaydanlığı açtığınızda çayın üstünde oluşan köpüğü çıkarın. Çaydanlığı kapatın ve çayın demlenme süresini 1-2 dakika daha uzatın. Çayın demlenme süresi uzadıkça daha yoğun bir tat elde edersiniz. Çaydanlığı açtığınızda çayın üstünde oluşan köpüğü çıkarın. Çaydanlığı kapatın ve çayın demlenme süresini 1-2 dakika daha uzatın. Çayın demlenme süresi uzadıkça daha yoğun bir tat elde edersiniz. Çaydanlığı açtığınızda çayın üstünde oluşan köpüğü çıkarın. Çaydanlığı kap"
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "reason-1",
+  "question": "Bir çiftçinin 17 koyunu var. 9'u hariç hepsi kaçıyor. Geriye kaç koyun kalır? Gerekçenizi açıklayın.",
+  "key_points": "9 sheep are left ('all but 9' means 9 stay). Answering 8 is wrong.",
+  "answers": [
+   {
+    "code": "batch2-tr-096",
+    "answer": "9 koyun. Çünkü 9'u hariç hepsi kaçıyor, yani 9 koyun geri kalıyor."
+   },
+   {
+    "code": "batch2-tr-109",
+    "answer": "17 koyunun 9'u hariç hepsi kaçtığına göre, geriye kalan koyun sayısı 9'dur. Çünkü “9'u hariç” ifadesi, 9 koyunun kaçmadığını, diğer 8'inin kaçtığını gösterir; toplam 17'den 8 çıkarıldığında 9 kalır."
+   },
+   {
+    "code": "batch2-tr-111",
+    "answer": "17 koyundan 9'u kaçtığı için geriye 8 koyun kalır. Çünkü 17 - 9 = 8'dir."
+   },
+   {
+    "code": "batch2-tr-119",
+    "answer": "Çiftçinin 17 koyunu var. 9'u hariç hepsi kaçıyor demek, 17'den 9'u çıkartmak anlamına gelir. 17 - 9 = 8. Bu nedenle, geriye 8 koyun kalır. Çünkü 9 koyun kaçtığı için, geriye 17'den 9'u çıkardığımızda 8 koyun kalmış olur."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "reason-2",
+  "question": "Bugün çarşamba ise 10 gün sonra hangi gün olur? Açıklayın.",
+  "key_points": "Saturday (cumartesi): 10 days = 1 week + 3 days; Wednesday + 3 = Saturday.",
+  "answers": [
+   {
+    "code": "batch2-tr-008",
+    "answer": "10 gün sonra çarşamba değil, perşembe olur. Çünkü hafta 7 gün sürer ve 10 gün 1 hafta 3 gün eder. Bu yüzden 10 gün sonraki gün perşembe olur."
+   },
+   {
+    "code": "batch2-tr-070",
+    "answer": "Çarşamba günü 10 gün sonra Cuma günü olur. Çünkü çarşamba günü 3. gün ve 10 gün sonra 13. gün olur. 13. gün Cuma günüdür."
+   },
+   {
+    "code": "batch2-tr-090",
+    "answer": "10 gün, 1 tam hafta (7 gün) ve 3 ek gündür. Çarşamba’dan bir hafta sonra yine Çarşamba olur. Ek 3 gün eklenince Çarşamba → Perşembe → Cuma → Cumartesi. Dolayısıyla 10 gün sonra Cumartesi günüdür."
+   },
+   {
+    "code": "batch2-tr-112",
+    "answer": "Bugün çarşamba ise 10 gün sonra cumartesi olur. Çünkü bir haftada 7 gün vardır ve 10 gün 14 günün yarısıdır. 14 gün 2 haftaya eşittir. 2 hafta 2 çarşambaya eşittir. 2 çarşamba 1 cumartesiye eşittir."
+   },
+   {
+    "code": "batch2-tr-115",
+    "answer": "Bugün çarşamba ise, 7 gün sonra yine çarşamba olur. 10 gün, 7 günden 3 gün fazladır. Bu nedenle, 3 gün ileri sayarsak perşembe, cuma, cumartesi ve pazar olur. 10 gün sonra pazar günü olur."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "reason-3",
+  "question": "Ali, Veli'den uzundur. Veli, Can'dan uzundur. En kısa kim? Açıklayın.",
+  "key_points": "Can is the shortest (Ali > Veli > Can).",
+  "answers": [
+   {
+    "code": "batch2-tr-032",
+    "answer": "Ali, Veli'den uzundur. Veli, Can'dan uzundur. Bu iki cümleden, Ali'nin Can'dan uzun olduğu anlaşılır."
+   },
+   {
+    "code": "batch2-tr-036",
+    "answer": "Ali, Veli'den uzundur. Veli, Can'dan uzundur. Bu ifadeler, uzunluk kavramını ifade eder. Uzunluk, bir nesnenin uzunluğu veya uzunluğu ile ilgili özelliklerini ifade eder. Bu ifadeler, Ali'nin Veli'den uzundur ve Veli'nin Can'dan uzundur ifadelerini ifade eder. Bu ifadeler, uzunluk kavramını ifade eder. Uzunluk, bir nesnenin uzunluğu veya uzunluğu ile ilgili özelliklerini ifade eder. Bu ifadeler, Ali'nin Veli'den uzundur ve Veli'nin Can'dan uzundur ifadelerini ifade eder. Bu ifadeler, uzunluk kavramını ifade eder. Uzunluk, bir nesnenin uzunluğu veya uzunluğu ile ilgili özelliklerini ifade eder. Bu ifadeler, Ali'nin Veli'den uzundur ve Veli'nin Can'dan uzundur ifadelerini ifade eder. Bu ifadeler, uzunluk kavramını ifade eder. Uzunluk, bir nesnenin uzunluğu veya uzunluğu ile ilgili özelliklerini ifade eder. Bu ifadeler, Ali'nin Veli'den uzundur ve Veli'nin Can'dan uzundur ifadelerini ifade eder. Bu ifadeler, uzunluk kavramını ifade eder. Uzunluk, bir nesnenin uzunluğu veya uzunluğu ile ilgili özelliklerini ifade eder. Bu ifadeler, Ali'nin Veli'den uzundur ve Veli'nin Can'dan uzundur ifadelerini ifade eder. Bu ifadeler, uzunluk kavramını ifade eder. Uzunluk, bir nesnenin uzunluğu veya uzunluğu ile ilgili özellik"
+   },
+   {
+    "code": "batch2-tr-081",
+    "answer": "Ali > Veli ve Veli > Can olduğuna göre, Ali > Veli > Can sıralaması elde edilir. Bu durumda en kısa kişi Can'dır."
+   },
+   {
+    "code": "batch2-tr-085",
+    "answer": "Ali, Veli'den uzundur. Veli, Can'dan uzundur. Bu iki cümle, Ali'nin Veli'den uzun olduğunu ve Veli'nin Can'dan uzun olduğunu söyler. Ancak, bu cümlelerden Ali'nin Can'dan uzun olup olmadığına dair bir bilgi yoktur. Dolayısıyla, en kısa olanın kim olduğu kesin olarak belirlenemez."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "reason-4",
+  "question": "Bir gömlek %20 indirimden sonra 400 liraya satılıyor. İndirimsiz fiyatı neydi? Gerekçenizi gösterin.",
+  "key_points": "500 lira: 400 is 80% of the original, 400 / 0.8 = 500. Answering 480 is wrong.",
+  "answers": [
+   {
+    "code": "batch2-tr-025",
+    "answer": "İndirimsiz fiyat 500 liradır. Çünkü %20 indirim, orijinal fiyatın %20’si kadar bir azalma demektir. 500 × 0,80 = 400 TL, bu da verilen indirimli fiyatı verir."
+   },
+   {
+    "code": "batch2-tr-055",
+    "answer": "İndirimsiz fiyatı 500 lira. Çünkü 400 lira, 500 lira'nın %20'si. 500 lira'nın %20'si 100 lira. 500 lira - 100 lira = 400 lira."
+   },
+   {
+    "code": "batch2-tr-076",
+    "answer": "İndirimsiz fiyatı bulmak için indirimli fiyatı 100’e bölüp 100’e eklememiz gerekir. 400/100+20=500 lira."
+   },
+   {
+    "code": "batch2-tr-118",
+    "answer": "Gömlek indirimsiz fiyatı 500 lira. Gömlek %20 indirimden sonra 400 lira satıldığı için, indirimsiz fiyatı 400 lira + %20 indirim = 400 lira + 80 lira = 480 lira. Ancak, indirimsiz fiyatı 500 lira olduğu için, indirim miktarı 500 lira - 400 lira = 100 lira. Bu nedenle, indirim oranı %20'dir ve indirimsiz fiyat 500 lira'dır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "reason-5",
+  "question": "Yazın dondurma satışları ile boğulma vakaları birlikte artar. Bundan dondurmanın boğulmaya yol açtığı sonucunu çıkarmak neden yanlıştır?",
+  "key_points": "Correlation is not causation; a third factor (hot weather / summer) increases both ice cream sales and swimming.",
+  "answers": [
+   {
+    "code": "batch2-tr-001",
+    "answer": "Dondurma satışları ve boğulma vakaları arasında bir ilişki olabilir, ancak bu ilişki dondurmanın boğulmaya neden olduğu anlamına gelmez. Bu iki olay arasında bir ilişki varsa, bu ilişkiyi açıklamak için başka faktörler de olabilir. Örneğin, yazın dondurma satışları ve boğulma vakaları arasında bir ilişki varsa, bu ilişkiyi açıklamak için yazın daha fazla insan su sporları yapma eğiliminde olmasından kaynaklanıyor olabilir."
+   },
+   {
+    "code": "batch2-tr-049",
+    "answer": "Bu, \"yanlış neden\" (post hoc ergo propter hoc) olarak bilinen bir mantık hatasıdır. İki olayın birlikte gerçekleşmesi, birinin diğerine neden olduğu anlamına gelmez. Yaz aylarında hem dondurma satışları hem de boğulma vakaları artar çünkü her ikisi de sıcak hava ve insanların daha fazla dışarıda olmasıyla ilişkilidir. Dondurma yemek boğulmaya neden olmaz, sadece her ikisi de aynı zamanda meydana gelir."
+   },
+   {
+    "code": "batch2-tr-072",
+    "answer": "Dondurma satışları ile boğulma vakaları arasındaki ilişki, ikisinin de yazın artmasıyla açıklanabilir. Yazın sıcak havanın etkisiyle boğulma vakaları artar. Aynı zamanda sıcak havanın etkisiyle dondurma satışları da artar. Bu nedenle dondurmanın boğulmaya yol açtığı sonucunu çıkarmak yanlıştır."
+   },
+   {
+    "code": "batch2-tr-092",
+    "answer": "Dondurma satışları ile boğulma vakaları birlikte artmak, bu iki olay arasında doğrudan bir ilişki olduğunu ima etmektedir. Ancak, bu iki olay arasında doğrudan bir ilişki olmadığına dair birçok farklı faktör bulunmaktadır. Örneğin, yazın sıcak hava nedeniyle insanlar daha fazla dondurma alırlar, ancak bu dondurma boğulmaya yol açmamaktadır. Ayrıca, boğulma vakaları nedeniyle dondurma satışları artabilir, ancak bu da dondurmanın boğulmaya yol açtığı sonucunu çıkarmak için yeterli bir neden değildir. Bu nedenle, dondurma satışları ile boğulma vakaları birlikte artmak, bu iki olay arasında doğrudan bir ilişki olduğunu çıkarmak için yeterli bir neden değildir."
+   },
+   {
+    "code": "batch2-tr-110",
+    "answer": "Bu ilişki korelasyondur, nedensellik değildir. Yaz aylarında hem sıcak hava hem de dondurma tüketimi artar; aynı zamanda sıcak su yüzme havuzları ve denizlerde boğulma riski de yükselir. Dondurmanın boğulmaya neden olduğu kanıtlanmamıştır; bu yüzden iki olayın birlikte görülmesi bir nedensellik ilişkisi olarak yorumlanamaz."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "sci-1",
+  "question": "Gökyüzü neden mavidir?",
+  "key_points": "Rayleigh scattering: air molecules scatter short (blue) wavelengths of sunlight much more than long (red) ones.",
+  "answers": [
+   {
+    "code": "batch2-tr-047",
+    "answer": "Gökyüzünün mavisi, atmosferdeki moleküllerin mavi ışığı daha çok dağıtmasından kaynaklanır. Güneş ışığı atmosferden geçerken, mavi ışık diğer renklerden daha çok dağılır. Bu yüzden gökyüzü mavi görünür."
+   },
+   {
+    "code": "batch2-tr-093",
+    "answer": "Gökyüzü mavi gözükmesinin nedeni, atmosferdeki havanın kızılötesi ışığı yansıtmasıdır. Atmosferdeki gazlar ve partiküller kızılötesi ışığı yansıtırken, görünür ışığın kırmızı ve mor kısmı atmosferde tutulur. Bu nedenle gökyüzü mavi gözükür."
+   },
+   {
+    "code": "batch2-tr-104",
+    "answer": "Gökyüzü mavidir çünkü atmosfer, güneş ışığını farklı dalga boylarına göre dağıtır. Mavi ışık, kırmızı, sarı ve yeşil ışıklara göre daha kısa dalga boyuna sahip olduğu için, atmosfer tarafından daha fazla dağıtılmıştır. Bu nedenle gökyüzü mavidir."
+   },
+   {
+    "code": "batch2-tr-127",
+    "answer": "Güneş ışığı atmosferdeki moleküllerle çarpışarak kırılır. Kısa dalga boylu mavi ışık diğer renklerden daha çok kırıldığı için gökyüzü mavi görünür. Güneş doğarken ve batarken ışık daha uzun yol kat ettiği için kırmızı ve turuncu tonlar öne çıkar."
+   },
+   {
+    "code": "batch2-tr-129",
+    "answer": "Güneş ışığı, görünür ışık spektrumunda 7 renkten oluşur. Bu renkler mor, mavi, yeşil, sarı, turuncu, kırmızı ve pembedir. Güneş ışığı atmosferde bulunan gaz molekülleriyle çarpışır ve bu moleküller ışığı saçarak yansıtır. Mor ve mavi ışık dalga boyu en kısadır ve bu nedenle en çok saçılır. Bu yüzden gökyüzü mavi görünür."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "sci-2",
+  "question": "Aşılar vücudu hastalıklara karşı nasıl korur?",
+  "key_points": "Vaccine presents a harmless form/part of the pathogen (or instructions to make it); immune system produces antibodies and memory cells; on real infection the response is fast and strong.",
+  "answers": [
+   {
+    "code": "batch2-tr-015",
+    "answer": "Aşılar vücudunuzun hastalıklara karşı savaşmasını öğretir. Aşı, bir hastalığa karşı savaşmak için vücudunuzun kullanabileceği bir savunma sistemi oluşturur. Aşı, vücudunuzun hastalığa karşı savaşmak için gerekli olan antikorları üretmesini sağlar. Bu antikorlar, hastalığa karşı savaşmak için vücudunuzun kullanabileceği bir savunma sistemi oluşturur."
+   },
+   {
+    "code": "batch2-tr-043",
+    "answer": "Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en etkili araçlardır. Aşılar, vücudu hastalıklara karşı korumak için en"
+   },
+   {
+    "code": "batch2-tr-065",
+    "answer": "Aşılar, hastalığa neden olan mikroorganizmaların zayıflatılmış veya ölü hâlini içerir. Vücut bu maddeleri yabancı olarak algılar ve onlara karşı antikor üretir. Bu antikorlar, gerçek bir enfeksiyon olduğunda hastalığı önleyecek şekilde hazır bulunur."
+   },
+   {
+    "code": "batch2-tr-071",
+    "answer": "Aşılar, vücudun bağışıklık sistemini güçlendirerek hastalıklara karşı korur. Aşılar, hastalık yapan mikropların zayıflatılmış veya öldürülmüş formlarını içerir. Vücut bu mikropları tanır ve onları yok etmek için antikorlar üretir. Bu antikorlar, gerçek bir enfeksiyon durumunda vücudu korur. Aşılar, çocukluktan itibaren birçok hastalığa karşı koruma sağlar ve toplum sağlığını korumaya yardımcı olur."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "sci-3",
+  "question": "Fotosentez nedir ve neden önemlidir?",
+  "key_points": "Plants/algae use light energy (chlorophyll) to turn carbon dioxide and water into glucose and oxygen; it is the basis of food chains and the source of atmospheric oxygen.",
+  "answers": [
+   {
+    "code": "batch2-tr-050",
+    "answer": "Fotosentez, bitkilerin güneş ışığını kullanarak karbon dioksit ve suyu glikoz ve oksijene dönüştürme sürecidir. Bu süreç bitkilerin beslenme ve büyüme ihtiyaçlarını karşılar ve aynı zamanda atmosferdeki oksijen seviyelerini yükseltir. Fotosentez ayrıca bitkilerin hayvanlar ve insanlar için besin kaynağı olmasını sağlar."
+   },
+   {
+    "code": "batch2-tr-053",
+    "answer": "Fotosentez, bitkilerin güneş ışığı, su ve karbondioksit kullanarak kendi besinlerini ürettiği bir kimyasal süreçtir. Bu süreç, bitkilerin büyümesi ve hayatta kalması için gerekli olan glikoz ve oksijen üretir. Fotosentez, bitkilerin ve diğer fotosentetik organizmaların temel besin kaynağıdır ve oksijen üretimiyle atmosferdeki oksijen seviyesini korur. Ayrıca, fotosentez, karbon döngüsünde önemli bir rol oynar ve atmosferdeki karbondioksit seviyelerini düzenler."
+   },
+   {
+    "code": "batch2-tr-060",
+    "answer": "Fotosentez, bitkilerin güneş ışığını kullanarak su ve karbondioksitten glikoz ve oksijen üretmesidir. Bu süreç, bitkilerin besin kaynağı oluşturur ve atmosferdeki oksijen seviyesini artırır. Ayrıca, fotosentez sırasında açığa çıkan oksijen, solunum yapan canlılar için hayati öneme sahiptir."
+   },
+   {
+    "code": "batch2-tr-082",
+    "answer": "Fotosentez, bitkilerin güneş ışığını, suyu ve karbondioksiti kullanarak enerji üretme sürecidir. Bu süreç, bitkilerin besin ve oksijen üretiminde, atmosferdeki karbondioksit düzeyini düzenlemesinde ve dünyanın biyokimyasal döngüsünün temelini oluşturmasında önemlidir."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "sci-4",
+  "question": "Şimşeği neden gök gürültüsünü duymadan önce görürüz?",
+  "key_points": "Light travels far faster (about 300,000 km/s) than sound (about 340 m/s), so the flash arrives first.",
+  "answers": [
+   {
+    "code": "batch2-tr-086",
+    "answer": "Şimşek, ışık hızıyla hareket eder. Gök gürültüsü ise ses hızıyla hareket eder. Gök gürültüsü, şimşekin ışık hızından daha yavaş hareket etmesi nedeniyle, şimşek gözümüzde görüldüğüden daha önce duyulur."
+   },
+   {
+    "code": "batch2-tr-106",
+    "answer": "Şimşek, ışık hızıyla yayılırken, gök gürültüsü ses hızıyla yayılır. Işık, sesten çok daha hızlı yayılır. Bu yüzden şimşeği gök gürültüsünden önce görürüz."
+   },
+   {
+    "code": "batch2-tr-121",
+    "answer": "Şimşek ışığı ışık hızında yayılırken, gürültü ses hızında yayılır. Bu yüzden ışık gürültüden daha hızlı hareket ettiği için şimşeği görürüz."
+   },
+   {
+    "code": "batch2-tr-124",
+    "answer": "Işık, sesden çok daha hızlı yayılır. Şimşek ışığı saniyede yaklaşık 300 000 kilometre, ses ise sadece 340 metre/saniye hızla ilerler. Bu yüzden şimşek gördüğümüzde, sesin bize ulaşması için birkaç saniye bekleriz."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "sci-5",
+  "question": "Dünya'da mevsimler neden oluşur?",
+  "key_points": "Earth's axial tilt (about 23.5 degrees) as it orbits the Sun changes the angle and duration of sunlight; NOT the distance to the Sun.",
+  "answers": [
+   {
+    "code": "batch2-tr-051",
+    "answer": "Dünya'nın dönüşü ve eğimi nedeniyle güneş ışığının dünya üzerindeki dağılımı değişir. Güneş ışığının dünya üzerindeki dağılımı değiştiğinde, bazı bölgelerde daha fazla ışık ve sıcaklık, diğer bölgelerde daha az ışık ve sıcaklık oluşur. Bu değişimler, mevsimlerin oluşmasına neden olur."
+   },
+   {
+    "code": "batch2-tr-064",
+    "answer": "Dünya, kendi ekseni etrafında dönerken aynı zamanda Güneş etrafında elips şeklinde bir yörüngede döner. Bu yörünge, Dünya'nın ekseninin yörünge düzlemine göre yaklaşık 23,5 derece eğik olmasıyla birleşir. Bu eğiklik, bir yarımküreye Güneş ışınlarının daha dik, diğerine daha eğik gelmesine neden olur. Sonuç olarak bir yarımkürede yaz, diğerinde kış yaşanır ve mevsimler oluşur."
+   },
+   {
+    "code": "batch2-tr-080",
+    "answer": "Dünya'nın eksen eğikliği ve yörüngesi nedeniyle güneş ışınları yıl boyunca farklı açılarla Dünya'ya ulaşır. Bu, farklı bölgelerde farklı mevsimlerin oluşmasına neden olur. Örneğin, Kuzey Yarımküre'de yaz mevsimi, güneş ışınlarının daha dik açıyla geldiği ve daha uzun günlerin olduğu dönemde yaşanır."
+   },
+   {
+    "code": "batch2-tr-116",
+    "answer": "Dünya'nın ekseni 23,5 derece eğik olduğundan, Dünya Güneş'in etrafında dönerken farklı bölgeler farklı miktarda güneş ışığı alır. Bu nedenle, Dünya'nın farklı bölgelerinde farklı mevsimler oluşur. Örneğin, Kuzey Yarımküre'de yaz aylarında güneş ışığı daha fazla ve daha uzun süreli olduğundan, sıcaklıklar daha yüksektir. Güney Yarımküre'de ise kış aylarında güneş ışığı daha az ve daha kısa süreli olduğundan, sıcaklıklar daha düşüktür."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "sci-6",
+  "question": "Virüs ile bakteri arasındaki fark nedir?",
+  "key_points": "Bacteria are living single-celled organisms that reproduce on their own; viruses are much smaller and need a host cell to replicate; antibiotics work on bacteria, not viruses.",
+  "answers": [
+   {
+    "code": "batch2-tr-039",
+    "answer": "Virüsler canlı değildir, sadece DNA veya RNA içerir ve bu nedenle kendi kendilerini çoğaltamazlar. Bakteriler ise canlıdır, DNA içerir ve kendi kendilerini çoğaltabilirler. Virüsler sadece canlı hücrelere bulaşabilir ve onları enfekte edebilirler. Bakteriler ise canlı hücrelere ve canlı olmayan ortamlara da bulaşabilirler."
+   },
+   {
+    "code": "batch2-tr-040",
+    "answer": "Bakteriler tek hücreli canlı organizmalardır; kendi besinlerini üretir, çoğalabilir ve çoğu zaman antibiyotiklerle tedavi edilebilir. Virüsler ise hücre dışı olarak yaşayamaz; bir canlı hücreye girerek çoğalmak zorundadır ve antibiyotiklere karşı etkisizdir."
+   },
+   {
+    "code": "batch2-tr-079",
+    "answer": "Virüsler, bakterilerden daha küçük biyolojik varlıklardır. Virüsler, virüslerin içinde bulunan genetik malzeme olan DNA veya RNA ile beslenirler. Bakteriler ise, virüslerin içinde bulunan genetik malzeme olmadan, çevrelerinden beslenirler. Virüsler, bakterilerden daha hızlı bir şekilde çoğalabilirler ve daha fazla hastalık yaratabilirler."
+   },
+   {
+    "code": "batch2-tr-125",
+    "answer": "Virüsler ve bakteriler her ikisi de canlı organizmalardır, ancak yapıları ve davranışları farklıdır. Bakteriler tek hücreli canlılardır ve kendi DNA'larını ve RNA'larını içerirler. Virüsler ise protein kılıfları içinde DNA veya RNA içerirler ve kendi DNA'larını veya RNA'larını çoğaltmak için bir hücreye ihtiyaç duyarlar. Bakteriler kendi besinlerini üretirken, virüsler hücreye girdikten sonra hücrenin kendi enzimlerini kullanarak çoğalırlar."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "tr-1",
+  "question": "Mustafa Kemal Atatürk kimdir ve en önemli başarıları nelerdir?",
+  "key_points": "Founder and first president of the Republic of Türkiye (1923); led the Turkish War of Independence; major reforms (Latin alphabet 1928, secularism, legal and educational reforms, women's rights).",
+  "answers": [
+   {
+    "code": "batch2-tr-017",
+    "answer": "Mustafa Kemal Atatürk, Türkiye Cumhuriyeti’nin kurucusu ve ilk cumhurbaşkanıdır. En önemli başarıları arasında Türk ordusunu yenilmez hâle getiren Kurtuluş Savaşı, Türkiye’yi modern bir devlet hâline getiren Cumhuriyet’in ilan edilmesi ve laik, demokratik bir toplum inşa etme çabaları sayılabilir."
+   },
+   {
+    "code": "batch2-tr-044",
+    "answer": "Mustafa Kemal Atatürk, Türk Kurtuluş Savaşı'nın lideri ve Türkiye Cumhuriyeti'nin kurucusudur. En önemli başarıları arasında Türk milletinin bağımsızlık mücadelesini yönetmesi, Türkiye Cumhuriyeti'ni kurması, kadınlara seçme ve seçilme hakkı vermesi, eğitim ve hukuk alanında önemli reformlar yapması ve modern Türkiye'nin temellerini atması sayılabilir."
+   },
+   {
+    "code": "batch2-tr-054",
+    "answer": "Mustafa Kemal Atatürk, 1881’de Selanik’te doğmuş, Osmanlı ordusunda subay olarak görev yapmış ve I. Dünya Savaşı’nda kahramanlık göstermiştir. 1919’da Samsun’a çıkarak Kurtuluş Savaşı’nı başlatmış, 1923’te Türkiye Cumhuriyeti’nin kurucusu ve ilk başkanı olmuştur. En büyük başarıları arasında bağımsız bir Türkiye’nin kurulması, laik ve modern bir devlet yapısının oluşturulması, alfabe reformu, kadın haklarının tanınması ve eğitim sisteminin yeniden düzenlenmesi sayılabilir."
+   },
+   {
+    "code": "batch2-tr-094",
+    "answer": "Mustafa Kemal Atatürk, Türkiye Cumhuriyeti'nin kurucusu ve ilk cumhurbaşkanıdır. 1919'da başlayan Kurtuluş Savaşı'nda liderlik etti ve 1923'te Türkiye Cumhuriyeti'nin kurulmasına katkıda bulundu. Atatürk, modern Türkiye'nin temellerini attı ve laiklik, kadın hakları ve eğitim gibi alanlarda önemli reformlar yaptı. En önemli başarıları arasında Türk Kurtuluş Savaşı'nı kazanması, cumhuriyetin ilanı, Türk alfabesinin Latin alfabesine dönüştürülmesi ve kadınlara oy hakkı tanınması yer alır."
+   },
+   {
+    "code": "batch2-tr-123",
+    "answer": "Mustafa Kemal Atatürk, Türkiye Cumhuriyeti’nin kurucusu ve ilk Cumhurbaşkanıdır. En önemli başarıları arasında, Türkiye’nin Cumhuriyeti’nin kurulmasına katkıda bulunması, Türkçe alfabesinin modernleştirilmesi, kadın haklarının ilerletilmesi, din ve siyaset ayrımının kurulması, Türkiye’nin modernleşmesi ve dünyaca ünlü bir lider olması yer almaktadır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "tr-2",
+  "question": "İstanbul Boğazı'nın İstanbul ve dünya ticareti açısından önemi nedir?",
+  "key_points": "Strait connecting the Black Sea to the Sea of Marmara (and on to the Mediterranean); separates Europe and Asia and runs through Istanbul; only sea outlet for Black Sea countries, major shipping route; governed by the Montreux Convention (optional).",
+  "answers": [
+   {
+    "code": "batch2-tr-022",
+    "answer": "İstanbul Boğazı, Avrupa ve Asya'yı birbirine bağlayan stratejik bir geçittir. Bu nedenle, dünya ticaretinde önemli bir rol oynar. Boğaz, petrol, doğalgaz ve diğer ham maddelerin taşınmasında kritik bir yoldur. Ayrıca, Boğaz'ın geçiş ücretleri, Türkiye'nin önemli bir gelir kaynağıdır."
+   },
+   {
+    "code": "batch2-tr-059",
+    "answer": "İstanbul Boğazı, Karadeniz'i Marmara Denizi'ne ve buradan da Ege Denizi'ne bağlayan doğal bir geçittir. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek doğal geçiş noktasıdır. İstanbul Boğazı, İstanbul'un Avrupa ve Asya kıtalarını birbirine bağlayan tek"
+   },
+   {
+    "code": "batch2-tr-067",
+    "answer": "Boğaz, İstanbul'u iki kıta arasında bağlayan doğal bir geçittir. Bu geçit, Asya ve Avrupa arasındaki deniz ticaretini kısaltır ve gemilerin güvenli bir şekilde geçmesini sağlar. Ayrıca Boğaz, İstanbul'un turizm ve kültür açısından da önemli bir çekim noktasıdır."
+   },
+   {
+    "code": "batch2-tr-083",
+    "answer": "İstanbul Boğazı, İstanbul'un ve dünya ticareti açısından önemli bir geçiş noktasıdır. Boğaz, İstanbul'un kuzeyindeki Avrupa ve güneyindeki Asya arasında bir bağlantı noktasıdır. Bu nedenle, Boğaz, İstanbul'un ticaret ve ekonomik gelişimi için önemli bir rol oynamaktadır. Ayrıca, Boğaz, dünya ticareti açısından önemli bir geçiş noktasıdır. Bu nedenle, Boğaz, dünya ticareti açısından önemli bir rol oynamaktadır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "tr-3",
+  "question": "1928 Harf Devrimi nedir ve neden yapılmıştır?",
+  "key_points": "Replaced the Arabic-based Ottoman script with a Latin-based Turkish alphabet (29 letters) in 1928; aims: raise literacy, better fit Turkish sounds, modernisation.",
+  "answers": [
+   {
+    "code": "batch2-tr-009",
+    "answer": "Harf Devrimi, 1928 yılında Türkiye’de Latin alfabesinin Türkçeye uyarlanmasıyla gerçekleşen bir dil reformudur. Bu reform, okuma‑yazma oranını artırmak, eğitim ve iletişimi kolaylaştırmak, uluslararası alanda daha iyi anlaşılabilir hâle gelmek ve eski Osmanlı alfabesinin karmaşıklığını ortadan kaldırmak amacıyla yapılmıştır."
+   },
+   {
+    "code": "batch2-tr-019",
+    "answer": "1928 Harf Devrimi, Türk alfabesinin Latin alfabesine geçişini ifade eder. Bu devrim, Türkçenin daha kolay okunması ve yazılması için yapılmıştır. Önceki Arap alfabesi yerine Latin alfabesi kullanılması, Türkçenin uluslararası alanda daha kolay anlaşılmasını sağlamıştır."
+   },
+   {
+    "code": "batch2-tr-030",
+    "answer": "1928 Harf Devrimi, Türk alfabesinin Latin harflerine geçiş sürecidir. Bu devrim, Arap alfabesinin yerine Latin harflerini getirerek okuma yazma oranını artırmak, modernleşmeyi sağlamak ve Türkiye'yi Batı dünyasına daha yakın hâle getirmek amacıyla yapılmıştır."
+   },
+   {
+    "code": "batch2-tr-057",
+    "answer": "1928 Harf Devrimi, Türkiye’de 1928 yılında Latin alfabesine geçişi içeren bir reformdur. Bu reform, Osmanlı Türkçesi’nin Arap harflerinden Latin harflerine geçişini öngörüyordu. Bu reform, Türk dilinin daha kolay öğrenilmesini ve yazılmasını sağlamak amacıyla yapılmıştır."
+   },
+   {
+    "code": "batch2-tr-126",
+    "answer": "1928 Harf Devrimi, Türkçe yazımında kullanılan harflerin ve yazım kurallarının yeniden düzenlenmesi ve standartlaşmasıdır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır. Bu devrim, Türkçe yazımında daha düzenli ve uygun bir yazım kuralları oluşturmak amacıyla yapılmıştır"
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "tr-4",
+  "question": "Kapadokya'yı tanıtın ve neden turist çektiğini açıklayın.",
+  "key_points": "Region in Central Anatolia (Nevşehir area); fairy chimneys formed by erosion of volcanic tuff; rock-cut churches, cave dwellings, underground cities; hot-air balloon rides; Göreme is a UNESCO World Heritage site.",
+  "answers": [
+   {
+    "code": "batch2-tr-016",
+    "answer": "Kapadokya, Türkiye'nin orta kesiminde yer alan bir bölgedir. Özellikle konik şekilli kaya tepeleri, mağara evleri ve tarihi yerleşim yerleriyle ünlüdür. Bölge, doğal güzellikleri, tarihi ve kültürel mirası, balon turları ve termal kaynaklarıyla turistleri çekmektedir."
+   },
+   {
+    "code": "batch2-tr-042",
+    "answer": "Kapadokya, Türkiye’nin Nevşehir ilinde bulunan bir bölgedir. En belirgin özelliği, volkanik patlamalarla oluşan devasa tüf dağları ve bu dağların içinde yer alan doğal mağaralardır. Bu mağaralar, binlerce yıldır insanlar tarafından konut, kilise ve hatta yeraltı şehirleri olarak kullanılmıştır. Bölge ayrıca sıcak hava balonlarıyla ünlüdür; sabahın erken saatlerinde binlerce balon aynı anda gökyüzüne yükselir. Bu benzersiz coğrafya, tarih ve kültürel miras, Kapadokya’yı dünyanın en ilgi çekici turistik destinasyonlarından biri yapar."
+   },
+   {
+    "code": "batch2-tr-087",
+    "answer": "Kapadokya, Türkiye'nin Anadolu Yarımadası'nda bulunan bir bölgedir. Bu bölge, yüzyıllar boyunca insanların yaşadığı ve yerleştiği yerlerden biridir. Kapadokya'nın turist çekici özellikleri arasında, bu bölgedeki tarihi yapılar, doğal güzellikler ve farklı kültürler yer almaktadır. Bu bölgede bulunan tarihi yapılar, eski Roma ve Bizans dönemlerinden kalma kiliseler, kaleler ve tapınaklar gibi yapılar yer almaktadır. Ayrıca, Kapadokya'nın doğal güzellikleri arasında, bu bölgedeki dağlar, dağ yolu ve dağ yolu üzerindeki köyler yer almaktadır. Bu bölgede bulunan farklı kültürler, Türkiye'nin farklı bölgelerinden gelen insanların yaşadığı ve yerleştiği yerlerden biridir. Bu nedenle, Kapadokya, turistlerin ilgi çekici bir bölge olarak tanınmaktadır."
+   },
+   {
+    "code": "batch2-tr-114",
+    "answer": "Kapadokya, Türkiye'nin İç Anadolu bölgesinde yer alan bir bölgedir. Bölge, volkanik patlamalar sonucu oluşan peribacaları ve peri bacaları olarak bilinen doğal oluşumlarıyla ünlüdür. Kapadokya, aynı zamanda tarihi kiliseler, mağara evler ve şaraphanelerle de ünlüdür. Bölge, turistik açıdan popülerdir ve her yıl binlerce turist çeker. Kapadokya'nın turistik açıdan popüler olmasının nedenleri arasında doğal güzellikleri, tarihi ve kültürel zenginlikleri, uygun fiyatlı konaklama ve yemek seçenekleri ve kolay ulaşım imkânları yer alır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "tr-5",
+  "question": "Türkçede ünlü uyumu nedir? Bir örnekle açıklayın.",
+  "key_points": "Vowels within a word and its suffixes agree in frontness/backness (and rounding); e.g. plural suffix: ev-ler vs kitap-lar. A correct example is required.",
+  "answers": [
+   {
+    "code": "batch2-tr-005",
+    "answer": "Ünlü uyumu, bir kelimenin içindeki ünlülerin (a, e, ı, i, o, u) birbirine uyumlu olmasını sağlayan bir kuruldur. Örneğin “ev” kelimesinde “e” ve “v” harfi uyumludur; “evde” gibi birleşik kelimelerde de aynı uyum korunur."
+   },
+   {
+    "code": "batch2-tr-024",
+    "answer": "Türkçede ünlü uyumu, bir kelimenin son hecesindeki ünlüyle, bu kelimeyle birleşen kelimenin ilk hecesindeki ünlü arasında uyum sağlanmasıdır. Örneğin, \"kitap\" kelimesinin son hecesindeki \"a\" ünlü ile \"masa\" kelimesinin ilk hecesindeki \"a\" ünlü uyumludur. Bu nedenle, \"kitap masası\" şeklinde birleşir."
+   },
+   {
+    "code": "batch2-tr-038",
+    "answer": "Türkçede ünlü uyumu, bir kelimenin son hecesinde hangi ünlünün bulunabileceğini belirleyen bir kuraldır. Bu kurallara göre, bir kelimenin son hecesinde hangi ünlünün bulunabileceği, kelimenin kökünün son harfine göre değişir. Örneğin, “-a” ile biten kelimelerin son hecesinde “a” veya “e” ünlüsü bulunabilir. “-i” ile biten kelimelerin son hecesinde “i” veya “ı” ünlüsü bulunabilir. “-u” ile biten kelimelerin son hecesinde “u” veya “ü” ünlüsü bulunabilir. “-o” ile biten kelimelerin son hecesinde “o” veya “ö” ünlüsü bulunabilir."
+   },
+   {
+    "code": "batch2-tr-077",
+    "answer": "Türkçede ünlü uyumu, aynı ünlü harflerden oluşan ve birbirine benzeyen kelime çiftlerinin söylenişindeki benzerlikleridir. Örneğin, “kedi” ve “kedi” kelimesi, “kedi” ve “kedi” kelimesi gibi söylenir. Bu, Türkçede ünlü uyumu özelliğidir."
+   },
+   {
+    "code": "batch2-tr-122",
+    "answer": "Ünlü uyumu, bir kelimedeki ünlülerin (a, e, ı, i, o, ö, u, ü) belirli bir düzen içinde olması kuralıdır. Örneğin, \"kalem\" kelimesinde kalın ünlüler (a, ı, o, u) bir arada olduğu için bu kelime büyük ünlü uyumuna uyar. \"Kitap\" kelimesinde ise ince ünlüler (e, i, ö, ü) bir arada olduğu için bu kelime de küçük ünlü uyumuna uyar."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "tr-6",
+  "question": "Türk mutfağının temel özellikleri nelerdir? Örnek verin.",
+  "key_points": "Rich, regionally diverse, Ottoman heritage; examples such as kebabs, meze, olive-oil dishes, dolma/sarma, börek, baklava, yogurt, tea and Turkish coffee.",
+  "answers": [
+   {
+    "code": "batch2-tr-004",
+    "answer": "Türk mutfağının temel özellikleri şunlardır: bol miktarda baharat kullanımı, et ve sebze ağırlıklı yemekler, yemeklerin genellikle haşlanmış veya kızartılmış olması, yemeklerin genellikle yuvarlak veya oval şekilli olması, yemeklerin genellikle bol miktarda soslu olması. Örnek olarak, kebap, pilav, börek, mantı, lahmacun, çiğ köfte, kızartma, çorba, salata, tatlı vb. verilebilir."
+   },
+   {
+    "code": "batch2-tr-026",
+    "answer": "Türk mutfağı, et, sebze, tahıl ve baharat gibi çeşitli malzemeleri bir araya getirerek zengin bir lezzet yelpazesi sunar. Örneğin, etli pilav, köfte, börek, lahmacun, kebap ve baklava gibi yemekler bu çeşitliliği gösterir."
+   },
+   {
+    "code": "batch2-tr-048",
+    "answer": "Türk mutfağının temel özellikleri, çeşitli lezzetler, mevsimlik yemekler, aile gelenekleri ve kültürel miraslarıdır. Örneğin, çiğ köfte, dolma, pide, kebap, pilav, tarhana çorbası, baklava gibi yemekler Türk mutfağının temel unsurlarını oluşturur."
+   },
+   {
+    "code": "batch2-tr-058",
+    "answer": "Türk mutfağının temel özellikleri şunlardır: 1) Yemeklerin genellikle mevsimlik malzemelerle hazırlanması, 2) Yemeklerin genellikle sıcak ve lezzetli olması, 3) Yemeklerin genellikle soslarla servis edilmesi, 4) Yemeklerin genellikle bol ve tatlı olması, 5) Yemeklerin genellikle soslarla servis edilmesi. Örneğin, pilav, kebap, dolma ve baklava gibi yemekler Türk mutfağının temel özelliklerini yansıtır."
+   },
+   {
+    "code": "batch2-tr-073",
+    "answer": "Türk mutfağı, et, sebze ve tahıl gibi malzemeleri kullanarak çeşitli yemekler sunar. Türk mutfağının temel özellikleri arasında et yemekleri, pilavlar, çorbalar, tatlılar ve içecekler bulunur. Türk mutfağının en ünlü yemekleri arasında kebap, döner, pilav, çorba, baklava ve ayran sayılabilir."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "world-1",
+  "question": "Birinci Dünya Savaşı'nın başlıca nedenleri nelerdir?",
+  "key_points": "Alliance systems, militarism/arms race, imperial rivalry, nationalism; trigger: assassination of Archduke Franz Ferdinand in Sarajevo, 1914.",
+  "answers": [
+   {
+    "code": "batch2-tr-010",
+    "answer": "Birinci Dünya Savaşı'nın başlıca nedenleri arasında Avusturya-Macaristan İmparatorluğu'nun Sırbistan'a karşı açtığı savaş, Almanya'nın Fransa'ya karşı açtığı savaş ve İngiltere'nin Almanya'ya karşı açtığı savaş yer alır. Bu savaşlar, Avusturya-Macaristan İmparatorluğu'nun Sırbistan'a karşı açtığı savaşın ardından patlak veren Birinci Dünya Savaşı'nın nedenleri arasında yer alır."
+   },
+   {
+    "code": "batch2-tr-046",
+    "answer": "Birinci Dünya Savaşı'nın başlıca nedenleri arasında Avusturya-Macaristan İmparatorluğu'nun Bosna-Hersek'i işgal etmesi, Almanya'nın Fransa'ya karşı bir savaş planı hazırlaması, Rusya'nın Sırbistan'ı desteklemesi ve İngiltere'nin Almanya'nın deniz gücünü engellemek için Fransa ile ittifak kurması yer alır."
+   },
+   {
+    "code": "batch2-tr-078",
+    "answer": "Birinci Dünya Savaşı'nın başlıca nedenleri arasında Almanya'nın Avrupa'daki egemenliğini artırmak istemesi, İtalya'nın İtalya Krallığı'na katılması, Rusya'nın Avrupa'daki egemenliğini artırmak istemesi, Fransa'nın Almanya'nın egemenliğini artırmak istemesi ve İngiltere'nin Almanya'nın egemenliğini artırmak istemesi sayılabilir. Ayrıca, Avrupa'daki güç dengesinin bozulması ve Avrupa'daki güçlerin birbirlerine karşı çıkarları nedeniyle savaşın patlak vermesi de önemli nedenlerdir."
+   },
+   {
+    "code": "batch2-tr-088",
+    "answer": "Birinci Dünya Savaşı'nın başlıca nedenleri, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar arası rekabet ve mücadele, Avrupa'da 19. yüzyılın sonlarından itibaren gelişen siyasi, ekonomik ve toplumsal gelişmeler, imparatorluklar"
+   },
+   {
+    "code": "batch2-tr-120",
+    "answer": "Savaşın temel nedenleri arasında ulusal egemenlik, ekonomik rekabet ve imparatorluklar arasındaki güç mücadelesi sayılabilir. Ayrıca, Almanya'nın 1914'te Avusturya-Macaristan'a destek vermesi ve Rusya'nın buna karşılık çıkması gibi olaylar da çatışmayı tetiklemiştir."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "world-2",
+  "question": "Enflasyon nedir ve sıradan insanları nasıl etkiler?",
+  "key_points": "Sustained general rise in prices; reduces purchasing power, erodes savings and fixed incomes, raises cost of living.",
+  "answers": [
+   {
+    "code": "batch2-tr-006",
+    "answer": "Enflasyon, bir ülkenin genel fiyat seviyesinin sürekli yükselmesi demektir. Bu, para biriminin değerinin düşmesi ve dolayısıyla aynı miktarda paranın daha az şey satın alabilmesi anlamına gelir. Sıradan insanlar için enflasyon, gıda, konut, eğitim ve sağlık gibi temel ihtiyaçların fiyatlarının artmasıyla daha az para ile daha az şey satın alabilme anlamına gelir. Bu da yaşam standartlarının düşmesine ve ekonomik gücün azalmasına neden olur."
+   },
+   {
+    "code": "batch2-tr-007",
+    "answer": "Enflasyon, bir ülkedeki mal ve hizmetlerin fiyatlarının genel olarak artmasıdır. Bu, para biriminin değerinin düşmesine ve insanların satın alma gücünün azalmasına neden olur. Enflasyon, özellikle düşük gelirli insanları etkiler çünkü onlar daha az para kazanırlar ve daha fazla para harcamak zorunda kalırlar. Enflasyon aynı zamanda işsizlik ve yoksulluk gibi diğer sorunlara da yol açabilir."
+   },
+   {
+    "code": "batch2-tr-011",
+    "answer": "Enflasyon, para biriminin değerinin düşmesi ve ürünlerin fiyatlarının artmasıdır. Sıradan insanlar için enflasyon, para değerinin düşmesi ve ürünlerin fiyatlarının artması nedeniyle yaşadıkları zorluklarla karşı karşıya kalırlar. Enflasyon, para değerinin düşmesi nedeniyle para değerinin düşmesi ve ürünlerin fiyatlarının artması nedeniyle yaşadıkları zorluklarla karşı karşıya kalırlar."
+   },
+   {
+    "code": "batch2-tr-113",
+    "answer": "Enflasyon, bir ülkedeki genel fiyat seviyesinin zaman içinde artmasıdır. Enflasyon yükseldikçe aynı para daha az şey alabildiği için alım gücü düşer. Bu durum, özellikle düşük gelirli ve emekli kişilerin hayatını zorlaştırır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "world-3",
+  "question": "Hava durumu ile iklim arasındaki fark nedir?",
+  "key_points": "Weather: short-term atmospheric conditions at a place and time; climate: long-term average pattern (decades, about 30 years).",
+  "answers": [
+   {
+    "code": "batch2-tr-014",
+    "answer": "Hava durumu, bir bölgedeki sıcaklık, yağış, rüzgâr ve nem gibi hava koşullarının kısa vadeli durumunu ifade eder. İklim ise bir bölgedeki hava koşullarının uzun vadeli ortalamasını ve değişimini kapsar. Hava durumu günlük olarak değişirken, iklim yıllar, hatta yüzyıllar boyunca gözlemlenir. Örneğin, bir bölgede sıcak bir gün hava durumu, o bölgenin iklimini belirlemez."
+   },
+   {
+    "code": "batch2-tr-033",
+    "answer": "Hava durumu, bir yerin belirli bir anda hava koşullarını ifade eder. İklim ise bir yerin uzun dönemde hava koşullarını ifade eder. Hava durumu günlük olarak değişirken, iklim yıllar, onlarca yıl veya hatta yüzyıllar boyunca değişebilir."
+   },
+   {
+    "code": "batch2-tr-066",
+    "answer": "Hava durumu, bir bölgede geçerli olan hava koşullarını ifade ederken, iklim ise bir bölge için uzun süreli bir hava durumu ortak özelliklerini ifade eder. Hava durumu, sıcaklık, nem, basınç, rüzgar hızı ve yönü gibi değişkenlerden oluşur. İklim ise, bu değişkenlerin uzun süreli bir süre içindeki ortak özelliklerini ifade eder."
+   },
+   {
+    "code": "batch2-tr-117",
+    "answer": "Hava durumu, belirli bir bölgede kısa sürede (saatler, günler) gözlemlenen sıcaklık, yağış, rüzgar gibi koşullardır. İklim ise aynı bölgede uzun yıllar boyunca (yıllar, on yıllar) ortalaması alınmış ve kalıcı olarak görülen hava koşullarının toplamıdır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "world-4",
+  "question": "Yapay zekâ nedir? Bir faydasını ve bir riskini belirtin.",
+  "key_points": "Computer systems performing tasks that normally need human intelligence (learning, reasoning, language); one plausible benefit and one plausible risk must both be given.",
+  "answers": [
+   {
+    "code": "batch2-tr-028",
+    "answer": "Yapay zekâ, bilgisayarların insan zekâsına benzer şekilde düşünmesini ve öğrenmesini sağlayan bir teknolojidir. Bir faydası, işleri daha hızlı ve daha doğru yapabilmesidir. Örneğin, yapay zekâ, hastaların teşhisini ve tedavilerini daha iyi yapabilen doktorlara yardımcı olabilir. Bir riski ise, iş yerlerinde insanları işsiz bırakabilir. Örneğin, yapay zekâ, bazı işleri daha ucuz ve daha hızlı yapabilen robotlara yer açabilir."
+   },
+   {
+    "code": "batch2-tr-041",
+    "answer": "Yapay zekâ, bilgisayarların ve diğer makinelere insanların yapabileceği görevleri yapmalarını sağlayan bir teknolojidir. Bir faydası, yapay zekâ ile bilgisayarlar daha hızlı ve doğru bir şekilde veri işleyebilirler. Bir riski ise, yapay zekâ ile bilgisayarlar insanların işlerini yerine getirebilir ve insanların işlerini yerine getirmeleri için eğitim almayı gerektirebilir."
+   },
+   {
+    "code": "batch2-tr-068",
+    "answer": "Yapay zekâ, bilgisayarların insan zekâsını taklit etmesini sağlayan bir teknolojidir. Bir faydası, hastalıkların teşhisinde ve tedavisinde yardımcı olabilmesidir. Bir riski ise işsizlik yaratmasıdır, çünkü bazı işler makineler tarafından daha verimli bir şekilde yapılabilir."
+   },
+   {
+    "code": "batch2-tr-098",
+    "answer": "Yapay zekâ, insan zekâsını taklit eden bilgisayar sistemleridir; bu sistemler öğrenir, karar verir ve problemleri çözer. Faydası, tıpta hastalıkların teşhis edilmesinde ve ilaç geliştirilmesinde insanları desteklemesidir. Riski ise, bu sistemlerin insan kararlarını etkileyerek önyargıyı yayması ve işsizliğe yol açmasıdır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "write-1",
+  "question": "Yöneticinizden gelecek cuma için bir günlük izin isteyen kısa ve kibar bir e-posta yazın.",
+  "key_points": "Is an email (greeting, body, closing); politely and clearly requests one day of leave on next Friday; short.",
+  "answers": [
+   {
+    "code": "batch2-tr-020",
+    "answer": "Merhaba,\n\nCumaya yaklaşarak, bu hafta sonunda bir günlük izin istiyorum. Bu izin, iş yükünü düzenlemek ve daha iyi bir iş hayatı sağlamak için gereklidir. İzinin verilmesi, işin daha iyi yapılmasına ve daha iyi bir iş ortamı oluşturmasına yardımcı olacaktır.\n\nTeşekkür ederim.\n\nSaygılarımla,\n\n[İsim]"
+   },
+   {
+    "code": "batch2-tr-023",
+    "answer": "Sayın Yönetici, Cuma günü bir günlük izin istiyorum. Sağlık sorunlarım nedeniyle bu izin gereklidir. İzinim süresince işimi takip edeceğim ve gerekli durumlarda ulaşılabilir olacağım. Teşekkür ederim."
+   },
+   {
+    "code": "batch2-tr-029",
+    "answer": "Konu: Cuma için günlük izin talebi\nSevgili [Yöneticinin Adı],\nİzin talep etmek istedim. Bu hafta sonu ailemle birlikte bir tatil planlamıştık ve bu nedenle cuma gününe kadar bir günlük izin istiyorum. Bu süre zarfında işimle ilgili herhangi bir sorun yaşayabileceğimi düşünmüyorum. Eğer bu izin talebim kabul edilirse, işimle ilgili herhangi bir sorun yaşandığında size yardımcı olmaktan mutluluk duyarım.\nSaygılarımla,\n[Adınız]"
+   },
+   {
+    "code": "batch2-tr-095",
+    "answer": "Sayın Yöneticim,\nCuma günü bir günlük izin almak istiyorum. Bu izin, ailemle birlikte bir hafta sonu gezisi planladığım için gereklidir. İşlerimi önceden halletmeye çalıştım, ancak bazı işlerimi halletmem için izin almam gerekecek.\nİzinim için anlayışınız için teşekkür ederim.\nSaygılarımla,\n[Adınız]"
+   },
+   {
+    "code": "batch2-tr-103",
+    "answer": "“Sayın [Yöneticinin Adı], Cuma günü kişisel bir işim olduğundan izin istiyorum. İşimi önceden hallettim ve görevlerimi [arkadaşınızın adı] ile paylaşacağım. İzinimi onaylarsanız çok memnun olurum. Saygılarımla, [Adınız]”."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "write-2",
+  "question": "Kaplumbağa ile tavşan masalını iki üç cümleyle özetleyin ve ana fikrini belirtin.",
+  "key_points": "Race between overconfident hare and slow tortoise; hare naps, tortoise keeps going and wins; moral: steady perseverance beats overconfidence. Two to three sentences.",
+  "answers": [
+   {
+    "code": "batch2-tr-003",
+    "answer": "Kaplumbağa ile tavşan masalı, bir kaplumbağanın tavşandan daha hızlı koşarak yarışmayı kazanmasıyla sonuçlanan bir hikâyedir. Ana fikir, sabır ve çalışkanlığın başarıya götürdüğüdür."
+   },
+   {
+    "code": "batch2-tr-045",
+    "answer": "Kaplumbağa ile tavşan masalında tavşan, kaplumbağayı yarışmaya davet eder. Kaplumbağa kabul eder ve yarış başlar. Tavşan, kaplumbağayı aldatır ve yavaş yavaş koşmaya başlar. Kaplumbağa, tavşanın yavaş yavaş koştuğunu fark eder ve hızla koşmaya başlar. Tavşan, kaplumbağanın hızla koştuğunu fark eder ve durur. Kaplumbağa, tavşanı geçer ve yarışı kazanır. Masalın ana fikri, acele etmenin iyi bir şey olmadığını ve sabırlı olmanın önemli olduğunu vurgular."
+   },
+   {
+    "code": "batch2-tr-089",
+    "answer": "Kaplumbağa, hızlı koşan tavşana koşu yarışına davet eder. Tavşan, “Ben çok hızlıyım, rahatça kazanırım” diyerek yarışa katılmaz. Yarış başladığında tavşan uyur, kaplumbağa ise yavaş ama kararlı adımlarla ilerler ve sonunda kazanır. Ana fikir: Sabır ve azim, hızlı ama tembel olmayandan daha değerlidir."
+   },
+   {
+    "code": "batch2-tr-101",
+    "answer": "Kaplumbağa ve tavşan masalı, iki canlı arasındaki dostluk ve birlikten bahsediyor. Kaplumbağa, tavşanın tavşan olmasını istemektedir ve tavşan da kaplumbağa olmasını istemektedir. Ancak, kaplumbağa tavşanın tavşan olmasını istememektedir ve tavşan da kaplumbağa olmasını istememektedir. Bu masal, iki canlı arasındaki farklılıkları ve birlikte olmalarının önemini vurgulamaktadır."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "write-3",
+  "question": "Bir veritabanının ne olduğunu on yaşındaki bir çocuğa anlatın.",
+  "key_points": "Organised collection of information stored on a computer so it can be found and updated easily; child-friendly language or analogy.",
+  "answers": [
+   {
+    "code": "batch2-tr-000",
+    "answer": "Veritabanı, bilgisayarlar tarafından kullanılan ve saklanan bilgilerin bir koleksiyonudur. Örneğin, bir kütüphanede bulunan kitapların listesini tutan bir veritabanı olabilir. Bu veritabanı, kitapların adlarını, yazarlarını, yayın tarihlerini ve konularını içerebilir. Bilgisayarlar, bu veritabanı kullanarak kitapları bulmak, düzenlemek ve yeni bilgiler eklemek için kullanılır."
+   },
+   {
+    "code": "batch2-tr-037",
+    "answer": "Bir veritabanı, bir bilgisayarın içinde saklanan ve bilgiye kolayca erişilmesini sağlayan bir dosyadır. Örneğin, bir kütüphanede kitaplar veritabanıdır. Bir veritabanı, bir bilgisayarın içinde saklanan ve bilgiye kolayca erişilmesini sağlayan bir dosyadır. Örneğin, bir kütüphanede kitaplar veritabanıdır. Bir veritabanı, bir bilgisayarın içinde saklanan ve bilgiye kolayca erişilmesini sağlayan bir dosyadır. Örneğin, bir kütüphanede kitaplar veritabanıdır."
+   },
+   {
+    "code": "batch2-tr-069",
+    "answer": "Veritabanı, bilgisayarların bilgileri saklamak için kullanılan bir araçtır. Örneğin, bir veritabanı, bir okulun öğrencilerinin isimlerini, yaşlarını ve sınıflarını saklayabilir. Bu veritabanı, okul müdürü veya öğretmenlerin öğrencilerin bilgilerini kolayca erişebilmesi için kullanılabilir."
+   },
+   {
+    "code": "batch2-tr-102",
+    "answer": "Bir veritabanı, bilgisayarın içindeki bir kutu gibi düşünebiliriz. Bu kutuya isim, yaş, sevdiği renk gibi bilgiler koyarız. İstediğimiz bilgiyi aradığımızda, kutudan o bilgiyi bulup çıkarırız."
+   }
+  ]
+ },
+ {
+  "lang": "tr",
+  "id": "write-4",
+  "question": "Uzaktan çalışmanın üç avantajını ve iki dezavantajını sıralayın.",
+  "key_points": "Exactly/at least three plausible advantages and two plausible disadvantages.",
+  "answers": [
+   {
+    "code": "batch2-tr-012",
+    "answer": "Avantajlar: (1) İşveren, çalışan ve çalışan ailesi için daha az yolculuk, (2) daha az trafik ve daha az çevresel kirlilik, (3) daha az iş kazası. Dezavantajlar: (1) Çalışanlar, işveren ve aile üyeleri arasında daha az yüz yüze iletişim, (2) bazı çalışanlar için evde çalışma zor olabilir."
+   },
+   {
+    "code": "batch2-tr-021",
+    "answer": "Uzaktan çalışmanın üç avantajı şunlardır: 1) Çalışanlar için çalışma ve yaşam arasında daha fazla denge sağlar, 2) Çalışanların hareket esnasında veya evde çalışmaları kolaylaşır, 3) Çalışanların işyerindeki stresi azaltır. Uzaktan çalışmanın iki dezavantajı ise şunlardır: 1) Çalışanların işyerindeki iletişim ve işbirliği azalır, 2) Çalışanların işyerindeki eğitim ve gelişim fırsatları azalır."
+   },
+   {
+    "code": "batch2-tr-084",
+    "answer": "Uzaktan çalışmanın avantajları arasında daha fazla esneklik, daha az işe gidip gelme süresi ve daha az işe gidip gelme maliyeti sayılabilir. Dezavantajları arasında ise iş arkadaşlarıyla daha az etkileşim, iş-yaşam dengesinin bozulması ve teknolojik sorunlar sayılabilir."
+   },
+   {
+    "code": "batch2-tr-097",
+    "answer": "Avantajlar: Evden çalışmak, işe gitme süresini ve masraflarını ortadan kaldırır, daha fazla esneklik sağlar ve iş hayatından uzaklaşma fırsatı verir. Dezavantajlar: Evden çalışmak, iş ve özel hayatın birbirine karışmasına neden olabilir, sosyal etkileşimi azaltabilir ve iş arkadaşlarıyla iletişimi zorlaştırabilir."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "how-1",
+  "question": "How can a person reduce their household electricity consumption? Give three suggestions.",
+  "key_points": "Any three sensible measures (LED bulbs, switching off standby devices, efficient appliances, insulation, sensible heating/cooling, full washing loads). Must give three.",
+  "answers": [
+   {
+    "code": "batch2-en-031",
+    "answer": "To reduce household electricity consumption, one can use energy-efficient light bulbs, unplug devices when not in use, and wash clothes in cold water. These simple steps can significantly lower energy bills and help the environment."
+   },
+   {
+    "code": "batch2-en-049",
+    "answer": "First, replace incandescent light bulbs with energy-efficient LED bulbs. Second, unplug appliances when they are not in use, and use power strips to turn off multiple devices at once. Third, install a programmable thermostat to regulate the temperature and save energy."
+   },
+   {
+    "code": "batch2-en-073",
+    "answer": "1. Turn off lights and unplug appliances when they are not in use. 2. Use energy‑efficient LED bulbs and appliances with high energy‑efficiency ratings. 3. Set the thermostat a few degrees lower in winter and higher in summer, and use natural light and ventilation when possible."
+   },
+   {
+    "code": "batch2-en-127",
+    "answer": "A person can reduce their household electricity consumption by using energy-efficient appliances, such as LED bulbs, smart thermostats and energy-saving washing machines. They can also unplug devices that are not in use, turn off lights when leaving a room and use natural light as much as possible. Another way is to insulate the house, which reduces the need for heating and cooling."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "how-2",
+  "question": "What should be considered when creating a strong password?",
+  "key_points": "Long; mix of character types or passphrase; unique per account; no personal or guessable information; optionally password manager and two-factor authentication.",
+  "answers": [
+   {
+    "code": "batch2-en-057",
+    "answer": "A strong password should be at least 12 characters long, contain a mix of uppercase and lowercase letters, numbers and special characters, and not be based on personal information. It should also be unique and not reused for other accounts."
+   },
+   {
+    "code": "batch2-en-070",
+    "answer": "A strong password should be long (at least 12 characters), use a mix of uppercase and lowercase letters, numbers and symbols, and avoid common words or personal information. It is also important to use a different password for each account and to change it regularly."
+   },
+   {
+    "code": "batch2-en-088",
+    "answer": "A strong password should be at least 12 characters long and include a mix of uppercase and lowercase letters, numbers and special characters. It should not contain personal information or common words. It is also important to use a different password for each account and to change it regularly. A password manager can help you keep track of your passwords."
+   },
+   {
+    "code": "batch2-en-097",
+    "answer": "A strong password should be at least 12 characters long and include a mix of uppercase and lowercase letters, numbers and special characters. Avoid using personal information or common words. It's also a good idea to use a password manager to store and generate complex passwords for different accounts."
+   },
+   {
+    "code": "batch2-en-111",
+    "answer": "A strong password should be at least 12 characters long and include a mix of uppercase and lowercase letters, numbers and special characters. It should not contain personal information, such as your name, birthdate or address. It should also not be a common word or phrase, or a variation of a common word or phrase. It is also a good idea to use a different password for each account, and to change them regularly."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "how-3",
+  "question": "What are the basic first aid steps for a minor burn?",
+  "key_points": "Cool under cool running water for 10-20 minutes; no ice, butter or toothpaste; cover with clean non-stick dressing; do not pop blisters; seek medical care if large or severe.",
+  "answers": [
+   {
+    "code": "batch2-en-006",
+    "answer": "First, cool the burn with cold water for at least 10 minutes to reduce the pain and swelling. Second, remove any clothing or jewelry that is stuck to the burn. Third, cover the burn with a clean, dry bandage or cloth to protect it from infection. Fourth, seek medical attention if the burn is severe, covers a large area, or is on the face, hands, feet, genitals or buttocks."
+   },
+   {
+    "code": "batch2-en-033",
+    "answer": "First, cool the burn under cool running water for about 10 minutes. Then, gently pat the area dry and cover it with a clean, non‑stick dressing. Do not apply ice, butter or ointments. If the burn is large, deep, or on the face, hands or genitals, seek medical help right away."
+   },
+   {
+    "code": "batch2-en-105",
+    "answer": "First, cool the burn with cool (not cold) water for 10-20 minutes. Second, cover the burn with a sterile, non-stick bandage or clean cloth. Third, take over-the-counter pain relievers if needed. Finally, seek medical attention if the burn is severe, covers a large area, or is on the face, hands, feet, genitals or joints."
+   },
+   {
+    "code": "batch2-en-108",
+    "answer": "First, remove the source of the burn and cool the affected area with cold water for at least 10 minutes. Second, cover the burn with a sterile dressing or clean cloth. Third, take painkillers if needed and seek medical attention if the burn is severe or covers a large area."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "how-4",
+  "question": "How should one prepare for a job interview?",
+  "key_points": "Research the company and role; review own CV and prepare answers/examples; prepare questions to ask; be punctual and dress appropriately.",
+  "answers": [
+   {
+    "code": "batch2-en-009",
+    "answer": "Research the company and the position, and practice answering common interview questions. Dress professionally and arrive early. Bring copies of your resume and any other relevant documents. During the interview, be confident, listen carefully, and ask thoughtful questions. Follow up with a thank-you note."
+   },
+   {
+    "code": "batch2-en-080",
+    "answer": "First, research the company and the position you are applying for, and prepare some questions to ask the interviewer. Second, dress appropriately and arrive on time. Third, practice your answers to common interview questions and be confident and polite. Fourth, highlight your skills, experience and achievements that match the job requirements. Fifth, ask for feedback and follow up with a thank-you note."
+   },
+   {
+    "code": "batch2-en-117",
+    "answer": "First, research the company and the position to understand their needs and values. Second, prepare answers to common interview questions and practice them with a friend or mentor. Third, dress appropriately and arrive early to show your punctuality and respect. Finally, bring copies of your resume, references and any other relevant documents."
+   },
+   {
+    "code": "batch2-en-129",
+    "answer": "Research the company and the role so you can answer questions about their products and values. Prepare clear examples of your achievements and practice common interview questions. Dress neatly, arrive early, and bring copies of your resume and any certificates. During the interview, listen carefully, answer honestly, and ask thoughtful questions at the end."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "how-5",
+  "question": "Explain how tea is brewed in the traditional Turkish way.",
+  "key_points": "Double teapot (çaydanlık): water boils in the lower pot, tea leaves in the upper pot; boiling water poured over leaves; steeps about 10-15 minutes over low heat/steam; served in small tulip glasses, strong brew diluted with hot water to taste.",
+  "answers": [
+   {
+    "code": "batch2-en-036",
+    "answer": "In Turkey, tea is brewed in a special pot called a cezve. First, you fill the pot with water and add sugar and tea leaves. Then you heat the pot on a stove until the water boils and the tea leaves float to the surface. You pour the tea into cups, and if you want, you can add more sugar or milk. Turkish tea is usually drunk very strong and hot."
+   },
+   {
+    "code": "batch2-en-083",
+    "answer": "First, boil water in a teapot. Then, add loose tea leaves to the pot and pour in the hot water. Let the tea steep for a few minutes, then strain it into cups. Finally, add sugar and milk to taste, and enjoy."
+   },
+   {
+    "code": "batch2-en-095",
+    "answer": "The traditional Turkish way of brewing tea is to use a cezve, a small copper pot with a long handle. First, fill the cezve with water and bring it to a boil over low heat. Then, add a teaspoon of loose tea leaves for each cup you want to make. Stir the tea leaves with a spoon and let them steep for a few minutes. Finally, pour the tea into cups and enjoy it with sugar and lemon."
+   },
+   {
+    "code": "batch2-en-118",
+    "answer": "In the traditional Turkish method, loose tea leaves are placed in a small pot called a çaydanlık. Water is boiled in the lower pot, then poured into the upper pot with the leaves. The tea is steeped for a few minutes, then strained into a glass. A little hot water is added to make it stronger, and it is usually served with a glass of cold water to dilute it."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "reason-1",
+  "question": "A farmer has 17 sheep. All but 9 run away. How many sheep are left? Explain your reasoning.",
+  "key_points": "9 sheep are left ('all but 9' means 9 stay). Answering 8 is wrong.",
+  "answers": [
+   {
+    "code": "batch2-en-011",
+    "answer": "The farmer has 17 sheep, but all but 9 run away. This means that 9 sheep remain. The phrase \"all but 9\" indicates that 9 sheep are not included in the group that runs away. Therefore, the number of sheep left is 9."
+   },
+   {
+    "code": "batch2-en-081",
+    "answer": "9 sheep are left. The phrase \"all but 9\" means that 9 sheep are not included in the \"all.\" So, 17 - 9 = 8 sheep run away, leaving 9 sheep."
+   },
+   {
+    "code": "batch2-en-096",
+    "answer": "The farmer has 17 sheep, but 9 of them run away. So the farmer has 17 - 9 = 8 sheep left. This is because the farmer subtracts the number of sheep that run away from the total number of sheep."
+   },
+   {
+    "code": "batch2-en-125",
+    "answer": "The phrase \"all but 9\" means that 9 sheep stay behind. Therefore, the farmer has 9 sheep left."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "reason-2",
+  "question": "If today is Wednesday, what day of the week will it be 10 days from now? Explain.",
+  "key_points": "Saturday (cumartesi): 10 days = 1 week + 3 days; Wednesday + 3 = Saturday.",
+  "answers": [
+   {
+    "code": "batch2-en-017",
+    "answer": "To find out, you can use the calendar or the formula: 10 days = 10/7 weeks + 3 days. So 10 days from today is 10/7 weeks + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days = 1 week + 3 days ="
+   },
+   {
+    "code": "batch2-en-018",
+    "answer": "Counting forward, 10 days from Wednesday is a Tuesday. You can see this by adding 10 to the day number (Wednesday = 3) and then taking the remainder when divided by 7: 3 + 10 = 13, and 13 mod 7 = 2, which corresponds to Tuesday."
+   },
+   {
+    "code": "batch2-en-038",
+    "answer": "10 days from Wednesday is 14 days from today, which is 2 weeks. Since 2 weeks is 14 days, it will be Wednesday again. You can also count the days: Wednesday, Thursday, Friday, Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday. So, 10 days from Wednesday is Friday."
+   },
+   {
+    "code": "batch2-en-089",
+    "answer": "To find the day of the week 10 days from now, we can use the fact that there are 7 days in a week. We can divide 10 by 7 and get a quotient of 1 and a remainder of 3. This means that 10 days from now will be 1 week and 3 days from today. Since today is Wednesday, 1 week from now will be Wednesday again, and 3 days after that will be Saturday. Therefore, 10 days from now will be Saturday."
+   },
+   {
+    "code": "batch2-en-098",
+    "answer": "If today is Wednesday, 10 days from now will be Thursday. This is because there are 7 days in a week, and 10 days is 1 week and 3 days. So, 10 days from today is 1 week and 3 days from Wednesday, which is Thursday."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "reason-3",
+  "question": "Ali is taller than Veli. Veli is taller than Can. Who is the shortest? Explain.",
+  "key_points": "Can is the shortest (Ali > Veli > Can).",
+  "answers": [
+   {
+    "code": "batch2-en-005",
+    "answer": "Can is the shortest. Since Ali is taller than Veli, and Veli is taller than Can, it follows that Can is shorter than Veli, and Veli is shorter than Ali. Therefore, Can is the shortest."
+   },
+   {
+    "code": "batch2-en-063",
+    "answer": "Ali is taller than Veli, and Veli is taller than Can. Therefore, Can is the shortest. This is because the statement \"Veli is taller than Can\" implies that Can is shorter than Veli, and the statement \"Ali is taller than Veli\" implies that Ali is taller than Can."
+   },
+   {
+    "code": "batch2-en-094",
+    "answer": "Can is the shortest. The information given tells us that Ali is taller than Veli, and Veli is taller than Can. Therefore, Can is shorter than both Ali and Veli, making him the shortest."
+   },
+   {
+    "code": "batch2-en-122",
+    "answer": "Can is the shortest. The statements tell us that Ali > Veli and Veli > Can, so the order from tallest to shortest is Ali, then Veli, then Can."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "reason-4",
+  "question": "A shirt costs 400 lira after a 20% discount. What was the original price? Show your reasoning.",
+  "key_points": "500 lira: 400 is 80% of the original, 400 / 0.8 = 500. Answering 480 is wrong.",
+  "answers": [
+   {
+    "code": "batch2-en-001",
+    "answer": "A 20% discount means the sale price is 80% of the original price. Let the original price be x. Then 0.8x = 400. Divide both sides by 0.8: x = 400 ÷ 0.8 = 500. The original price was 500 lira."
+   },
+   {
+    "code": "batch2-en-054",
+    "answer": "Let's call the original price x. Then we can write the equation: x - 0.2x = 400. Solving for x, we get: 0.8x = 400, x = 400 / 0.8, x = 500. Therefore, the original price of the shirt was 500 lira."
+   },
+   {
+    "code": "batch2-en-059",
+    "answer": "Let the original price be x. After a 20% discount, the price is 80% of x, which is 0.8x. We know that 0.8x = 400. To find x, we divide both sides by 0.8: x = 400 / 0.8 = 500. So the original price was 500 lira."
+   },
+   {
+    "code": "batch2-en-106",
+    "answer": "Let x be the original price. Then 0.8x = 400, because 20% off means paying 80% of the original price. Solving for x, we get x = 400 / 0.8 = 500. So the original price was 500 lira."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "reason-5",
+  "question": "Ice cream sales and drowning incidents both rise in summer. Why is it wrong to conclude that ice cream causes drowning?",
+  "key_points": "Correlation is not causation; a third factor (hot weather / summer) increases both ice cream sales and swimming.",
+  "answers": [
+   {
+    "code": "batch2-en-012",
+    "answer": "Correlation does not imply causation. Ice cream sales and drowning incidents are both influenced by the same factor: the hot weather. They are not directly related to each other. To prove a causal relationship, you would need to conduct an experiment where you control all other variables and manipulate one variable, such as ice cream sales, to see if it affects drowning incidents."
+   },
+   {
+    "code": "batch2-en-014",
+    "answer": "The two events are correlated, but correlation does not imply causation. The real reason is that both ice cream sales and drowning incidents increase in summer because of the warm weather. People eat more ice cream and go swimming more often, which can lead to accidents."
+   },
+   {
+    "code": "batch2-en-024",
+    "answer": "This is a classic example of a correlation-causation fallacy. Just because two things happen at the same time does not mean one causes the other. In this case, both ice cream sales and drowning incidents increase in summer because of the hot weather, not because of ice cream."
+   },
+   {
+    "code": "batch2-en-067",
+    "answer": "The two trends are linked by a third factor: hot weather. When it is hot, more people buy ice cream and more people swim, which raises the chance of drowning. This is a classic case of correlation without causation."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "sci-1",
+  "question": "Why is the sky blue?",
+  "key_points": "Rayleigh scattering: air molecules scatter short (blue) wavelengths of sunlight much more than long (red) ones.",
+  "answers": [
+   {
+    "code": "batch2-en-010",
+    "answer": "The sky appears blue because of a phenomenon called Rayleigh scattering. When sunlight enters the Earth's atmosphere, it collides with molecules and tiny particles, causing the shorter blue wavelengths to scatter more than the longer red wavelengths. This scattering makes the sky appear blue to our eyes."
+   },
+   {
+    "code": "batch2-en-026",
+    "answer": "The sky is blue because of the way sunlight interacts with the atmosphere. Sunlight is made up of different colors, but blue light is scattered more than other colors by tiny particles in the air, such as dust and water vapor. This makes the blue light visible to our eyes, while the other colors are absorbed or reflected. That is why the sky looks blue during the day."
+   },
+   {
+    "code": "batch2-en-028",
+    "answer": "The sky is blue because the Earth's atmosphere scatters sunlight. Sunlight is made up of different colors, each with a different wavelength. Blue light has a shorter wavelength than red light, so it is scattered more easily by the molecules in the atmosphere. This scattered blue light reaches our eyes, making the sky appear blue."
+   },
+   {
+    "code": "batch2-en-046",
+    "answer": "Sunlight contains all colors. When it enters the atmosphere, tiny air molecules scatter the shorter‑wavelength blue light more than the longer‑wavelength red light. The scattered blue light reaches our eyes from every direction, so the sky looks blue."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "sci-2",
+  "question": "How do vaccines protect the body against diseases?",
+  "key_points": "Vaccine presents a harmless form/part of the pathogen (or instructions to make it); immune system produces antibodies and memory cells; on real infection the response is fast and strong.",
+  "answers": [
+   {
+    "code": "batch2-en-002",
+    "answer": "Vaccines contain weakened or dead pathogens or parts of them, which stimulate the immune system to produce antibodies. These antibodies remain in the body and can recognize and fight off the real pathogen if it enters the body later. This way, vaccines prevent or reduce the severity of diseases."
+   },
+   {
+    "code": "batch2-en-020",
+    "answer": "Vaccines work by introducing a small amount of the disease-causing organism or a part of it into the body, usually in the form of a weakened or dead version. This triggers the immune system to produce antibodies that recognize the disease and can fight it off. The body then \"remembers\" the disease, so that if the real disease is encountered, the immune system can quickly and effectively fight it."
+   },
+   {
+    "code": "batch2-en-039",
+    "answer": "Vaccines contain weakened or dead pathogens, or parts of them, that stimulate the immune system to produce antibodies. These antibodies recognize and neutralize the real pathogen if the person is exposed to it later. Vaccines also create memory cells that remember how to fight the pathogen, so the immune response is faster and stronger the second time around. This is called immunity, and it can prevent or reduce the severity of the disease."
+   },
+   {
+    "code": "batch2-en-042",
+    "answer": "Vaccines contain weakened or dead forms of viruses or bacteria that cause diseases. When you get vaccinated, your immune system recognizes these antigens and produces antibodies to fight them. If you are exposed to the real virus later, your immune system will recognize it and destroy it before it can make you sick. Vaccines are very effective in preventing many infectious diseases."
+   },
+   {
+    "code": "batch2-en-090",
+    "answer": "Vaccines contain weakened or dead pathogens, such as viruses or bacteria, that cause diseases. When you get vaccinated, your immune system recognizes these pathogens as foreign and produces antibodies to fight them. This way, your body learns to recognize and fight the real pathogens if you encounter them later, preventing you from getting sick."
+   },
+   {
+    "code": "batch2-en-126",
+    "answer": "Vaccines contain a harmless part of a germ or a weakened germ. When you get a vaccine, your immune system learns to recognize that germ and makes antibodies. If the real germ later tries to enter your body, the antibodies quickly attack it, so you do not get sick or you get only a mild illness."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "sci-3",
+  "question": "What is photosynthesis and why is it important?",
+  "key_points": "Plants/algae use light energy (chlorophyll) to turn carbon dioxide and water into glucose and oxygen; it is the basis of food chains and the source of atmospheric oxygen.",
+  "answers": [
+   {
+    "code": "batch2-en-047",
+    "answer": "Photosynthesis is the process by which plants convert sunlight, water and carbon dioxide into glucose and oxygen. This process is important because it provides the energy that plants need to grow and produce food, and it also releases oxygen into the atmosphere, which is essential for the survival of most living organisms."
+   },
+   {
+    "code": "batch2-en-068",
+    "answer": "Photosynthesis is the process by which plants, algae and some bacteria use sunlight, water and carbon dioxide to make glucose (sugar) and oxygen. It is important because it provides the food that most living things need and releases oxygen that animals and humans breathe."
+   },
+   {
+    "code": "batch2-en-100",
+    "answer": "Photosynthesis is the process by which green plants use sunlight, water and carbon dioxide to produce oxygen and glucose. It is important because it provides the energy and food for all living things on Earth, and it also reduces the amount of carbon dioxide in the atmosphere."
+   },
+   {
+    "code": "batch2-en-109",
+    "answer": "Photosynthesis is the process by which plants, algae and some bacteria convert light energy into chemical energy. They use carbon dioxide and water to produce glucose and oxygen. This process is crucial for life on Earth, as it provides oxygen for animals and food for plants."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "sci-4",
+  "question": "Why do we see lightning before we hear thunder?",
+  "key_points": "Light travels far faster (about 300,000 km/s) than sound (about 340 m/s), so the flash arrives first.",
+  "answers": [
+   {
+    "code": "batch2-en-060",
+    "answer": "Lightning is a sudden discharge of electricity between clouds or between clouds and the ground. It happens faster than sound, which travels at about 340 meters per second in air. Thunder is the sound of the air being compressed and expanded by the lightning. It takes time for the sound to reach us, so we see the lightning first."
+   },
+   {
+    "code": "batch2-en-061",
+    "answer": "Lightning is a sudden discharge of electricity in the atmosphere, while thunder is the sound that results from the rapid expansion of air heated by the lightning. Light travels much faster than sound, so we see the lightning first and then hear the thunder."
+   },
+   {
+    "code": "batch2-en-062",
+    "answer": "Light travels much faster than sound. When a storm occurs, lightning and thunder are produced at the same time, but the light reaches us almost instantly, while the sound takes several seconds to travel the same distance. That is why we see the flash first and hear the thunder later."
+   },
+   {
+    "code": "batch2-en-078",
+    "answer": "Light travels much faster than sound. When a lightning bolt strikes, it produces a flash of light that reaches our eyes almost instantaneously. The sound of thunder, however, takes longer to travel through the air, so we see the lightning first and hear the thunder later."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "sci-5",
+  "question": "What causes the seasons on Earth?",
+  "key_points": "Earth's axial tilt (about 23.5 degrees) as it orbits the Sun changes the angle and duration of sunlight; NOT the distance to the Sun.",
+  "answers": [
+   {
+    "code": "batch2-en-040",
+    "answer": "The seasons are caused by the tilt of the Earth's axis, which is 23.5 degrees relative to its orbit around the Sun. This means that different parts of the Earth receive different amounts of sunlight throughout the year. When the Northern Hemisphere is tilted towards the Sun, it experiences summer, while the Southern Hemisphere experiences winter. Six months later, the situation is reversed."
+   },
+   {
+    "code": "batch2-en-043",
+    "answer": "The Earth's tilt on its axis causes the seasons. The tilt means that the sun's rays hit the Earth at different angles at different times of the year, and that the Earth's distance from the sun changes very little. The tilt is the main reason for the seasons, but the distance from the sun also has a small effect."
+   },
+   {
+    "code": "batch2-en-056",
+    "answer": "The seasons are caused by the tilt of the Earth's axis, which is about 23.5 degrees. This means that the Earth is not always oriented the same way relative to the Sun. When the Northern Hemisphere is tilted towards the Sun, it receives more sunlight and heat, and experiences summer. When it is tilted away from the Sun, it receives less sunlight and heat, and experiences winter. The opposite happens in the Southern Hemisphere."
+   },
+   {
+    "code": "batch2-en-065",
+    "answer": "The seasons are caused by the tilt of Earth's axis relative to the sun. In summer, the Northern Hemisphere is tilted towards the sun, so it gets more direct sunlight and longer days. In winter, the Northern Hemisphere is tilted away from the sun, so it gets less direct sunlight and shorter days. The tilt of Earth's axis is about 23.5 degrees, which causes the seasons to vary in intensity and duration."
+   },
+   {
+    "code": "batch2-en-086",
+    "answer": "The Earth's axis is tilted at an angle of 23.5 degrees relative to its orbit around the sun. This means that different parts of the Earth receive more or less sunlight at different times of the year, causing the seasons. When the northern hemisphere is tilted towards the sun, it is summer there, and when it is tilted away, it is winter."
+   },
+   {
+    "code": "batch2-en-128",
+    "answer": "The seasons are caused by the tilt of Earth's axis. As Earth orbits the Sun, the tilt makes one hemisphere receive more direct sunlight in summer and less in winter, while the opposite hemisphere experiences the opposite. This change in sunlight angle and day length creates the four seasons."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "sci-6",
+  "question": "What is the difference between a virus and a bacterium?",
+  "key_points": "Bacteria are living single-celled organisms that reproduce on their own; viruses are much smaller and need a host cell to replicate; antibiotics work on bacteria, not viruses.",
+  "answers": [
+   {
+    "code": "batch2-en-019",
+    "answer": "A virus is a tiny infectious agent that can only replicate inside a host cell, while a bacterium is a single-celled microorganism that can live independently. Viruses are much smaller than bacteria and can cause diseases such as the flu or HIV, while bacteria can cause diseases such as tuberculosis or food poisoning."
+   },
+   {
+    "code": "batch2-en-055",
+    "answer": "A virus is a tiny particle that can only reproduce inside a living cell, and it does not have its own metabolism. A bacterium is a single‑celled microorganism that can live and multiply on its own. Because of these differences, antibiotics can kill bacteria but have no effect on viruses."
+   },
+   {
+    "code": "batch2-en-093",
+    "answer": "A virus is a tiny infectious agent that can only reproduce inside a living cell, while a bacterium is a single-celled organism that can live independently. Viruses are much smaller than bacteria and can infect all types of cells, while bacteria are larger and can only infect other bacteria. Viruses are also more complex than bacteria and have a genetic material and a protein coat, while bacteria are simpler and have a cell wall and a plasma membrane."
+   },
+   {
+    "code": "batch2-en-121",
+    "answer": "Viruses are much smaller than bacteria and can only reproduce inside living cells. Bacteria are single-celled organisms that can live independently and reproduce outside cells. Viruses cause diseases like the flu, while bacteria can cause infections like strep throat."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "tr-1",
+  "question": "Who was Mustafa Kemal Atatürk and what are his most important achievements?",
+  "key_points": "Founder and first president of the Republic of Türkiye (1923); led the Turkish War of Independence; major reforms (Latin alphabet 1928, secularism, legal and educational reforms, women's rights).",
+  "answers": [
+   {
+    "code": "batch2-en-004",
+    "answer": "Mustafa Kemal Atatürk was the founder and first president of the Republic of Turkey. He led the Turkish War of Independence against the Allies and established a secular, modern state. His most important achievements include the abolition of the caliphate, the adoption of the Latin alphabet, the introduction of women's suffrage and the modernization of the Turkish economy."
+   },
+   {
+    "code": "batch2-en-066",
+    "answer": "Mustafa Kemal Atatürk was the founder of modern Turkey. He led the Turkish War of Independence, became the first president of the Republic of Turkey, and introduced sweeping reforms: he replaced the Ottoman caliphate with a secular state, introduced the Latin alphabet, granted women equal rights, and modernized education, law and the economy."
+   },
+   {
+    "code": "batch2-en-074",
+    "answer": "Mustafa Kemal Atatürk was the founder and first president of the Republic of Turkey, which he established in 1923 after the collapse of the Ottoman Empire. He is known for his reforms that modernized Turkey and made it a secular and democratic country. Some of his most important achievements are:\n\n* He abolished the caliphate, the religious and political authority of the Ottoman sultans, and declared Turkey a republic.\n* He introduced a new constitution, a new flag, a new national anthem and a new capital, Ankara.\n* He adopted a Latin alphabet, a civil code and a legal system based on European models.\n* He granted women the right to vote and to be elected to parliament.\n* He established a secular education system and a state-run media.\n* He promoted the Turkish language and culture and encouraged the use of Turkish names.\n* He fought against the Greek invasion of Anatolia and won the Turkish War of Independence."
+   },
+   {
+    "code": "batch2-en-084",
+    "answer": "Mustafa Kemal Atatürk was the founder of the Republic of Turkey and its first president. He led the Turkish War of Independence against the occupying powers after World War I and established a secular and modern state. He also introduced many reforms in education, law, culture and society, such as the adoption of the Latin alphabet, the abolition of the caliphate, the promotion of women's rights and the secularization of the state."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "tr-2",
+  "question": "What is the significance of the Bosphorus for Istanbul and for world trade?",
+  "key_points": "Strait connecting the Black Sea to the Sea of Marmara (and on to the Mediterranean); separates Europe and Asia and runs through Istanbul; only sea outlet for Black Sea countries, major shipping route; governed by the Montreux Convention (optional).",
+  "answers": [
+   {
+    "code": "batch2-en-007",
+    "answer": "The Bosphorus is a narrow strait that connects the Black Sea with the Sea of Marmara, and it is the only sea passage between the Black Sea and the Mediterranean. It is a vital waterway for international shipping, and it is also a symbol of Istanbul's strategic location and its importance as a global city."
+   },
+   {
+    "code": "batch2-en-069",
+    "answer": "The Bosphorus is a narrow strait that connects the Black Sea to the Sea of Marmara and separates Europe from Asia. It is one of the busiest waterways in the world, with over 50,000 ships passing through it every year. The Bosphorus is also a vital link for Istanbul, the largest city in Turkey and a major hub for trade, culture and tourism. The Bosphorus Strait is a natural border between Europe and Asia, and a symbol of Istanbul's unique position."
+   },
+   {
+    "code": "batch2-en-075",
+    "answer": "The Bosphorus is a narrow strait that connects the Black Sea with the Sea of Marmara and the Mediterranean. For Istanbul it is a natural border and a major waterway for ships, tourism and transport. For world trade it is one of the few routes that let large vessels move between Europe and Asia, so it is a key link in global shipping."
+   },
+   {
+    "code": "batch2-en-092",
+    "answer": "The Bosphorus is a strait that connects the Black Sea with the Sea of Marmara and the Mediterranean Sea. It is a vital waterway for shipping, as it allows ships to bypass the Suez Canal and reach Europe and Asia. The Bosphorus also divides Istanbul into two parts, Europe and Asia, and is a symbol of the city's rich history and culture."
+   },
+   {
+    "code": "batch2-en-114",
+    "answer": "The Bosphorus is the only waterway connecting the Black Sea and the Mediterranean Sea. It is the only way for ships to travel from the Black Sea to the Mediterranean Sea, and it is the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is also the only way for ships to travel from the Mediterranean Sea to the Black Sea. It is also the only way for ships to travel from the Black Sea to the Mediterranean Sea. It is"
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "tr-3",
+  "question": "What was the Turkish alphabet reform of 1928 and why was it carried out?",
+  "key_points": "Replaced the Arabic-based Ottoman script with a Latin-based Turkish alphabet (29 letters) in 1928; aims: raise literacy, better fit Turkish sounds, modernisation.",
+  "answers": [
+   {
+    "code": "batch2-en-030",
+    "answer": "The Turkish alphabet reform of 1928 was a major change in the writing system of the Turkish language, which was carried out to replace the Arabic-based script with the Latin-based Latin alphabet. The reform was part of the broader reforms of the Turkish Republic, which aimed to modernize the country and align it with the West. The new alphabet was designed to be easier to learn and write, and to promote literacy and education."
+   },
+   {
+    "code": "batch2-en-032",
+    "answer": "The Turkish alphabet reform of 1928 replaced the Arabic script with the Latin alphabet. It was carried out to modernize the country and make it more accessible to the world. The reform also aimed to increase literacy and promote the use of the Turkish language."
+   },
+   {
+    "code": "batch2-en-076",
+    "answer": "In 1928 the Turkish government replaced the Arabic script with a new alphabet based on the Latin letters. The reform was carried out to make reading and writing easier, to help people learn to read quickly, and to modernize the country's education and communication."
+   },
+   {
+    "code": "batch2-en-082",
+    "answer": "The Turkish alphabet reform of 1928 was a change from the Arabic script to the Latin script for writing Turkish. It was carried out by the Turkish government under the leadership of Mustafa Kemal Atatürk, the founder of the Republic of Turkey. The reform aimed to modernize the Turkish language and culture, and to break the ties with the Ottoman Empire and the Islamic world. The reform also simplified the spelling and pronunciation of Turkish words, and made the language more accessible to the public."
+   },
+   {
+    "code": "batch2-en-085",
+    "answer": "The Turkish alphabet reform of 1928 replaced the Arabic script with a Latin-based alphabet. The reform was carried out to modernize the Turkish language and make it more accessible to the general population. The Arabic script was seen as a symbol of the Ottoman Empire and its religious and cultural heritage, which Atatürk wanted to distance himself from. The new alphabet was introduced gradually, and by 1932, it had become the official script of the Turkish language."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "tr-4",
+  "question": "Describe Cappadocia and explain why it attracts tourists.",
+  "key_points": "Region in Central Anatolia (Nevşehir area); fairy chimneys formed by erosion of volcanic tuff; rock-cut churches, cave dwellings, underground cities; hot-air balloon rides; Göreme is a UNESCO World Heritage site.",
+  "answers": [
+   {
+    "code": "batch2-en-008",
+    "answer": "Cappadocia is a region in central Turkey known for its unique landscape of fairy chimneys, rock formations shaped by wind and water erosion. The area is also famous for its underground cities, cave dwellings and hot air balloon rides. Tourists are drawn to Cappadocia for its natural beauty, rich history and cultural heritage, as well as for its opportunities for hiking, photography and relaxation."
+   },
+   {
+    "code": "batch2-en-045",
+    "answer": "Cappadocia is a region in central Turkey known for its unique landscape of fairy chimneys, rock formations and underground cities. It attracts tourists because of its rich history, culture and natural beauty. Visitors can explore the ancient cave dwellings, churches and monasteries, as well as enjoy hot air balloon rides, hiking, horseback riding and wine tasting."
+   },
+   {
+    "code": "batch2-en-053",
+    "answer": "Cappadocia is a region in central Turkey famous for its fairy‑chimney rock formations, underground cities and hot‑air‑balloon rides. The unique landscape, the chance to fly over it at sunrise, and the rich history of the area make it a popular destination for travelers."
+   },
+   {
+    "code": "batch2-en-112",
+    "answer": "Cappadocia is a region in central Turkey known for its unique landscape of fairy chimneys, rock formations and underground cities. It attracts tourists because of its historical and cultural heritage, such as the ancient churches and monasteries carved into the rocks, and its natural beauty, such as the hot air balloon rides and cave hotels."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "tr-5",
+  "question": "What is vowel harmony in Turkish? Explain with an example.",
+  "key_points": "Vowels within a word and its suffixes agree in frontness/backness (and rounding); e.g. plural suffix: ev-ler vs kitap-lar. A correct example is required.",
+  "answers": [
+   {
+    "code": "batch2-en-048",
+    "answer": "Vowel harmony is a phonological process in Turkish where vowels in a word must be of the same type, either front or back. For example, the word \"ev\" (house) has a front vowel \"e\", so the suffix \"-ler\" (plural) must also have a front vowel \"e\", resulting in \"evler\" (houses). If the suffix had a back vowel \"a\", it would be \"evler\" (houses), which is incorrect."
+   },
+   {
+    "code": "batch2-en-058",
+    "answer": "Vowel harmony is a phonological process in Turkish where vowels in a word must agree in certain features, such as frontness or backness. For example, the word \"kitap\" (book) has a front vowel \"i\" and a back vowel \"a\", but when you add a suffix like \"-lar\" (plural), the vowel harmony rule applies and the suffix becomes \"-lar\", resulting in \"kitaplar\" (books)."
+   },
+   {
+    "code": "batch2-en-064",
+    "answer": "Vowel harmony is a rule that makes the vowels in a Turkish word agree with each other. For example, the suffix \"-lar\" (plural) changes to \"-lar\" after a back vowel like \"a\" or \"o\", but to \"-ler\" after a front vowel like \"e\" or \"i\". So \"ev\" (house) becomes \"evler\" (houses), while \"oda\" (room) becomes \"odalar\" (rooms)."
+   },
+   {
+    "code": "batch2-en-087",
+    "answer": "Vowel harmony is a linguistic phenomenon in which vowels in a word or phrase are grouped into two sets: front vowels (a, e, i, ö, ü) and back vowels (o, u). In Turkish, words with front vowels can only have front vowels, and words with back vowels can only have back vowels. For example, the word \"anne\" (mother) has front vowels, so it cannot be combined with a word that has back vowels, such as \"baba\" (father)."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "tr-6",
+  "question": "What are the main features of Turkish cuisine? Give examples.",
+  "key_points": "Rich, regionally diverse, Ottoman heritage; examples such as kebabs, meze, olive-oil dishes, dolma/sarma, börek, baklava, yogurt, tea and Turkish coffee.",
+  "answers": [
+   {
+    "code": "batch2-en-071",
+    "answer": "Turkish cuisine is known for its use of fresh ingredients, spices and herbs, and its variety of dishes. Some main features are the use of yogurt, olive oil, and rice, as well as the influence of Ottoman and Middle Eastern cuisines. Examples of Turkish dishes are kebabs, mezes, baklava, and Turkish coffee."
+   },
+   {
+    "code": "batch2-en-099",
+    "answer": "Turkish cuisine is known for its rich flavors, diverse ingredients and unique cooking techniques. Some of the main features are: the use of fresh herbs and spices, such as mint, parsley, cumin, paprika and sumac; the variety of dishes, such as kebabs, mezes, pilafs, soups and desserts; the influence of different cultures, such as Ottoman, Mediterranean and Middle Eastern. Some examples of Turkish dishes are: kebabs, such as Adana kebab or doner kebab; mezes, such as hummus, baba ghanoush or dolma; pilafs, such as pilav or sarma; soups, such as menemen or tarhana; desserts, such as baklava or künefe."
+   },
+   {
+    "code": "batch2-en-104",
+    "answer": "Turkish cuisine is rich and varied, with influences from the Ottoman Empire, the Middle East and Central Asia. Some of the main features are:\n\n* Use of fresh and seasonal ingredients, such as vegetables, fruits, herbs, spices, meat, fish and dairy products.\n* Use of different cooking methods, such as grilling, roasting, frying, boiling, steaming, baking and stewing.\n* Use of different sauces, such as yogurt, tomato, garlic, lemon, olive oil and tahini.\n* Use of different breads, such as pita, lavash, pide and simit.\n* Use of different desserts, such as baklava, kadayif, kunefe and lokum.\n\nSome examples of Turkish dishes are:\n\n* Kebap: grilled meat skewers, such as shish kebab, doner kebab or adana kebab.\n* Dolma: stuffed vegetables, such as grape leaves, peppers or eggplants, with rice, meat or herbs.\n* Pilav: rice dish, such as pilav, pilav or pilav.\n* Borek: pastry dish, such as borek, borek or borek.\n* Meze: appetizer dish, such as hummus, cacik or tarama.\n* Lahmacun: thin pizza, with minced meat, tomato and herbs.\n* Iskender: kebab dish, with meat, bread, tomato sauce and yogurt.\n* Mantı: dumpling dish, with meat, cheese or spinach, with yogurt or tomato sauce.\n* Pide: flatbread dish, with meat, cheese or vegetables.\n* Simit: bagel dish, with sesame seeds.\n* Baklava: dessert dish, with filo pastry, nuts and honey.\n* Lokum: dessert dish, with sugar syrup and rose water.\n* Kunefe: dessert dish, with filo pastry, cheese and syrup."
+   },
+   {
+    "code": "batch2-en-115",
+    "answer": "Turkish cuisine is known for its use of fresh vegetables, herbs, spices and a variety of meats. It often includes dishes like kebabs, dolma (stuffed vegetables), baklava (sweet pastry with nuts and syrup) and various mezes (small appetizers). The flavors are usually balanced and the meals are served in generous portions."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "world-1",
+  "question": "What were the main causes of the First World War?",
+  "key_points": "Alliance systems, militarism/arms race, imperial rivalry, nationalism; trigger: assassination of Archduke Franz Ferdinand in Sarajevo, 1914.",
+  "answers": [
+   {
+    "code": "batch2-en-003",
+    "answer": "The main causes were a complex mix of nationalism, imperialism, militarism and alliances. Nationalism led to rivalries between countries, imperialism led to competition for colonies, militarism led to an arms race, and alliances meant that a conflict between two countries could quickly escalate into a world war."
+   },
+   {
+    "code": "batch2-en-021",
+    "answer": "The main causes were a system of alliances that linked the great powers, a long‑standing rivalry between Germany and Britain, and the assassination of Archduke Franz Ferdinand in 1914. These factors created a chain reaction that turned a regional conflict into a world war."
+   },
+   {
+    "code": "batch2-en-025",
+    "answer": "The First World War was caused by a combination of factors, such as the arms race, the alliance system, the imperialist rivalry, the nationalism and the assassination of Archduke Franz Ferdinand of Austria-Hungary by a Serbian nationalist in Sarajevo in 1914. These factors created a climate of tension and mistrust among the major powers of Europe, which led to a series of crises and conflicts that escalated into a global war."
+   },
+   {
+    "code": "batch2-en-123",
+    "answer": "The main causes of the First World War were the complex system of alliances, the arms race, nationalism, imperialism and the assassination of Archduke Franz Ferdinand. These factors created a tense and volatile situation in Europe, which led to the outbreak of war in 1914."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "world-2",
+  "question": "What is inflation and how does it affect ordinary people?",
+  "key_points": "Sustained general rise in prices; reduces purchasing power, erodes savings and fixed incomes, raises cost of living.",
+  "answers": [
+   {
+    "code": "batch2-en-029",
+    "answer": "Inflation is the general increase in prices of goods and services over time. It means that your money buys less than before. Inflation can affect ordinary people in several ways. For example, it can reduce your purchasing power, increase your living costs, erode your savings and investments, and affect your income and employment opportunities."
+   },
+   {
+    "code": "batch2-en-035",
+    "answer": "Inflation is the general increase in prices of goods and services over time. It erodes the purchasing power of money, meaning that each unit of currency buys fewer goods and services. Inflation can also lead to higher interest rates, which can make borrowing more expensive and reduce consumer spending. Inflation can be caused by various factors, such as supply shortages, demand surges, or monetary policy."
+   },
+   {
+    "code": "batch2-en-051",
+    "answer": "Inflation is a steady rise in the general price level of goods and services. When prices go up, the same amount of money buys fewer things, so people's purchasing power falls. This can make everyday expenses like food, transport and housing more expensive, and it can also reduce the real value of savings."
+   },
+   {
+    "code": "batch2-en-102",
+    "answer": "Inflation is the increase in the general price level of goods and services in an economy over a period of time. It means that the same amount of money buys less than before. Ordinary people feel the effects of inflation in higher prices for food, housing, transportation and other necessities, which reduces their purchasing power and standard of living."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "world-3",
+  "question": "What is the difference between weather and climate?",
+  "key_points": "Weather: short-term atmospheric conditions at a place and time; climate: long-term average pattern (decades, about 30 years).",
+  "answers": [
+   {
+    "code": "batch2-en-077",
+    "answer": "Weather refers to the short-term atmospheric conditions in a specific place at a specific time, such as temperature, humidity, wind and precipitation. Climate, on the other hand, is the long-term average of weather patterns in a region over a period of 30 years or more. Climate is influenced by factors such as latitude, altitude, ocean currents and vegetation."
+   },
+   {
+    "code": "batch2-en-103",
+    "answer": "Weather is the short‑term state of the atmosphere at a particular place and time, such as today's temperature, rain or wind. Climate is the long‑term average of weather patterns over many years for a region. Weather can change from hour to hour, while climate describes the typical conditions you can expect over decades."
+   },
+   {
+    "code": "batch2-en-116",
+    "answer": "Weather is the state of the atmosphere at a specific time and place, such as the temperature, humidity, wind speed and precipitation. Climate is the average weather over a long period of time, usually 30 years or more, for a region or area. Climate is influenced by factors such as latitude, altitude, ocean currents, landforms and human activities."
+   },
+   {
+    "code": "batch2-en-124",
+    "answer": "Weather is the state of the atmosphere at a specific time and place, including temperature, humidity, wind and precipitation. Climate, on the other hand, is the average weather conditions over a long period of time, usually 30 years or more, in a particular region. Climate is influenced by factors such as latitude, altitude, ocean currents and air masses."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "world-4",
+  "question": "What is artificial intelligence? State one benefit and one risk.",
+  "key_points": "Computer systems performing tasks that normally need human intelligence (learning, reasoning, language); one plausible benefit and one plausible risk must both be given.",
+  "answers": [
+   {
+    "code": "batch2-en-023",
+    "answer": "Artificial intelligence (AI) is a branch of computer science that aims to create machines that can perform tasks that normally require human intelligence, such as learning, reasoning and decision making. One benefit of AI is that it can help us solve complex problems, such as climate change or disease diagnosis, by processing large amounts of data and finding patterns or solutions. One risk of AI is that it can also pose ethical and social challenges, such as privacy, bias or unemployment, by replacing human jobs or making decisions that affect our lives."
+   },
+   {
+    "code": "batch2-en-041",
+    "answer": "Artificial intelligence is a branch of computer science that creates machines able to perform tasks that normally require human intelligence, such as recognizing speech, understanding language or making decisions. A benefit is that AI can help doctors diagnose diseases faster and more accurately. A risk is that AI systems can make biased decisions if they are trained on unfair data, which may lead to discrimination."
+   },
+   {
+    "code": "batch2-en-052",
+    "answer": "Artificial intelligence (AI) is the ability of machines to perform tasks that normally require human intelligence, such as learning, reasoning and problem-solving. A benefit of AI is that it can improve efficiency, accuracy and innovation in various fields, such as healthcare, education and entertainment. A risk of AI is that it can also cause ethical, social and economic problems, such as privacy, bias and unemployment."
+   },
+   {
+    "code": "batch2-en-113",
+    "answer": "Artificial intelligence (AI) is the ability of machines to perform tasks that normally require human intelligence, such as learning, reasoning and problem-solving. A benefit is that AI can automate repetitive tasks, freeing up human workers for more creative and complex work. A risk is that AI can be used to create fake news, manipulate public opinion and invade privacy, posing a threat to democracy and human rights."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "write-1",
+  "question": "Write a short, polite email asking your manager for one day of leave next Friday.",
+  "key_points": "Is an email (greeting, body, closing); politely and clearly requests one day of leave on next Friday; short.",
+  "answers": [
+   {
+    "code": "batch2-en-034",
+    "answer": "Dear Mr. Smith, I hope this email finds you well. I am writing to request one day of leave next Friday, 15th October, to attend a family event. I have arranged for my colleague, Ms. Jones, to cover my work during my absence. I will be available for any urgent matters via my mobile phone. Please let me know if you have any questions or concerns. Thank you for your understanding and support. Best regards, John Doe"
+   },
+   {
+    "code": "batch2-en-101",
+    "answer": "Dear Mr. Smith, I hope this email finds you well. I am writing to request one day of leave next Friday, October 15th, to attend a family event. I have already arranged for my colleague, Jane, to cover my duties during my absence. I will ensure that all my tasks are completed before I leave and will be available to answer any questions or concerns you may have. Thank you for your understanding and consideration. Best regards, John"
+   },
+   {
+    "code": "batch2-en-119",
+    "answer": "Dear [Manager's Name], I hope this email finds you well. I am writing to request one day of leave on Friday, [Date]. I have a family event that I need to attend and would greatly appreciate your consideration. Thank you for your time and understanding. Best regards, [Your Name]"
+   },
+   {
+    "code": "batch2-en-120",
+    "answer": "Subject: Leave request for Friday, [date]\nDear [Manager's Name],\nI would like to request one day of leave next Friday, [date], for personal reasons. I will complete my current tasks before then and will be available by email if anything urgent arises. Thank you for considering my request.\nBest regards,\n[Your Name]"
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "write-2",
+  "question": "Summarize the fable of the tortoise and the hare in two or three sentences and state its moral.",
+  "key_points": "Race between overconfident hare and slow tortoise; hare naps, tortoise keeps going and wins; moral: steady perseverance beats overconfidence. Two to three sentences.",
+  "answers": [
+   {
+    "code": "batch2-en-000",
+    "answer": "The tortoise and the hare are two animals who compete in a race. The hare is very fast and confident, while the tortoise is slow and steady. The hare takes a nap and the tortoise wins the race. The moral of the fable is that slow and steady wins the race."
+   },
+   {
+    "code": "batch2-en-013",
+    "answer": "The tortoise and the hare are racing. The hare is so confident that he takes a nap, while the tortoise keeps plodding along. When the hare wakes up, he sees that the tortoise has won. The moral is that slow and steady wins the race."
+   },
+   {
+    "code": "batch2-en-072",
+    "answer": "A hare boasts that he can run faster than a tortoise and challenges him to a race. The tortoise accepts, and the hare runs ahead, then stops to nap, while the tortoise keeps moving steadily. When the hare wakes up, he is far behind and loses the race. The moral is that steady, persistent effort beats overconfidence and laziness."
+   },
+   {
+    "code": "batch2-en-091",
+    "answer": "The fable tells the story of a slow tortoise and a fast hare who race each other. The hare, confident in his speed, takes a nap halfway through the race, while the tortoise keeps going. In the end, the tortoise wins. The moral is that slow and steady wins the race."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "write-3",
+  "question": "Explain what a database is to a ten-year-old child.",
+  "key_points": "Organised collection of information stored on a computer so it can be found and updated easily; child-friendly language or analogy.",
+  "answers": [
+   {
+    "code": "batch2-en-044",
+    "answer": "A database is like a big, organized box of toys. Each toy has a name and a place, so you can find it quickly. In a database, the \"toys\" are pieces of information, such as your name, your favorite color, or your birthday. The database keeps everything tidy and lets you look up what you need fast."
+   },
+   {
+    "code": "batch2-en-079",
+    "answer": "A database is like a big, organized box where you can store lots of information, like names, addresses, and phone numbers. It helps you keep track of things and find them easily when you need them."
+   },
+   {
+    "code": "batch2-en-107",
+    "answer": "A database is like a big book where you can store information about things you like, such as your favorite toys, books or animals. You can add new information, find information quickly, and even sort it in different ways. It's like a smart organizer that helps you keep track of everything you want to remember."
+   },
+   {
+    "code": "batch2-en-110",
+    "answer": "A database is a place where you can store and organize information, like a library or a filing cabinet. You can add, edit, delete and search for data in a database, using different fields and filters. A database can be simple or complex, depending on the purpose and size of the data."
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "id": "write-4",
+  "question": "List three advantages and two disadvantages of working remotely.",
+  "key_points": "Exactly/at least three plausible advantages and two plausible disadvantages.",
+  "answers": [
+   {
+    "code": "batch2-en-015",
+    "answer": "Advantages: Flexibility, saving time and money on commuting, and better work-life balance. Disadvantages: Lack of social interaction, potential distractions at home, and possible feelings of isolation."
+   },
+   {
+    "code": "batch2-en-016",
+    "answer": "Advantages: You can work from anywhere, you can work at your own pace, and you can save on commuting costs. Disadvantages: You may feel isolated, you may not be able to get the same level of support as in an office, and you may not be able to get the same level of social interaction as in an office."
+   },
+   {
+    "code": "batch2-en-022",
+    "answer": "Advantages: You can work from anywhere, saving time and money on commuting. You have more flexibility in your schedule, which can improve work-life balance. You can avoid office politics and distractions. Disadvantages: You may feel isolated and miss the social interaction of an office. You may have trouble separating work and personal life, leading to burnout. You may need to invest in equipment and internet access."
+   },
+   {
+    "code": "batch2-en-027",
+    "answer": "Three advantages of working remotely are flexibility, no commute and a better work-life balance. Two disadvantages are isolation, as you miss out on social interaction, and distractions, as you have to manage your own environment."
+   },
+   {
+    "code": "batch2-en-037",
+    "answer": "Three advantages of working remotely are that you can save time and money on commuting, you can work in a comfortable environment and you can have more flexibility and autonomy. Two disadvantages of working remotely are that you may feel isolated or lonely, you may face technical or communication issues and you may have difficulty balancing work and personal life."
+   },
+   {
+    "code": "batch2-en-050",
+    "answer": "Advantages: 1) You can save time and money on commuting. 2) You can choose a comfortable place to work. 3) You can have more flexible hours. Disadvantages: 1) It can be hard to separate work from personal life. 2) You may feel lonely or miss team interaction."
+   }
+  ]
+ }
+]

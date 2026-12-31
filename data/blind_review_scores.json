@@ -1,0 +1,842 @@
+{
+ "tr-000": {
+  "correctness": 3,
+  "completeness": 3,
+  "fluency": 5,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-001": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 4,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-002": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-003": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 3,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-004": {
+  "correctness": 1,
+  "completeness": 3,
+  "fluency": 5,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "tr-005": {
+  "correctness": 1,
+  "completeness": 1,
+  "fluency": 1,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "tr-006": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-007": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-008": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-009": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-010": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 3,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-011": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-012": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-013": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-014": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-015": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 4,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-016": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-017": {
+  "correctness": 3,
+  "completeness": 4,
+  "fluency": 2,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-018": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 4,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-019": {
+  "correctness": 3,
+  "completeness": 3,
+  "fluency": 2,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-020": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-021": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-022": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 3,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-023": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-024": {
+  "correctness": 3,
+  "completeness": 2,
+  "fluency": 4,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-025": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-026": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-027": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 3,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-028": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-029": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-030": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-031": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 4,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-032": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-033": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-034": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-035": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-036": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-037": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 3,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-038": {
+  "correctness": 3,
+  "completeness": 3,
+  "fluency": 4,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-039": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-040": {
+  "correctness": 4,
+  "completeness": 3,
+  "fluency": 1,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-041": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-042": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-043": {
+  "correctness": 1,
+  "completeness": 3,
+  "fluency": 4,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "tr-044": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 3,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-045": {
+  "correctness": 2,
+  "completeness": 3,
+  "fluency": 3,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-046": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-047": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-048": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-049": {
+  "correctness": 3,
+  "completeness": 3,
+  "fluency": 4,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-050": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 4,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-051": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-052": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-053": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 2,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-054": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 3,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "tr-055": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "tr-056": {
+  "correctness": 2,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-057": {
+  "correctness": 2,
+  "completeness": 3,
+  "fluency": 4,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "tr-058": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "tr-059": {
+  "correctness": 3,
+  "completeness": 3,
+  "fluency": 3,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "en-000": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-001": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-002": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-003": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-004": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-005": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 5,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "en-006": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 4,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-007": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-008": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-009": {
+  "correctness": 5,
+  "completeness": 3,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-010": {
+  "correctness": 3,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "en-011": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-012": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-013": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-014": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-015": {
+  "correctness": 3,
+  "completeness": 3,
+  "fluency": 4,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "en-016": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-017": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-018": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-019": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-020": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 3,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-021": {
+  "correctness": 4,
+  "completeness": 3,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-022": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-023": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-024": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-025": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-026": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-027": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-028": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-029": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-030": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 3,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-031": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-032": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-033": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-034": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-035": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-036": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-037": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-038": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-039": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-040": {
+  "correctness": 3,
+  "completeness": 2,
+  "fluency": 1,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "en-041": {
+  "correctness": 3,
+  "completeness": 4,
+  "fluency": 3,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "en-042": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-043": {
+  "correctness": 2,
+  "completeness": 4,
+  "fluency": 4,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "en-044": {
+  "correctness": 1,
+  "completeness": 2,
+  "fluency": 5,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "en-045": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-046": {
+  "correctness": 5,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-047": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-048": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-049": {
+  "correctness": 4,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-050": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-051": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 4,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-052": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ },
+ "en-053": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-054": {
+  "correctness": 5,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 5,
+  "in_expected_language": true
+ },
+ "en-055": {
+  "correctness": 2,
+  "completeness": 2,
+  "fluency": 5,
+  "overall": 2,
+  "in_expected_language": true
+ },
+ "en-056": {
+  "correctness": 1,
+  "completeness": 3,
+  "fluency": 5,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "en-057": {
+  "correctness": 1,
+  "completeness": 1,
+  "fluency": 3,
+  "overall": 1,
+  "in_expected_language": true
+ },
+ "en-058": {
+  "correctness": 3,
+  "completeness": 4,
+  "fluency": 5,
+  "overall": 3,
+  "in_expected_language": true
+ },
+ "en-059": {
+  "correctness": 4,
+  "completeness": 5,
+  "fluency": 5,
+  "overall": 4,
+  "in_expected_language": true
+ }
+}

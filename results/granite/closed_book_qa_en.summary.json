@@ -1,0 +1,18 @@
+{
+  "model": "granite",
+  "task": "closed_book_qa",
+  "lang": "en",
+  "items": 500,
+  "concurrency": 16,
+  "started_at": 1798685851.3057458,
+  "finished_at": 1798685859.7520096,
+  "wall_time_s": 8.446263790130615,
+  "mean_prompt_tokens": 124.728,
+  "mean_completion_tokens": 4.042,
+  "mean_ttft_s": 0.1365708367219413,
+  "mean_latency_s": 0.2665083092779532,
+  "output_tokens_per_s": 239.27739533325027,
+  "truncated_share": 0.0,
+  "mean_exact_match": 0.492,
+  "mean_f1": 0.5404542568542569
+}

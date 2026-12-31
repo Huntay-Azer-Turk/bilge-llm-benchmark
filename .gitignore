@@ -1,0 +1,23 @@
+# Secrets: the Gemini API key lives here and must never be committed.
+.env
+
+# Environments and caches (rebuilt by scripts/setup_env.sh).
+venv-bench/
+venv-vllm/
+__pycache__/
+*.pyc
+
+# Vector store files (rebuilt by `python -m bench.rag_index`).
+qdrant_storage/
+
+# Third-party dataset copy; download it again and check the SHA-256 given in the report.
+data/mkqa.jsonl.gz
+
+# lm-eval per-sample dumps: 1.2 GB in 700 files, some above 50 MB.
+# The scores are in results/lm_eval/**/results_*.json, which is kept.
+results/lm_eval*/**/samples_*.jsonl
+
+# Run logs carry local paths, local clock times and notes about the test machine; only the
+# GPU telemetry (needed by bench.report.aggregate for the energy figures) is kept.
+logs/*
+!logs/gpu_telemetry.csv

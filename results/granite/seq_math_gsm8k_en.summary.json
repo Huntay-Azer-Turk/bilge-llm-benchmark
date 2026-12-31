@@ -1,0 +1,18 @@
+{
+  "model": "granite",
+  "task": "seq_math_gsm8k",
+  "lang": "en",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798687113.3765602,
+  "finished_at": 1798687321.9661586,
+  "wall_time_s": 208.5895984172821,
+  "mean_prompt_tokens": 1094.69,
+  "mean_completion_tokens": 100.32,
+  "mean_ttft_s": 0.10660117967978294,
+  "mean_latency_s": 2.085874485039749,
+  "output_tokens_per_s": 48.09444035618234,
+  "truncated_share": 0.0,
+  "mean_correct": 0.8,
+  "mean_has_final_marker": 1.0
+}

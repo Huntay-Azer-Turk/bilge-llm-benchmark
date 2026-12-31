@@ -1,0 +1,16 @@
+{
+  "model": "granite",
+  "task": "seq_open_ended",
+  "lang": "tr",
+  "items": 30,
+  "concurrency": 1,
+  "started_at": 1798687403.0641913,
+  "finished_at": 1798687560.2590663,
+  "wall_time_s": 157.19487500190735,
+  "mean_prompt_tokens": 413.26666666666665,
+  "mean_completion_tokens": 257.8666666666667,
+  "mean_ttft_s": 0.09288559856649954,
+  "mean_latency_s": 5.239804749166312,
+  "output_tokens_per_s": 49.212800353103965,
+  "truncated_share": 0.3333333333333333
+}

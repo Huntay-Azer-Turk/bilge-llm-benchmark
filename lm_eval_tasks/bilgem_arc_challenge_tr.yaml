@@ -1,0 +1,17 @@
+task: bilgem_arc_challenge_tr
+dataset_path: BILGEM-AI/ARC-Challenge-TR
+output_type: multiple_choice
+test_split: test
+process_docs: !function utils.process_arc
+doc_to_text: "Soru: {{question_tr}}\nCevap:"
+doc_to_target: "{{gold}}"
+doc_to_choice: "{{choices_tr}}"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: acc_norm
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

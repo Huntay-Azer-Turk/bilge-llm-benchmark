@@ -1,0 +1,1562 @@
+{
+ "batch2-tr-000": {
+  "model": "ministral",
+  "id": "write-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-001": {
+  "model": "gemma4",
+  "id": "reason-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-002": {
+  "model": "gemma4",
+  "id": "how-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-003": {
+  "model": "ministral",
+  "id": "write-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-004": {
+  "model": "ministral",
+  "id": "tr-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-005": {
+  "model": "qwen35",
+  "id": "tr-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-006": {
+  "model": "ministral",
+  "id": "world-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-007": {
+  "model": "gemma4",
+  "id": "world-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-008": {
+  "model": "ministral",
+  "id": "reason-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-009": {
+  "model": "qwen35",
+  "id": "tr-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-010": {
+  "model": "gemma4",
+  "id": "world-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-011": {
+  "model": "granite",
+  "id": "world-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-012": {
+  "model": "qwen35",
+  "id": "write-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-013": {
+  "model": "granite",
+  "id": "how-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-014": {
+  "model": "gemma4",
+  "id": "world-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-015": {
+  "model": "ministral",
+  "id": "sci-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-016": {
+  "model": "ministral",
+  "id": "tr-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-017": {
+  "model": "gemma4",
+  "id": "tr-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-018": {
+  "model": "qwen35",
+  "id": "how-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-019": {
+  "model": "ministral",
+  "id": "tr-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-020": {
+  "model": "granite",
+  "id": "write-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-021": {
+  "model": "granite",
+  "id": "write-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-022": {
+  "model": "ministral",
+  "id": "tr-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-023": {
+  "model": "ministral",
+  "id": "write-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-024": {
+  "model": "ministral",
+  "id": "tr-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-025": {
+  "model": "qwen35",
+  "id": "reason-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-026": {
+  "model": "qwen35",
+  "id": "tr-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-027": {
+  "model": "ministral",
+  "id": "how-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-028": {
+  "model": "gemma4",
+  "id": "world-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-029": {
+  "model": "qwen",
+  "id": "write-1",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-030": {
+  "model": "bilge",
+  "id": "tr-3",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-031": {
+  "model": "gemma4",
+  "id": "how-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-032": {
+  "model": "gemma4",
+  "id": "reason-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-033": {
+  "model": "ministral",
+  "id": "world-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-034": {
+  "model": "ministral",
+  "id": "how-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-035": {
+  "model": "bilge",
+  "id": "how-2",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-036": {
+  "model": "granite",
+  "id": "reason-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-037": {
+  "model": "gemma4",
+  "id": "write-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-038": {
+  "model": "gemma4",
+  "id": "tr-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-039": {
+  "model": "ministral",
+  "id": "sci-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-040": {
+  "model": "qwen35",
+  "id": "sci-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-041": {
+  "model": "granite",
+  "id": "world-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-042": {
+  "model": "qwen35",
+  "id": "tr-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-043": {
+  "model": "granite",
+  "id": "sci-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-044": {
+  "model": "bilge",
+  "id": "tr-1",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-045": {
+  "model": "gemma4",
+  "id": "write-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-046": {
+  "model": "ministral",
+  "id": "world-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-047": {
+  "model": "gemma4",
+  "id": "sci-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-048": {
+  "model": "granite",
+  "id": "tr-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-049": {
+  "model": "bilge",
+  "id": "reason-5",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-050": {
+  "model": "ministral",
+  "id": "sci-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-051": {
+  "model": "granite",
+  "id": "sci-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-052": {
+  "model": "gemma4",
+  "id": "how-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-053": {
+  "model": "gemma4",
+  "id": "sci-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-054": {
+  "model": "qwen35",
+  "id": "tr-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-055": {
+  "model": "ministral",
+  "id": "reason-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-056": {
+  "model": "granite",
+  "id": "how-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-057": {
+  "model": "gemma4",
+  "id": "tr-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-058": {
+  "model": "qwen",
+  "id": "tr-6",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-059": {
+  "model": "gemma4",
+  "id": "tr-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-060": {
+  "model": "qwen35",
+  "id": "sci-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-061": {
+  "model": "gemma4",
+  "id": "how-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-062": {
+  "model": "granite",
+  "id": "how-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-063": {
+  "model": "qwen35",
+  "id": "how-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-064": {
+  "model": "qwen35",
+  "id": "sci-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-065": {
+  "model": "qwen35",
+  "id": "sci-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-066": {
+  "model": "granite",
+  "id": "world-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-067": {
+  "model": "qwen35",
+  "id": "tr-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-068": {
+  "model": "ministral",
+  "id": "world-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-069": {
+  "model": "granite",
+  "id": "write-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-070": {
+  "model": "granite",
+  "id": "reason-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-071": {
+  "model": "gemma4",
+  "id": "sci-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-072": {
+  "model": "ministral",
+  "id": "reason-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-073": {
+  "model": "gemma4",
+  "id": "tr-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-074": {
+  "model": "qwen35",
+  "id": "how-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-075": {
+  "model": "ministral",
+  "id": "how-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-076": {
+  "model": "gemma4",
+  "id": "reason-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-077": {
+  "model": "granite",
+  "id": "tr-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-078": {
+  "model": "qwen",
+  "id": "world-1",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-079": {
+  "model": "granite",
+  "id": "sci-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-080": {
+  "model": "gemma4",
+  "id": "sci-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-081": {
+  "model": "qwen35",
+  "id": "reason-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-082": {
+  "model": "granite",
+  "id": "sci-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-083": {
+  "model": "granite",
+  "id": "tr-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-084": {
+  "model": "gemma4",
+  "id": "write-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-085": {
+  "model": "ministral",
+  "id": "reason-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-086": {
+  "model": "granite",
+  "id": "sci-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-087": {
+  "model": "granite",
+  "id": "tr-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-088": {
+  "model": "granite",
+  "id": "world-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-089": {
+  "model": "qwen35",
+  "id": "write-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-090": {
+  "model": "qwen35",
+  "id": "reason-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-091": {
+  "model": "granite",
+  "id": "how-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-092": {
+  "model": "granite",
+  "id": "reason-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-093": {
+  "model": "granite",
+  "id": "sci-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-094": {
+  "model": "ministral",
+  "id": "tr-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-095": {
+  "model": "gemma4",
+  "id": "write-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-096": {
+  "model": "ministral",
+  "id": "reason-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-097": {
+  "model": "ministral",
+  "id": "write-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-098": {
+  "model": "qwen35",
+  "id": "world-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-099": {
+  "model": "qwen35",
+  "id": "how-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-100": {
+  "model": "qwen35",
+  "id": "how-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-101": {
+  "model": "granite",
+  "id": "write-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-102": {
+  "model": "qwen35",
+  "id": "write-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-103": {
+  "model": "qwen35",
+  "id": "write-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-104": {
+  "model": "qwen",
+  "id": "sci-1",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-105": {
+  "model": "ministral",
+  "id": "how-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-106": {
+  "model": "gemma4",
+  "id": "sci-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-107": {
+  "model": "granite",
+  "id": "how-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-108": {
+  "model": "ministral",
+  "id": "how-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-109": {
+  "model": "qwen35",
+  "id": "reason-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-110": {
+  "model": "qwen35",
+  "id": "reason-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-111": {
+  "model": "gemma4",
+  "id": "reason-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-112": {
+  "model": "gemma4",
+  "id": "reason-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-113": {
+  "model": "qwen35",
+  "id": "world-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-114": {
+  "model": "gemma4",
+  "id": "tr-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-115": {
+  "model": "bilge",
+  "id": "reason-2",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-116": {
+  "model": "ministral",
+  "id": "sci-5",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-117": {
+  "model": "qwen35",
+  "id": "world-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-118": {
+  "model": "granite",
+  "id": "reason-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-119": {
+  "model": "granite",
+  "id": "reason-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-120": {
+  "model": "qwen35",
+  "id": "world-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-121": {
+  "model": "ministral",
+  "id": "sci-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-122": {
+  "model": "bilge",
+  "id": "tr-5",
+  "lang": "tr",
+  "anchor": true
+ },
+ "batch2-tr-123": {
+  "model": "granite",
+  "id": "tr-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-124": {
+  "model": "qwen35",
+  "id": "sci-4",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-125": {
+  "model": "gemma4",
+  "id": "sci-6",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-126": {
+  "model": "granite",
+  "id": "tr-3",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-127": {
+  "model": "qwen35",
+  "id": "sci-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-128": {
+  "model": "gemma4",
+  "id": "how-2",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-tr-129": {
+  "model": "ministral",
+  "id": "sci-1",
+  "lang": "tr",
+  "anchor": false
+ },
+ "batch2-en-000": {
+  "model": "gemma4",
+  "id": "write-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-001": {
+  "model": "qwen35",
+  "id": "reason-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-002": {
+  "model": "granite",
+  "id": "sci-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-003": {
+  "model": "ministral",
+  "id": "world-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-004": {
+  "model": "ministral",
+  "id": "tr-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-005": {
+  "model": "ministral",
+  "id": "reason-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-006": {
+  "model": "gemma4",
+  "id": "how-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-007": {
+  "model": "ministral",
+  "id": "tr-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-008": {
+  "model": "ministral",
+  "id": "tr-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-009": {
+  "model": "ministral",
+  "id": "how-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-010": {
+  "model": "granite",
+  "id": "sci-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-011": {
+  "model": "granite",
+  "id": "reason-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-012": {
+  "model": "gemma4",
+  "id": "reason-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-013": {
+  "model": "granite",
+  "id": "write-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-014": {
+  "model": "granite",
+  "id": "reason-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-015": {
+  "model": "qwen",
+  "id": "write-4",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-016": {
+  "model": "bilge",
+  "id": "write-4",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-017": {
+  "model": "gemma4",
+  "id": "reason-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-018": {
+  "model": "qwen35",
+  "id": "reason-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-019": {
+  "model": "granite",
+  "id": "sci-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-020": {
+  "model": "bilge",
+  "id": "sci-2",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-021": {
+  "model": "qwen35",
+  "id": "world-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-022": {
+  "model": "ministral",
+  "id": "write-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-023": {
+  "model": "granite",
+  "id": "world-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-024": {
+  "model": "ministral",
+  "id": "reason-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-025": {
+  "model": "gemma4",
+  "id": "world-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-026": {
+  "model": "gemma4",
+  "id": "sci-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-027": {
+  "model": "granite",
+  "id": "write-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-028": {
+  "model": "ministral",
+  "id": "sci-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-029": {
+  "model": "gemma4",
+  "id": "world-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-030": {
+  "model": "bilge",
+  "id": "tr-3",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-031": {
+  "model": "ministral",
+  "id": "how-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-032": {
+  "model": "ministral",
+  "id": "tr-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-033": {
+  "model": "qwen35",
+  "id": "how-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-034": {
+  "model": "gemma4",
+  "id": "write-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-035": {
+  "model": "granite",
+  "id": "world-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-036": {
+  "model": "ministral",
+  "id": "how-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-037": {
+  "model": "gemma4",
+  "id": "write-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-038": {
+  "model": "ministral",
+  "id": "reason-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-039": {
+  "model": "qwen",
+  "id": "sci-2",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-040": {
+  "model": "qwen",
+  "id": "sci-5",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-041": {
+  "model": "qwen35",
+  "id": "world-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-042": {
+  "model": "gemma4",
+  "id": "sci-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-043": {
+  "model": "bilge",
+  "id": "sci-5",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-044": {
+  "model": "qwen35",
+  "id": "write-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-045": {
+  "model": "granite",
+  "id": "tr-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-046": {
+  "model": "qwen35",
+  "id": "sci-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-047": {
+  "model": "granite",
+  "id": "sci-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-048": {
+  "model": "granite",
+  "id": "tr-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-049": {
+  "model": "granite",
+  "id": "how-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-050": {
+  "model": "qwen35",
+  "id": "write-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-051": {
+  "model": "qwen35",
+  "id": "world-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-052": {
+  "model": "gemma4",
+  "id": "world-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-053": {
+  "model": "qwen35",
+  "id": "tr-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-054": {
+  "model": "gemma4",
+  "id": "reason-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-055": {
+  "model": "qwen35",
+  "id": "sci-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-056": {
+  "model": "granite",
+  "id": "sci-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-057": {
+  "model": "gemma4",
+  "id": "how-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-058": {
+  "model": "ministral",
+  "id": "tr-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-059": {
+  "model": "ministral",
+  "id": "reason-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-060": {
+  "model": "gemma4",
+  "id": "sci-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-061": {
+  "model": "ministral",
+  "id": "sci-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-062": {
+  "model": "qwen35",
+  "id": "sci-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-063": {
+  "model": "gemma4",
+  "id": "reason-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-064": {
+  "model": "qwen35",
+  "id": "tr-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-065": {
+  "model": "gemma4",
+  "id": "sci-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-066": {
+  "model": "qwen35",
+  "id": "tr-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-067": {
+  "model": "qwen35",
+  "id": "reason-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-068": {
+  "model": "qwen35",
+  "id": "sci-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-069": {
+  "model": "granite",
+  "id": "tr-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-070": {
+  "model": "qwen35",
+  "id": "how-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-071": {
+  "model": "ministral",
+  "id": "tr-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-072": {
+  "model": "qwen35",
+  "id": "write-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-073": {
+  "model": "qwen35",
+  "id": "how-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-074": {
+  "model": "gemma4",
+  "id": "tr-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-075": {
+  "model": "qwen35",
+  "id": "tr-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-076": {
+  "model": "qwen35",
+  "id": "tr-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-077": {
+  "model": "granite",
+  "id": "world-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-078": {
+  "model": "granite",
+  "id": "sci-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-079": {
+  "model": "granite",
+  "id": "write-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-080": {
+  "model": "gemma4",
+  "id": "how-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-081": {
+  "model": "ministral",
+  "id": "reason-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-082": {
+  "model": "gemma4",
+  "id": "tr-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-083": {
+  "model": "granite",
+  "id": "how-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-084": {
+  "model": "granite",
+  "id": "tr-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-085": {
+  "model": "granite",
+  "id": "tr-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-086": {
+  "model": "ministral",
+  "id": "sci-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-087": {
+  "model": "gemma4",
+  "id": "tr-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-088": {
+  "model": "granite",
+  "id": "how-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-089": {
+  "model": "granite",
+  "id": "reason-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-090": {
+  "model": "ministral",
+  "id": "sci-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-091": {
+  "model": "ministral",
+  "id": "write-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-092": {
+  "model": "gemma4",
+  "id": "tr-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-093": {
+  "model": "gemma4",
+  "id": "sci-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-094": {
+  "model": "granite",
+  "id": "reason-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-095": {
+  "model": "gemma4",
+  "id": "how-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-096": {
+  "model": "gemma4",
+  "id": "reason-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-097": {
+  "model": "ministral",
+  "id": "how-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-098": {
+  "model": "bilge",
+  "id": "reason-2",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-099": {
+  "model": "granite",
+  "id": "tr-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-100": {
+  "model": "gemma4",
+  "id": "sci-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-101": {
+  "model": "granite",
+  "id": "write-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-102": {
+  "model": "ministral",
+  "id": "world-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-103": {
+  "model": "qwen35",
+  "id": "world-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-104": {
+  "model": "gemma4",
+  "id": "tr-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-105": {
+  "model": "granite",
+  "id": "how-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-106": {
+  "model": "granite",
+  "id": "reason-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-107": {
+  "model": "ministral",
+  "id": "write-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-108": {
+  "model": "ministral",
+  "id": "how-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-109": {
+  "model": "ministral",
+  "id": "sci-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-110": {
+  "model": "gemma4",
+  "id": "write-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-111": {
+  "model": "qwen",
+  "id": "how-2",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-112": {
+  "model": "gemma4",
+  "id": "tr-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-113": {
+  "model": "ministral",
+  "id": "world-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-114": {
+  "model": "bilge",
+  "id": "tr-2",
+  "lang": "en",
+  "anchor": true
+ },
+ "batch2-en-115": {
+  "model": "qwen35",
+  "id": "tr-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-116": {
+  "model": "gemma4",
+  "id": "world-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-117": {
+  "model": "granite",
+  "id": "how-4",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-118": {
+  "model": "qwen35",
+  "id": "how-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-119": {
+  "model": "ministral",
+  "id": "write-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-120": {
+  "model": "qwen35",
+  "id": "write-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-121": {
+  "model": "ministral",
+  "id": "sci-6",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-122": {
+  "model": "qwen35",
+  "id": "reason-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-123": {
+  "model": "granite",
+  "id": "world-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-124": {
+  "model": "ministral",
+  "id": "world-3",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-125": {
+  "model": "qwen35",
+  "id": "reason-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-126": {
+  "model": "qwen35",
+  "id": "sci-2",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-127": {
+  "model": "gemma4",
+  "id": "how-1",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-128": {
+  "model": "qwen35",
+  "id": "sci-5",
+  "lang": "en",
+  "anchor": false
+ },
+ "batch2-en-129": {
+  "model": "qwen35",
+  "id": "how-4",
+  "lang": "en",
+  "anchor": false
+ }
+}

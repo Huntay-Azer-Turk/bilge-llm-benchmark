@@ -1,0 +1,18 @@
+{
+  "model": "gemma4",
+  "task": "seq_closed_book_qa",
+  "lang": "tr",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798680862.847646,
+  "finished_at": 1798680871.6292975,
+  "wall_time_s": 8.781651496887207,
+  "mean_prompt_tokens": 168.59,
+  "mean_completion_tokens": 5.36,
+  "mean_ttft_s": 0.03581807396010845,
+  "mean_latency_s": 0.08780064804996073,
+  "output_tokens_per_s": 61.03635519924624,
+  "truncated_share": 0.05,
+  "mean_exact_match": 0.28,
+  "mean_f1": 0.345651828847481
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gemma4",
+  "task": "context_qa",
+  "lang": "en",
+  "items": 1171,
+  "concurrency": 16,
+  "started_at": 1798680681.8135173,
+  "finished_at": 1798680699.7493136,
+  "wall_time_s": 17.93579626083374,
+  "mean_prompt_tokens": 726.1895815542272,
+  "mean_completion_tokens": 5.422715627668659,
+  "mean_ttft_s": 0.10365278171391114,
+  "mean_latency_s": 0.24342742488724817,
+  "output_tokens_per_s": 354.0405961159609,
+  "truncated_share": 0.0008539709649871904,
+  "mean_exact_match": 0.6959863364645602,
+  "mean_f1": 0.8326117639595315
+}

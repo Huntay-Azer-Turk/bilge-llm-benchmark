@@ -1,0 +1,18 @@
+{
+  "model": "bilge",
+  "task": "closed_book_qa",
+  "lang": "tr",
+  "items": 500,
+  "concurrency": 16,
+  "started_at": 1798666488.6874104,
+  "finished_at": 1798666498.6719098,
+  "wall_time_s": 9.984499454498291,
+  "mean_prompt_tokens": 127.118,
+  "mean_completion_tokens": 5.568,
+  "mean_ttft_s": 0.12812083631597124,
+  "mean_latency_s": 0.30454210544395754,
+  "output_tokens_per_s": 278.8322051282933,
+  "truncated_share": 0.036,
+  "mean_exact_match": 0.208,
+  "mean_f1": 0.2785688176116969
+}

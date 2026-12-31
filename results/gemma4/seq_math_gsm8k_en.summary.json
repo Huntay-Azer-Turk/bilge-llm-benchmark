@@ -1,0 +1,18 @@
+{
+  "model": "gemma4",
+  "task": "seq_math_gsm8k",
+  "lang": "en",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798681055.3914437,
+  "finished_at": 1798681183.2833571,
+  "wall_time_s": 127.89191341400146,
+  "mean_prompt_tokens": 1253.65,
+  "mean_completion_tokens": 104.11,
+  "mean_ttft_s": 0.06500416314982431,
+  "mean_latency_s": 1.278899729830009,
+  "output_tokens_per_s": 81.40467776331053,
+  "truncated_share": 0.02,
+  "mean_correct": 0.54,
+  "mean_has_final_marker": 0.98
+}

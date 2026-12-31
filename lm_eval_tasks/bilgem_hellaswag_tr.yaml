@@ -1,0 +1,17 @@
+task: bilgem_hellaswag_tr
+dataset_path: BILGEM-AI/Hellaswag-TR
+output_type: multiple_choice
+validation_split: validation
+process_docs: !function utils.process_hellaswag_tr
+doc_to_text: "{{query}}"
+doc_to_target: "{{gold}}"
+doc_to_choice: "endings"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: acc_norm
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

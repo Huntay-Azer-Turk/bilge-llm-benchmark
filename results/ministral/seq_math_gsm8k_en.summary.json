@@ -1,0 +1,18 @@
+{
+  "model": "ministral",
+  "task": "seq_math_gsm8k",
+  "lang": "en",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798695567.986626,
+  "finished_at": 1798695762.7862144,
+  "wall_time_s": 194.79958844184875,
+  "mean_prompt_tokens": 1238.69,
+  "mean_completion_tokens": 99.27,
+  "mean_ttft_s": 0.10132199451021734,
+  "mean_latency_s": 1.947974656719889,
+  "output_tokens_per_s": 50.96006659666733,
+  "truncated_share": 0.0,
+  "mean_correct": 0.8,
+  "mean_has_final_marker": 1.0
+}

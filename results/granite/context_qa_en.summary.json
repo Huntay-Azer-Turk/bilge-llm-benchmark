@@ -1,0 +1,18 @@
+{
+  "model": "granite",
+  "task": "context_qa",
+  "lang": "en",
+  "items": 1171,
+  "concurrency": 16,
+  "started_at": 1798686427.7399354,
+  "finished_at": 1798686458.1503823,
+  "wall_time_s": 30.410446882247925,
+  "mean_prompt_tokens": 693.4235695986337,
+  "mean_completion_tokens": 5.736976942783945,
+  "mean_ttft_s": 0.1705893454475534,
+  "mean_latency_s": 0.40992120567128226,
+  "output_tokens_per_s": 220.91092663033595,
+  "truncated_share": 0.0017079419299743809,
+  "mean_exact_match": 0.7566182749786508,
+  "mean_f1": 0.8666536110861648
+}

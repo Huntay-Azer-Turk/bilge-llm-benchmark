@@ -1,0 +1,18 @@
+{
+  "model": "qwen35",
+  "task": "seq_math_gsm8k",
+  "lang": "en",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798674917.708434,
+  "finished_at": 1798675151.1867113,
+  "wall_time_s": 233.4782772064209,
+  "mean_prompt_tokens": 1246.78,
+  "mean_completion_tokens": 120.35,
+  "mean_ttft_s": 0.0989993731900904,
+  "mean_latency_s": 2.3347617137300403,
+  "output_tokens_per_s": 51.54655132802661,
+  "truncated_share": 0.0,
+  "mean_correct": 0.87,
+  "mean_has_final_marker": 1.0
+}

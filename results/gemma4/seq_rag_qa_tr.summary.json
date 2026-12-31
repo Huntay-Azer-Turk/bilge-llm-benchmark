@@ -1,0 +1,18 @@
+{
+  "model": "gemma4",
+  "task": "seq_rag_qa",
+  "lang": "tr",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798681203.2712438,
+  "finished_at": 1798681215.886117,
+  "wall_time_s": 12.614873170852661,
+  "mean_prompt_tokens": 1860.41,
+  "mean_completion_tokens": 4.73,
+  "mean_ttft_s": 0.07623475052980211,
+  "mean_latency_s": 0.12613065830999404,
+  "output_tokens_per_s": 37.49542255350548,
+  "truncated_share": 0.0,
+  "mean_exact_match": 0.57,
+  "mean_f1": 0.6575714285714286
+}

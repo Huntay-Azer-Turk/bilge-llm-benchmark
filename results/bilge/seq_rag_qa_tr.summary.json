@@ -1,0 +1,18 @@
+{
+  "model": "bilge",
+  "task": "seq_rag_qa",
+  "lang": "tr",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798667648.659682,
+  "finished_at": 1798667666.3784478,
+  "wall_time_s": 17.71876573562622,
+  "mean_prompt_tokens": 1285.72,
+  "mean_completion_tokens": 4.88,
+  "mean_ttft_s": 0.09369137604995557,
+  "mean_latency_s": 0.17716911725998216,
+  "output_tokens_per_s": 27.541421749191212,
+  "truncated_share": 0.0,
+  "mean_exact_match": 0.53,
+  "mean_f1": 0.6447950003213161
+}

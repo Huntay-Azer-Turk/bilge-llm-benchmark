@@ -1,0 +1,18 @@
+{
+  "model": "ministral",
+  "task": "rag_qa",
+  "lang": "tr",
+  "items": 1171,
+  "concurrency": 16,
+  "started_at": 1798695037.4607015,
+  "finished_at": 1798695173.1149824,
+  "wall_time_s": 135.6542809009552,
+  "mean_prompt_tokens": 2050.9641332194706,
+  "mean_completion_tokens": 7.025619128949616,
+  "mean_ttft_s": 0.6897053400666078,
+  "mean_latency_s": 1.8456954239393242,
+  "output_tokens_per_s": 60.64681442679094,
+  "truncated_share": 0.0034158838599487617,
+  "mean_exact_match": 0.45004269854824935,
+  "mean_f1": 0.5992483207301109
+}

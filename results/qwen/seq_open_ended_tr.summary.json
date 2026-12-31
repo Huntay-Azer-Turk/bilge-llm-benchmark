@@ -1,0 +1,16 @@
+{
+  "model": "qwen",
+  "task": "seq_open_ended",
+  "lang": "tr",
+  "items": 30,
+  "concurrency": 1,
+  "started_at": 1798662199.543881,
+  "finished_at": 1798662265.1255226,
+  "wall_time_s": 65.58164167404175,
+  "mean_prompt_tokens": 355.5,
+  "mean_completion_tokens": 117.43333333333334,
+  "mean_ttft_s": 0.09227309293316163,
+  "mean_latency_s": 2.1860325934333256,
+  "output_tokens_per_s": 53.719301775186565,
+  "truncated_share": 0.0
+}

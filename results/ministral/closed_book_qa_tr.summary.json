@@ -1,0 +1,18 @@
+{
+  "model": "ministral",
+  "task": "closed_book_qa",
+  "lang": "tr",
+  "items": 500,
+  "concurrency": 16,
+  "started_at": 1798694488.281186,
+  "finished_at": 1798694496.042258,
+  "wall_time_s": 7.7610719203948975,
+  "mean_prompt_tokens": 179.29,
+  "mean_completion_tokens": 5.506,
+  "mean_ttft_s": 0.09841734371971689,
+  "mean_latency_s": 0.23439548111568728,
+  "output_tokens_per_s": 354.71904245153837,
+  "truncated_share": 0.038,
+  "mean_exact_match": 0.32,
+  "mean_f1": 0.37112162368523927
+}

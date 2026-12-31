@@ -1,0 +1,602 @@
+{
+ "tr-000": {
+  "model": "qwen",
+  "id": "tr-1",
+  "lang": "tr"
+ },
+ "tr-001": {
+  "model": "bilge",
+  "id": "write-2",
+  "lang": "tr"
+ },
+ "tr-002": {
+  "model": "bilge",
+  "id": "world-1",
+  "lang": "tr"
+ },
+ "tr-003": {
+  "model": "qwen",
+  "id": "write-4",
+  "lang": "tr"
+ },
+ "tr-004": {
+  "model": "qwen",
+  "id": "reason-1",
+  "lang": "tr"
+ },
+ "tr-005": {
+  "model": "bilge",
+  "id": "how-5",
+  "lang": "tr"
+ },
+ "tr-006": {
+  "model": "bilge",
+  "id": "sci-5",
+  "lang": "tr"
+ },
+ "tr-007": {
+  "model": "bilge",
+  "id": "write-1",
+  "lang": "tr"
+ },
+ "tr-008": {
+  "model": "qwen",
+  "id": "write-3",
+  "lang": "tr"
+ },
+ "tr-009": {
+  "model": "bilge",
+  "id": "sci-6",
+  "lang": "tr"
+ },
+ "tr-010": {
+  "model": "qwen",
+  "id": "tr-5",
+  "lang": "tr"
+ },
+ "tr-011": {
+  "model": "qwen",
+  "id": "sci-4",
+  "lang": "tr"
+ },
+ "tr-012": {
+  "model": "qwen",
+  "id": "how-1",
+  "lang": "tr"
+ },
+ "tr-013": {
+  "model": "bilge",
+  "id": "reason-3",
+  "lang": "tr"
+ },
+ "tr-014": {
+  "model": "qwen",
+  "id": "tr-3",
+  "lang": "tr"
+ },
+ "tr-015": {
+  "model": "bilge",
+  "id": "tr-4",
+  "lang": "tr"
+ },
+ "tr-016": {
+  "model": "bilge",
+  "id": "reason-4",
+  "lang": "tr"
+ },
+ "tr-017": {
+  "model": "bilge",
+  "id": "world-4",
+  "lang": "tr"
+ },
+ "tr-018": {
+  "model": "qwen",
+  "id": "reason-5",
+  "lang": "tr"
+ },
+ "tr-019": {
+  "model": "qwen",
+  "id": "how-3",
+  "lang": "tr"
+ },
+ "tr-020": {
+  "model": "bilge",
+  "id": "write-4",
+  "lang": "tr"
+ },
+ "tr-021": {
+  "model": "bilge",
+  "id": "world-2",
+  "lang": "tr"
+ },
+ "tr-022": {
+  "model": "qwen",
+  "id": "world-2",
+  "lang": "tr"
+ },
+ "tr-023": {
+  "model": "bilge",
+  "id": "how-1",
+  "lang": "tr"
+ },
+ "tr-024": {
+  "model": "qwen",
+  "id": "tr-2",
+  "lang": "tr"
+ },
+ "tr-025": {
+  "model": "bilge",
+  "id": "write-3",
+  "lang": "tr"
+ },
+ "tr-026": {
+  "model": "bilge",
+  "id": "how-3",
+  "lang": "tr"
+ },
+ "tr-027": {
+  "model": "qwen",
+  "id": "sci-5",
+  "lang": "tr"
+ },
+ "tr-028": {
+  "model": "qwen",
+  "id": "reason-4",
+  "lang": "tr"
+ },
+ "tr-029": {
+  "model": "bilge",
+  "id": "sci-3",
+  "lang": "tr"
+ },
+ "tr-030": {
+  "model": "bilge",
+  "id": "sci-4",
+  "lang": "tr"
+ },
+ "tr-031": {
+  "model": "qwen",
+  "id": "write-2",
+  "lang": "tr"
+ },
+ "tr-032": {
+  "model": "bilge",
+  "id": "tr-6",
+  "lang": "tr"
+ },
+ "tr-033": {
+  "model": "qwen",
+  "id": "how-2",
+  "lang": "tr"
+ },
+ "tr-034": {
+  "model": "bilge",
+  "id": "world-3",
+  "lang": "tr"
+ },
+ "tr-035": {
+  "model": "qwen",
+  "id": "reason-3",
+  "lang": "tr"
+ },
+ "tr-036": {
+  "model": "qwen",
+  "id": "world-3",
+  "lang": "tr"
+ },
+ "tr-037": {
+  "model": "bilge",
+  "id": "reason-1",
+  "lang": "tr"
+ },
+ "tr-038": {
+  "model": "qwen",
+  "id": "sci-2",
+  "lang": "tr"
+ },
+ "tr-039": {
+  "model": "bilge",
+  "id": "sci-2",
+  "lang": "tr"
+ },
+ "tr-040": {
+  "model": "bilge",
+  "id": "tr-2",
+  "lang": "tr"
+ },
+ "tr-041": {
+  "model": "bilge",
+  "id": "sci-1",
+  "lang": "tr"
+ },
+ "tr-042": {
+  "model": "qwen",
+  "id": "sci-3",
+  "lang": "tr"
+ },
+ "tr-043": {
+  "model": "qwen",
+  "id": "reason-2",
+  "lang": "tr"
+ },
+ "tr-044": {
+  "model": "qwen",
+  "id": "how-5",
+  "lang": "tr"
+ },
+ "tr-045": {
+  "model": "qwen",
+  "id": "tr-4",
+  "lang": "tr"
+ },
+ "tr-046": {
+  "model": "bilge",
+  "id": "how-4",
+  "lang": "tr"
+ },
+ "tr-047": {
+  "model": "qwen",
+  "id": "world-4",
+  "lang": "tr"
+ },
+ "tr-048": {
+  "model": "qwen",
+  "id": "how-4",
+  "lang": "tr"
+ },
+ "tr-049": {
+  "model": "qwen",
+  "id": "sci-6",
+  "lang": "tr"
+ },
+ "tr-050": {
+  "model": "qwen",
+  "id": "sci-1",
+  "lang": "tr"
+ },
+ "tr-051": {
+  "model": "bilge",
+  "id": "tr-3",
+  "lang": "tr"
+ },
+ "tr-052": {
+  "model": "bilge",
+  "id": "how-2",
+  "lang": "tr"
+ },
+ "tr-053": {
+  "model": "qwen",
+  "id": "world-1",
+  "lang": "tr"
+ },
+ "tr-054": {
+  "model": "qwen",
+  "id": "write-1",
+  "lang": "tr"
+ },
+ "tr-055": {
+  "model": "bilge",
+  "id": "reason-5",
+  "lang": "tr"
+ },
+ "tr-056": {
+  "model": "bilge",
+  "id": "reason-2",
+  "lang": "tr"
+ },
+ "tr-057": {
+  "model": "bilge",
+  "id": "tr-5",
+  "lang": "tr"
+ },
+ "tr-058": {
+  "model": "bilge",
+  "id": "tr-1",
+  "lang": "tr"
+ },
+ "tr-059": {
+  "model": "qwen",
+  "id": "tr-6",
+  "lang": "tr"
+ },
+ "en-000": {
+  "model": "qwen",
+  "id": "tr-1",
+  "lang": "en"
+ },
+ "en-001": {
+  "model": "bilge",
+  "id": "write-2",
+  "lang": "en"
+ },
+ "en-002": {
+  "model": "bilge",
+  "id": "world-1",
+  "lang": "en"
+ },
+ "en-003": {
+  "model": "qwen",
+  "id": "write-4",
+  "lang": "en"
+ },
+ "en-004": {
+  "model": "qwen",
+  "id": "reason-1",
+  "lang": "en"
+ },
+ "en-005": {
+  "model": "bilge",
+  "id": "how-5",
+  "lang": "en"
+ },
+ "en-006": {
+  "model": "bilge",
+  "id": "sci-5",
+  "lang": "en"
+ },
+ "en-007": {
+  "model": "bilge",
+  "id": "write-1",
+  "lang": "en"
+ },
+ "en-008": {
+  "model": "qwen",
+  "id": "write-3",
+  "lang": "en"
+ },
+ "en-009": {
+  "model": "bilge",
+  "id": "sci-6",
+  "lang": "en"
+ },
+ "en-010": {
+  "model": "qwen",
+  "id": "tr-5",
+  "lang": "en"
+ },
+ "en-011": {
+  "model": "qwen",
+  "id": "sci-4",
+  "lang": "en"
+ },
+ "en-012": {
+  "model": "qwen",
+  "id": "how-1",
+  "lang": "en"
+ },
+ "en-013": {
+  "model": "bilge",
+  "id": "reason-3",
+  "lang": "en"
+ },
+ "en-014": {
+  "model": "qwen",
+  "id": "tr-3",
+  "lang": "en"
+ },
+ "en-015": {
+  "model": "bilge",
+  "id": "tr-4",
+  "lang": "en"
+ },
+ "en-016": {
+  "model": "bilge",
+  "id": "reason-4",
+  "lang": "en"
+ },
+ "en-017": {
+  "model": "bilge",
+  "id": "world-4",
+  "lang": "en"
+ },
+ "en-018": {
+  "model": "qwen",
+  "id": "reason-5",
+  "lang": "en"
+ },
+ "en-019": {
+  "model": "qwen",
+  "id": "how-3",
+  "lang": "en"
+ },
+ "en-020": {
+  "model": "bilge",
+  "id": "write-4",
+  "lang": "en"
+ },
+ "en-021": {
+  "model": "bilge",
+  "id": "world-2",
+  "lang": "en"
+ },
+ "en-022": {
+  "model": "qwen",
+  "id": "world-2",
+  "lang": "en"
+ },
+ "en-023": {
+  "model": "bilge",
+  "id": "how-1",
+  "lang": "en"
+ },
+ "en-024": {
+  "model": "qwen",
+  "id": "tr-2",
+  "lang": "en"
+ },
+ "en-025": {
+  "model": "bilge",
+  "id": "write-3",
+  "lang": "en"
+ },
+ "en-026": {
+  "model": "bilge",
+  "id": "how-3",
+  "lang": "en"
+ },
+ "en-027": {
+  "model": "qwen",
+  "id": "sci-5",
+  "lang": "en"
+ },
+ "en-028": {
+  "model": "qwen",
+  "id": "reason-4",
+  "lang": "en"
+ },
+ "en-029": {
+  "model": "bilge",
+  "id": "sci-3",
+  "lang": "en"
+ },
+ "en-030": {
+  "model": "bilge",
+  "id": "sci-4",
+  "lang": "en"
+ },
+ "en-031": {
+  "model": "qwen",
+  "id": "write-2",
+  "lang": "en"
+ },
+ "en-032": {
+  "model": "bilge",
+  "id": "tr-6",
+  "lang": "en"
+ },
+ "en-033": {
+  "model": "qwen",
+  "id": "how-2",
+  "lang": "en"
+ },
+ "en-034": {
+  "model": "bilge",
+  "id": "world-3",
+  "lang": "en"
+ },
+ "en-035": {
+  "model": "qwen",
+  "id": "reason-3",
+  "lang": "en"
+ },
+ "en-036": {
+  "model": "qwen",
+  "id": "world-3",
+  "lang": "en"
+ },
+ "en-037": {
+  "model": "bilge",
+  "id": "reason-1",
+  "lang": "en"
+ },
+ "en-038": {
+  "model": "qwen",
+  "id": "sci-2",
+  "lang": "en"
+ },
+ "en-039": {
+  "model": "bilge",
+  "id": "sci-2",
+  "lang": "en"
+ },
+ "en-040": {
+  "model": "bilge",
+  "id": "tr-2",
+  "lang": "en"
+ },
+ "en-041": {
+  "model": "bilge",
+  "id": "sci-1",
+  "lang": "en"
+ },
+ "en-042": {
+  "model": "qwen",
+  "id": "sci-3",
+  "lang": "en"
+ },
+ "en-043": {
+  "model": "qwen",
+  "id": "reason-2",
+  "lang": "en"
+ },
+ "en-044": {
+  "model": "qwen",
+  "id": "how-5",
+  "lang": "en"
+ },
+ "en-045": {
+  "model": "qwen",
+  "id": "tr-4",
+  "lang": "en"
+ },
+ "en-046": {
+  "model": "bilge",
+  "id": "how-4",
+  "lang": "en"
+ },
+ "en-047": {
+  "model": "qwen",
+  "id": "world-4",
+  "lang": "en"
+ },
+ "en-048": {
+  "model": "qwen",
+  "id": "how-4",
+  "lang": "en"
+ },
+ "en-049": {
+  "model": "qwen",
+  "id": "sci-6",
+  "lang": "en"
+ },
+ "en-050": {
+  "model": "qwen",
+  "id": "sci-1",
+  "lang": "en"
+ },
+ "en-051": {
+  "model": "bilge",
+  "id": "tr-3",
+  "lang": "en"
+ },
+ "en-052": {
+  "model": "bilge",
+  "id": "how-2",
+  "lang": "en"
+ },
+ "en-053": {
+  "model": "qwen",
+  "id": "world-1",
+  "lang": "en"
+ },
+ "en-054": {
+  "model": "qwen",
+  "id": "write-1",
+  "lang": "en"
+ },
+ "en-055": {
+  "model": "bilge",
+  "id": "reason-5",
+  "lang": "en"
+ },
+ "en-056": {
+  "model": "bilge",
+  "id": "reason-2",
+  "lang": "en"
+ },
+ "en-057": {
+  "model": "bilge",
+  "id": "tr-5",
+  "lang": "en"
+ },
+ "en-058": {
+  "model": "bilge",
+  "id": "tr-1",
+  "lang": "en"
+ },
+ "en-059": {
+  "model": "qwen",
+  "id": "tr-6",
+  "lang": "en"
+ }
+}

@@ -1,0 +1,342 @@
+[
+ {
+  "id": "write-1",
+  "model": "qwen",
+  "lang": "tr",
+  "first": {
+   "correctness": 4,
+   "completeness": 4,
+   "fluency": 3,
+   "overall": 3
+  },
+  "second": {
+   "correctness": 3,
+   "completeness": 4,
+   "fluency": 3,
+   "overall": 3
+  }
+ },
+ {
+  "id": "tr-3",
+  "model": "bilge",
+  "lang": "tr",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "how-2",
+  "model": "bilge",
+  "lang": "tr",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "tr-1",
+  "model": "bilge",
+  "lang": "tr",
+  "first": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 5,
+   "overall": 4
+  }
+ },
+ {
+  "id": "reason-5",
+  "model": "bilge",
+  "lang": "tr",
+  "first": {
+   "correctness": 4,
+   "completeness": 4,
+   "fluency": 5,
+   "overall": 4
+  },
+  "second": {
+   "correctness": 4,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "tr-6",
+  "model": "qwen",
+  "lang": "tr",
+  "first": {
+   "correctness": 3,
+   "completeness": 3,
+   "fluency": 3,
+   "overall": 3
+  },
+  "second": {
+   "correctness": 3,
+   "completeness": 3,
+   "fluency": 3,
+   "overall": 3
+  }
+ },
+ {
+  "id": "world-1",
+  "model": "qwen",
+  "lang": "tr",
+  "first": {
+   "correctness": 2,
+   "completeness": 2,
+   "fluency": 2,
+   "overall": 2
+  },
+  "second": {
+   "correctness": 2,
+   "completeness": 2,
+   "fluency": 3,
+   "overall": 2
+  }
+ },
+ {
+  "id": "sci-1",
+  "model": "qwen",
+  "lang": "tr",
+  "first": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 4,
+   "overall": 4
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 4,
+   "overall": 5
+  }
+ },
+ {
+  "id": "reason-2",
+  "model": "bilge",
+  "lang": "tr",
+  "first": {
+   "correctness": 2,
+   "completeness": 4,
+   "fluency": 5,
+   "overall": 2
+  },
+  "second": {
+   "correctness": 2,
+   "completeness": 3,
+   "fluency": 4,
+   "overall": 2
+  }
+ },
+ {
+  "id": "tr-5",
+  "model": "bilge",
+  "lang": "tr",
+  "first": {
+   "correctness": 2,
+   "completeness": 3,
+   "fluency": 4,
+   "overall": 2
+  },
+  "second": {
+   "correctness": 2,
+   "completeness": 3,
+   "fluency": 5,
+   "overall": 2
+  }
+ },
+ {
+  "id": "write-4",
+  "model": "qwen",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 5,
+   "overall": 4
+  }
+ },
+ {
+  "id": "write-4",
+  "model": "bilge",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 3,
+   "overall": 4
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 4,
+   "fluency": 4,
+   "overall": 4
+  }
+ },
+ {
+  "id": "sci-2",
+  "model": "bilge",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "tr-3",
+  "model": "bilge",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 4,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 4,
+   "overall": 5
+  }
+ },
+ {
+  "id": "sci-2",
+  "model": "qwen",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "sci-5",
+  "model": "qwen",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "sci-5",
+  "model": "bilge",
+  "lang": "en",
+  "first": {
+   "correctness": 4,
+   "completeness": 4,
+   "fluency": 4,
+   "overall": 4
+  },
+  "second": {
+   "correctness": 4,
+   "completeness": 4,
+   "fluency": 4,
+   "overall": 4
+  }
+ },
+ {
+  "id": "reason-2",
+  "model": "bilge",
+  "lang": "en",
+  "first": {
+   "correctness": 1,
+   "completeness": 3,
+   "fluency": 5,
+   "overall": 1
+  },
+  "second": {
+   "correctness": 2,
+   "completeness": 3,
+   "fluency": 5,
+   "overall": 2
+  }
+ },
+ {
+  "id": "how-2",
+  "model": "qwen",
+  "lang": "en",
+  "first": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  },
+  "second": {
+   "correctness": 5,
+   "completeness": 5,
+   "fluency": 5,
+   "overall": 5
+  }
+ },
+ {
+  "id": "tr-2",
+  "model": "bilge",
+  "lang": "en",
+  "first": {
+   "correctness": 3,
+   "completeness": 2,
+   "fluency": 1,
+   "overall": 1
+  },
+  "second": {
+   "correctness": 3,
+   "completeness": 2,
+   "fluency": 1,
+   "overall": 2
+  }
+ }
+]

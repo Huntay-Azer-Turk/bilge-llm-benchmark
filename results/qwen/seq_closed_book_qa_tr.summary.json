@@ -1,0 +1,18 @@
+{
+  "model": "qwen",
+  "task": "seq_closed_book_qa",
+  "lang": "tr",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798661611.4184964,
+  "finished_at": 1798661630.5026245,
+  "wall_time_s": 19.0841281414032,
+  "mean_prompt_tokens": 188.57,
+  "mean_completion_tokens": 8.5,
+  "mean_ttft_s": 0.05340645688993391,
+  "mean_latency_s": 0.19082111151004028,
+  "output_tokens_per_s": 44.539629670370786,
+  "truncated_share": 0.1,
+  "mean_exact_match": 0.24,
+  "mean_f1": 0.29622072274703853
+}

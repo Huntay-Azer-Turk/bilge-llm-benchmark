@@ -1,0 +1,18 @@
+{
+  "model": "qwen",
+  "task": "math_gsm8k",
+  "lang": "en",
+  "items": 1319,
+  "concurrency": 16,
+  "started_at": 1798661014.0352159,
+  "finished_at": 1798661241.4893913,
+  "wall_time_s": 227.45417547225952,
+  "mean_prompt_tokens": 1224.0310841546627,
+  "mean_completion_tokens": 123.13722517058378,
+  "mean_ttft_s": 0.11792328528583651,
+  "mean_latency_s": 2.7290766799681685,
+  "output_tokens_per_s": 714.0691071631201,
+  "truncated_share": 0.0,
+  "mean_correct": 0.8476118271417741,
+  "mean_has_final_marker": 1.0
+}

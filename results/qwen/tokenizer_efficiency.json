@@ -1,0 +1,86 @@
+{
+  "model": "qwen",
+  "vocabulary_size": 151669,
+  "corpora": {
+    "xquad_passages": {
+      "tr": {
+        "texts": 240,
+        "tokens": 62564,
+        "words": 24327,
+        "characters": 189187,
+        "tokens_per_word": 2.5717926583631354,
+        "characters_per_token": 3.0238955309762803
+      },
+      "en": {
+        "texts": 240,
+        "tokens": 40429,
+        "words": 29724,
+        "characters": 188360,
+        "tokens_per_word": 1.3601466828152335,
+        "characters_per_token": 4.659031883054244
+      },
+      "tr_to_en_token_ratio": 1.5475030300032155,
+      "tr_to_en_token_ratio_per_text_mean": 1.5594886805618038
+    },
+    "xquad_questions": {
+      "tr": {
+        "texts": 1190,
+        "tokens": 24118,
+        "words": 9448,
+        "characters": 72293,
+        "tokens_per_word": 2.552709568162574,
+        "characters_per_token": 2.997470768720458
+      },
+      "en": {
+        "texts": 1190,
+        "tokens": 15331,
+        "words": 12316,
+        "characters": 72754,
+        "tokens_per_word": 1.2448035076323483,
+        "characters_per_token": 4.74554823560107
+      },
+      "tr_to_en_token_ratio": 1.5731524362402975,
+      "tr_to_en_token_ratio_per_text_mean": 1.594189968428418
+    },
+    "gsm8k_problems": {
+      "tr": {
+        "texts": 1319,
+        "tokens": 110972,
+        "words": 47212,
+        "characters": 311811,
+        "tokens_per_word": 2.350504109124799,
+        "characters_per_token": 2.8098168907472156
+      },
+      "en": {
+        "texts": 1319,
+        "tokens": 80865,
+        "words": 61005,
+        "characters": 316390,
+        "tokens_per_word": 1.3255470863044012,
+        "characters_per_token": 3.912570333271502
+      },
+      "tr_to_en_token_ratio": 1.37231187782106,
+      "tr_to_en_token_ratio_per_text_mean": 1.371111070041038
+    },
+    "gsm8k_solutions": {
+      "tr": {
+        "texts": 1319,
+        "tokens": 192294,
+        "words": 58411,
+        "characters": 382263,
+        "tokens_per_word": 3.292085394874253,
+        "characters_per_token": 1.9879091391307062
+      },
+      "en": {
+        "texts": 1319,
+        "tokens": 163760,
+        "words": 69622,
+        "characters": 386310,
+        "tokens_per_word": 2.3521300738272384,
+        "characters_per_token": 2.35900097703957
+      },
+      "tr_to_en_token_ratio": 1.1742427943331706,
+      "tr_to_en_token_ratio_per_text_mean": 1.1719338603303375
+    }
+  }
+}

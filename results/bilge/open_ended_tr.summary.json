@@ -1,0 +1,16 @@
+{
+  "model": "bilge",
+  "task": "open_ended",
+  "lang": "tr",
+  "items": 30,
+  "concurrency": 16,
+  "started_at": 1798666508.6752448,
+  "finished_at": 1798666520.4259486,
+  "wall_time_s": 11.750703811645508,
+  "mean_prompt_tokens": 194.6,
+  "mean_completion_tokens": 95,
+  "mean_ttft_s": 0.17352824796641167,
+  "mean_latency_s": 2.1321397157998336,
+  "output_tokens_per_s": 242.53866369906405,
+  "truncated_share": 0.06666666666666667
+}

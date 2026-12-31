@@ -1,0 +1,18 @@
+{
+  "model": "ministral",
+  "task": "math_gsm8k",
+  "lang": "tr",
+  "items": 1319,
+  "concurrency": 16,
+  "started_at": 1798694520.9721062,
+  "finished_at": 1798694767.3480463,
+  "wall_time_s": 246.3759400844574,
+  "mean_prompt_tokens": 1444.5140257771038,
+  "mean_completion_tokens": 126.12206216830933,
+  "mean_ttft_s": 0.11940306681875229,
+  "mean_latency_s": 2.9331510759855943,
+  "output_tokens_per_s": 675.207976651347,
+  "truncated_share": 0.009097801364670205,
+  "mean_correct": 0.7020470053070508,
+  "mean_has_final_marker": 0.9909021986353298
+}

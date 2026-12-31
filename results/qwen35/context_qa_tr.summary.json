@@ -1,0 +1,18 @@
+{
+  "model": "qwen35",
+  "task": "context_qa",
+  "lang": "tr",
+  "items": 1171,
+  "concurrency": 16,
+  "started_at": 1798674116.458882,
+  "finished_at": 1798674212.002283,
+  "wall_time_s": 95.54340100288391,
+  "mean_prompt_tokens": 993.5602049530316,
+  "mean_completion_tokens": 8.21605465414176,
+  "mean_ttft_s": 0.4399956619359715,
+  "mean_latency_s": 1.2981702617933768,
+  "output_tokens_per_s": 100.69769234726736,
+  "truncated_share": 0.0025619128949615714,
+  "mean_exact_match": 0.5567890691716482,
+  "mean_f1": 0.7452618121593417
+}

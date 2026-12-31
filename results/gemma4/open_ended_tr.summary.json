@@ -1,0 +1,16 @@
+{
+  "model": "gemma4",
+  "task": "open_ended",
+  "lang": "tr",
+  "items": 30,
+  "concurrency": 16,
+  "started_at": 1798680353.2256742,
+  "finished_at": 1798680360.3690178,
+  "wall_time_s": 7.143343687057495,
+  "mean_prompt_tokens": 299.6666666666667,
+  "mean_completion_tokens": 123,
+  "mean_ttft_s": 0.09513020930025959,
+  "mean_latency_s": 1.6466761589667536,
+  "output_tokens_per_s": 516.5648135740189,
+  "truncated_share": 0.06666666666666667
+}

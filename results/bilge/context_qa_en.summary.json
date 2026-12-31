@@ -1,0 +1,18 @@
+{
+  "model": "bilge",
+  "task": "context_qa",
+  "lang": "en",
+  "items": 1171,
+  "concurrency": 16,
+  "started_at": 1798666980.9259331,
+  "finished_at": 1798667012.3115375,
+  "wall_time_s": 31.38560438156128,
+  "mean_prompt_tokens": 686.0964987190436,
+  "mean_completion_tokens": 6.084543125533732,
+  "mean_ttft_s": 0.16836136761486276,
+  "mean_latency_s": 0.4197226428155737,
+  "output_tokens_per_s": 227.01490509406486,
+  "truncated_share": 0.0,
+  "mean_exact_match": 0.6686592655849701,
+  "mean_f1": 0.8060953057565065
+}

@@ -1,0 +1,18 @@
+{
+  "model": "bilge",
+  "task": "seq_math_gsm8k",
+  "lang": "en",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798667425.2060225,
+  "finished_at": 1798667618.4925108,
+  "wall_time_s": 193.28648829460144,
+  "mean_prompt_tokens": 1093.59,
+  "mean_completion_tokens": 93.63,
+  "mean_ttft_s": 0.08799744754993298,
+  "mean_latency_s": 1.9328442918499422,
+  "output_tokens_per_s": 48.441047703909845,
+  "truncated_share": 0.02,
+  "mean_correct": 0.53,
+  "mean_has_final_marker": 0.98
+}

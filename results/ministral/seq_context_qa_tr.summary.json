@@ -1,0 +1,18 @@
+{
+  "model": "ministral",
+  "task": "seq_context_qa",
+  "lang": "tr",
+  "items": 100,
+  "concurrency": 1,
+  "started_at": 1798695765.7154343,
+  "finished_at": 1798695779.4599788,
+  "wall_time_s": 13.744544506072998,
+  "mean_prompt_tokens": 940.29,
+  "mean_completion_tokens": 4.81,
+  "mean_ttft_s": 0.06347187066035985,
+  "mean_latency_s": 0.13742842241008474,
+  "output_tokens_per_s": 34.99570318881584,
+  "truncated_share": 0.0,
+  "mean_exact_match": 0.73,
+  "mean_f1": 0.7910555555555555
+}
