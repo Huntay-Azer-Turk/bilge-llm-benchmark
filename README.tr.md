@@ -1,5 +1,7 @@
 # bilge-llm-benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25836109.svg)](https://doi.org/10.5281/zenodo.25836109)
+
 TÜBİTAK BİLGEM'in Aralık 2026'da yayımladığı Türkçe temel model Bilge-9B-base'in, aynı büyüklükteki
 (8–9 milyar parametre) beş açık temel modelle Türkçe ve İngilizce karşılaştırması. Altı model de aynı
 GPU'da, aynı sunucu yazılımı, aynı istemler ve aynı kod çözme ayarlarıyla ölçüldü. Depoda kodun tamamı,
@@ -109,6 +111,9 @@ Kod MIT lisanslıdır (`LICENSE`). Bu çalışmanın ürettiği sonuç dosyalar�
 kararları) CC BY 4.0 ile yeniden kullanılabilir; üçüncü taraf veri setlerinden gelen metinler kendi
 lisanslarını korur (`NOTICE.md`). Model cevapları makine çıktısıdır; modelleri yayımlayan kurumların
 açıklaması değildir.
+
+Depo Zenodo'da arşivlidir: https://doi.org/10.5281/zenodo.25836109 (bütün sürümler; her zaman en son sürüme gider).
+Yayın anındaki hâli olan v1.0.0: https://doi.org/10.5281/zenodo.25836110.
 
 Atıf için `CITATION.cff` dosyasını kullanabilirsiniz. Hata bulursanız dosya adı ve madde numarasıyla
 bir issue açmanız yeterli.

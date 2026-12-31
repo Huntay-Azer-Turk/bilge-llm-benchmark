@@ -1,5 +1,7 @@
 # bilge-llm-benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25836109.svg)](https://doi.org/10.5281/zenodo.25836109)
+
 Bilge-9B-base, the Turkish base model released by TÜBİTAK BİLGEM in December 2026, measured
 against five other open base models of the same size (8–9B parameters) in Turkish and in English.
 All six run on the same GPU with the same server, prompts and decoding settings. The repository
@@ -208,6 +210,9 @@ are not statements of the organisations that published the models.
 To cite this work, use `CITATION.cff` or:
 
 > Huntay AzerTürk (2026). *Bilge-9B-base against comparable 8–9B base models: a Turkish–English evaluation.*
-> https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark
+> Zenodo. https://doi.org/10.5281/zenodo.25836109
+
+The repository is archived on Zenodo. The DOI above covers all versions and resolves to the latest one;
+v1.0.0, the state at publication, is https://doi.org/10.5281/zenodo.25836110.
 
 Corrections are welcome: open an issue with the file and the item id.
