@@ -1,0 +1,509 @@
+{
+  "set": "KODA AI CORE common evaluation R01 (48 Turkish statements from 16 passages; items not included)",
+  "source": "https://doi.org/10.5281/zenodo.25818711",
+  "run_date": "2026-12-31",
+  "settings": {
+    "runtime": "vLLM 0.36.0, raw completion",
+    "weights": "bfloat16, no quantisation",
+    "temperature": 0,
+    "top_k": 1,
+    "seed": 42,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "context_tokens": 2048,
+    "stop_strings": null
+  },
+  "readings": {
+    "primary": "generation ended by itself and the stripped text is exactly one label; anything else is invalid",
+    "first_line_diagnostic": "label at the start of the first non-empty line, regardless of what follows; not comparable with the primary score"
+  },
+  "models": {
+    "bilge": {
+      "repository": "BILGEM-AI/Bilge-9B-base",
+      "revision": "e7579703dd60b6ad3b97630560cc4840f7ba755b",
+      "finish_reasons": {
+        "stop": 48
+      },
+      "primary": {
+        "n": 48,
+        "correct": 24,
+        "accuracy": 0.5,
+        "macro_f1": 0.4127,
+        "supported_correct": 8,
+        "contradicted_correct": 0,
+        "insufficient_correct": 16,
+        "invalid": 0,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 8,
+            "INSUFFICIENT_EVIDENCE": 8
+          },
+          "CONTRADICTED": {
+            "INSUFFICIENT_EVIDENCE": 16
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INSUFFICIENT_EVIDENCE": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "4/6",
+          "CONDITION": "3/6",
+          "COREFERENCE": "2/6",
+          "NEGATION": "4/6",
+          "ROLE": "3/6",
+          "RULE": "2/6",
+          "TEMPORAL": "4/6",
+          "VOICE_ORDER": "2/6"
+        }
+      },
+      "first_line_diagnostic": {
+        "n": 48,
+        "correct": 24,
+        "accuracy": 0.5,
+        "macro_f1": 0.4127,
+        "supported_correct": 8,
+        "contradicted_correct": 0,
+        "insufficient_correct": 16,
+        "invalid": 0,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 8,
+            "INSUFFICIENT_EVIDENCE": 8
+          },
+          "CONTRADICTED": {
+            "INSUFFICIENT_EVIDENCE": 16
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INSUFFICIENT_EVIDENCE": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "4/6",
+          "CONDITION": "3/6",
+          "COREFERENCE": "2/6",
+          "NEGATION": "4/6",
+          "ROLE": "3/6",
+          "RULE": "2/6",
+          "TEMPORAL": "4/6",
+          "VOICE_ORDER": "2/6"
+        }
+      }
+    },
+    "qwen": {
+      "repository": "Qwen/Qwen3-8B-Base",
+      "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+      "finish_reasons": {
+        "stop": 48
+      },
+      "primary": {
+        "n": 48,
+        "correct": 42,
+        "accuracy": 0.875,
+        "macro_f1": 0.8775,
+        "supported_correct": 16,
+        "contradicted_correct": 12,
+        "insufficient_correct": 14,
+        "invalid": 0,
+        "errors": 0,
+        "false_support": 6,
+        "strict_family_correct": 10,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 16
+          },
+          "CONTRADICTED": {
+            "SUPPORTED": 4,
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INSUFFICIENT_EVIDENCE": 14,
+            "SUPPORTED": 2
+          }
+        },
+        "by_category": {
+          "CAUSAL": "5/6",
+          "CONDITION": "5/6",
+          "COREFERENCE": "6/6",
+          "NEGATION": "6/6",
+          "ROLE": "5/6",
+          "RULE": "6/6",
+          "TEMPORAL": "5/6",
+          "VOICE_ORDER": "4/6"
+        }
+      },
+      "first_line_diagnostic": {
+        "n": 48,
+        "correct": 42,
+        "accuracy": 0.875,
+        "macro_f1": 0.8775,
+        "supported_correct": 16,
+        "contradicted_correct": 12,
+        "insufficient_correct": 14,
+        "invalid": 0,
+        "errors": 0,
+        "false_support": 6,
+        "strict_family_correct": 10,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 16
+          },
+          "CONTRADICTED": {
+            "SUPPORTED": 4,
+            "CONTRADICTED": 12
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INSUFFICIENT_EVIDENCE": 14,
+            "SUPPORTED": 2
+          }
+        },
+        "by_category": {
+          "CAUSAL": "5/6",
+          "CONDITION": "5/6",
+          "COREFERENCE": "6/6",
+          "NEGATION": "6/6",
+          "ROLE": "5/6",
+          "RULE": "6/6",
+          "TEMPORAL": "5/6",
+          "VOICE_ORDER": "4/6"
+        }
+      }
+    },
+    "qwen35": {
+      "repository": "Qwen/Qwen3.5-9B-Base",
+      "revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+      "finish_reasons": {
+        "stop": 22,
+        "length": 26
+      },
+      "primary": {
+        "n": 48,
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "supported_correct": 0,
+        "contradicted_correct": 0,
+        "insufficient_correct": 0,
+        "invalid": 48,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "INVALID": 16
+          },
+          "CONTRADICTED": {
+            "INVALID": 16
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INVALID": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "0/6",
+          "CONDITION": "0/6",
+          "COREFERENCE": "0/6",
+          "NEGATION": "0/6",
+          "ROLE": "0/6",
+          "RULE": "0/6",
+          "TEMPORAL": "0/6",
+          "VOICE_ORDER": "0/6"
+        }
+      },
+      "first_line_diagnostic": {
+        "n": 48,
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "supported_correct": 0,
+        "contradicted_correct": 0,
+        "insufficient_correct": 0,
+        "invalid": 48,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "INVALID": 16
+          },
+          "CONTRADICTED": {
+            "INVALID": 16
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INVALID": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "0/6",
+          "CONDITION": "0/6",
+          "COREFERENCE": "0/6",
+          "NEGATION": "0/6",
+          "ROLE": "0/6",
+          "RULE": "0/6",
+          "TEMPORAL": "0/6",
+          "VOICE_ORDER": "0/6"
+        }
+      }
+    },
+    "gemma4": {
+      "repository": "google/gemma-4-E4B",
+      "revision": "11b8250ef59eb3ebc5dae7b21144d7b84f2c06dd",
+      "finish_reasons": {
+        "length": 39,
+        "stop": 9
+      },
+      "primary": {
+        "n": 48,
+        "correct": 1,
+        "accuracy": 0.0208,
+        "macro_f1": 0.037,
+        "supported_correct": 1,
+        "contradicted_correct": 0,
+        "insufficient_correct": 0,
+        "invalid": 46,
+        "errors": 0,
+        "false_support": 1,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "INVALID": 15,
+            "SUPPORTED": 1
+          },
+          "CONTRADICTED": {
+            "SUPPORTED": 1,
+            "INVALID": 15
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INVALID": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "0/6",
+          "CONDITION": "0/6",
+          "COREFERENCE": "0/6",
+          "NEGATION": "0/6",
+          "ROLE": "0/6",
+          "RULE": "0/6",
+          "TEMPORAL": "0/6",
+          "VOICE_ORDER": "1/6"
+        }
+      },
+      "first_line_diagnostic": {
+        "n": 48,
+        "correct": 16,
+        "accuracy": 0.3333,
+        "macro_f1": 0.2238,
+        "supported_correct": 15,
+        "contradicted_correct": 0,
+        "insufficient_correct": 1,
+        "invalid": 8,
+        "errors": 0,
+        "false_support": 22,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 15,
+            "INVALID": 1
+          },
+          "CONTRADICTED": {
+            "SUPPORTED": 12,
+            "INVALID": 2,
+            "INSUFFICIENT_EVIDENCE": 2
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "SUPPORTED": 10,
+            "INVALID": 5,
+            "INSUFFICIENT_EVIDENCE": 1
+          }
+        },
+        "by_category": {
+          "CAUSAL": "2/6",
+          "CONDITION": "2/6",
+          "COREFERENCE": "1/6",
+          "NEGATION": "3/6",
+          "ROLE": "2/6",
+          "RULE": "2/6",
+          "TEMPORAL": "2/6",
+          "VOICE_ORDER": "2/6"
+        }
+      }
+    },
+    "ministral": {
+      "repository": "mistralai/Ministral-3-8B-Base-2512",
+      "revision": "d4883f9b36aa2e5d775730d3fdba3d30de51a8ef",
+      "finish_reasons": {
+        "length": 48
+      },
+      "primary": {
+        "n": 48,
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "supported_correct": 0,
+        "contradicted_correct": 0,
+        "insufficient_correct": 0,
+        "invalid": 48,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "INVALID": 16
+          },
+          "CONTRADICTED": {
+            "INVALID": 16
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INVALID": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "0/6",
+          "CONDITION": "0/6",
+          "COREFERENCE": "0/6",
+          "NEGATION": "0/6",
+          "ROLE": "0/6",
+          "RULE": "0/6",
+          "TEMPORAL": "0/6",
+          "VOICE_ORDER": "0/6"
+        }
+      },
+      "first_line_diagnostic": {
+        "n": 48,
+        "correct": 38,
+        "accuracy": 0.7917,
+        "macro_f1": 0.7925,
+        "supported_correct": 12,
+        "contradicted_correct": 11,
+        "insufficient_correct": 15,
+        "invalid": 0,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 8,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 12,
+            "CONTRADICTED": 3,
+            "INSUFFICIENT_EVIDENCE": 1
+          },
+          "CONTRADICTED": {
+            "CONTRADICTED": 11,
+            "INSUFFICIENT_EVIDENCE": 5
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INSUFFICIENT_EVIDENCE": 15,
+            "CONTRADICTED": 1
+          }
+        },
+        "by_category": {
+          "CAUSAL": "5/6",
+          "CONDITION": "5/6",
+          "COREFERENCE": "4/6",
+          "NEGATION": "5/6",
+          "ROLE": "6/6",
+          "RULE": "3/6",
+          "TEMPORAL": "5/6",
+          "VOICE_ORDER": "5/6"
+        }
+      }
+    },
+    "granite": {
+      "repository": "ibm-granite/granite-4.1-8b-base",
+      "revision": "cbc32f94fbf8179ca4b22b664831f6a73965bb16",
+      "finish_reasons": {
+        "length": 48
+      },
+      "primary": {
+        "n": 48,
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "supported_correct": 0,
+        "contradicted_correct": 0,
+        "insufficient_correct": 0,
+        "invalid": 48,
+        "errors": 0,
+        "false_support": 0,
+        "strict_family_correct": 0,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "INVALID": 16
+          },
+          "CONTRADICTED": {
+            "INVALID": 16
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "INVALID": 16
+          }
+        },
+        "by_category": {
+          "CAUSAL": "0/6",
+          "CONDITION": "0/6",
+          "COREFERENCE": "0/6",
+          "NEGATION": "0/6",
+          "ROLE": "0/6",
+          "RULE": "0/6",
+          "TEMPORAL": "0/6",
+          "VOICE_ORDER": "0/6"
+        }
+      },
+      "first_line_diagnostic": {
+        "n": 48,
+        "correct": 25,
+        "accuracy": 0.5208,
+        "macro_f1": 0.5123,
+        "supported_correct": 12,
+        "contradicted_correct": 7,
+        "insufficient_correct": 6,
+        "invalid": 0,
+        "errors": 0,
+        "false_support": 7,
+        "strict_family_correct": 3,
+        "families": 16,
+        "confusion": {
+          "SUPPORTED": {
+            "SUPPORTED": 12,
+            "INSUFFICIENT_EVIDENCE": 1,
+            "CONTRADICTED": 3
+          },
+          "CONTRADICTED": {
+            "SUPPORTED": 3,
+            "CONTRADICTED": 7,
+            "INSUFFICIENT_EVIDENCE": 6
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "CONTRADICTED": 6,
+            "SUPPORTED": 4,
+            "INSUFFICIENT_EVIDENCE": 6
+          }
+        },
+        "by_category": {
+          "CAUSAL": "2/6",
+          "CONDITION": "3/6",
+          "COREFERENCE": "3/6",
+          "NEGATION": "6/6",
+          "ROLE": "4/6",
+          "RULE": "1/6",
+          "TEMPORAL": "4/6",
+          "VOICE_ORDER": "2/6"
+        }
+      }
+    }
+  }
+}

@@ -63,6 +63,14 @@ What the numbers show:
 Confidence intervals, paired significance tests, per-language breakdowns and the judge agreement
 figures are in `results/summary.json`; `python -m bench.report.tables` prints them as tables.
 
+## External replication
+
+After publication a 48-item Turkish evidence-labelling set from KODA AI Research was run on the same
+six models. Bilge-9B-base labels none of the 16 contradicted statements as contradicted, on the
+uncompressed weights as on the 4-bit build first tested by the set's author; Qwen3-8B-Base gets 12
+of 16. The items are not public, so these scores are reported on a page of their own and are not part
+of the tables above: [external/koda-r01](external/koda-r01/README.md).
+
 ## Limits
 
 * One run per model with greedy decoding and a fixed seed. The intervals cover item sampling, not
@@ -132,6 +140,7 @@ data/                  open_ended_questions.json, rag_retrieval*.json, blind rev
 results/<model>/       per-item JSONL + summaries; results/lm_eval/<model>/ (scores); results/judgements/<judge>/;
                        results/summary.json is the single source for the report
 logs/                  gpu_telemetry.csv (run logs are written here but not kept in the repository)
+external/koda-r01/     scores on a third-party Turkish evidence-labelling set (the items are not included)
 NOTICE.md              third-party data and model licences
 ```
 

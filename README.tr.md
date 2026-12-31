@@ -65,6 +65,14 @@ Sayıların söylediği:
 Güven aralıkları, eşli anlamlılık testleri ve hakemler arası uyum `results/summary.json` dosyasındadır;
 `python -m bench.report.tables` bunları tablo olarak basar.
 
+## Dış tekrar
+
+Yayından sonra KODA AI Research'ün 48 maddelik Türkçe kanıt etiketleme seti aynı altı modelde
+koşturuldu. Bilge-9B-base, metinle çelişen 16 önermenin hiçbirine "çelişiyor" demiyor; bu, set
+sahibinin ilk denediği 4 bitlik sürümde olduğu gibi sıkıştırılmamış ağırlıklarda da böyle.
+Qwen3-8B-Base 16'da 12 yapıyor. Maddeler herkese açık olmadığı için bu puanlar yukarıdaki tablolara
+girmiyor, ayrı bir sayfada duruyor: [external/koda-r01](external/koda-r01/README.tr.md).
+
 ## Sınırlar
 
 * Her model açgözlü kod çözme ve sabit tohumla bir kez koşturuldu. Güven aralıkları madde örneklemesini
