@@ -5,7 +5,12 @@ TÜBİTAK BİLGEM'in Aralık 2026'da yayımladığı Türkçe temel model Bilge-
 GPU'da, aynı sunucu yazılımı, aynı istemler ve aynı kod çözme ayarlarıyla ölçüldü. Depoda kodun tamamı,
 modellerin verdiği bütün cevaplar, hakem kararları ve puanlar var.
 
-Kod, dosya adları ve ayrıntılı açıklamalar İngilizcedir: [README.md](README.md)
+Karşılaştırma temel modelle temel model arasındadır: altısından hiçbiri sohbet sürümü ya da ince ayarlı
+sürüm değildir.
+
+Grafikli tam yazı: [Türkçe](https://huntayazerturk.com/tr/guides/bilge-9b-base-benchmark-2026) ·
+[İngilizce](https://huntayazerturk.com/guides/bilge-9b-base-benchmark-2026). Kod, dosya adları ve ayrıntılı
+açıklamalar İngilizcedir: [README.md](README.md)
 
 ## Ne ölçüldü
 
@@ -34,7 +39,7 @@ soruldu. Sonuçlar bu modellerin sohbet veya talimat için ince ayarlanmış sü
 | Matematik, GSM8K doğruluk % (TR / EN) | 56,4 / 48,4 | 74,4 / 84,8 | 75,4 / 87,5 | 48,1 / 54,0 | 70,2 / 78,8 | 58,1 / 75,5 |
 | Bağlamdan cevap, F1 (TR / EN) | 69,3 / 80,6 | 73,7 / 83,7 | 74,5 / 80,2 | 68,0 / 83,3 | 71,5 / 83,6 | 68,1 / 86,7 |
 | Türkçe belgelerde RAG, F1 (TR / EN soru) | 57,3 / 46,3 | 62,4 / 52,0 | 65,0 / 64,0 | 58,4 / 58,9 | 59,9 / 59,1 | 56,2 / 51,3 |
-| 32 eşzamanlı istekte hız, token/sn | 1.352 | 1.463 | 995 | 2.163 | 1.442 | 1.320 |
+| 32 eş zamanlı istekte hız, token/sn | 1.352 | 1.463 | 995 | 2.163 | 1.442 | 1.320 |
 | Aynı hız, Türkçe kelime/sn | 924 | 569 | 435 | 999 | 618 | 447 |
 
 Sayıların söylediği:
@@ -66,6 +71,9 @@ Güven aralıkları, eşli anlamlılık testleri ve hakemler arası uyum `result
   kapsar; istem veya tohum değişkenliğini kapsamaz. Sunucu istekleri toplu işlediği için açgözlü kod çözme
   birebir tekrarlanabilir değildir: Ministral'in 5 örnekli GSM8K ölçümü aynı ayarlarla tekrarlandığında
   sonuç 0,5–0,6 puan oynadı.
+* Altı model de açgözlü kod çözmeyle, kendi varsayılan örnekleme ayarları kapatılarak çalıştırıldı.
+  Bilge'nin varsayılanlarında tekrar cezası (1,1) vardır; bir model, yayıncısının önerdiği ayarlarla daha
+  iyi sonuç verebilir.
 * XQuAD, ARC, PIQA, HellaSwag ve GSM8K'nın Türkçeleri İngilizceden çeviridir.
 * Açık uçlu set 30 sorudur, sorular yapay zekâ yardımıyla hazırlanmıştır ve cevapları, hangi modelin
   yazdığını görmeyen bir hakem model (Claude Opus 5.5) puanlamıştır. İkinci bir kör okuma ve iki model

@@ -5,7 +5,10 @@ against five other open base models of the same size (8–9B parameters) in Turk
 All six run on the same GPU with the same server, prompts and decoding settings. The repository
 holds the code, every model answer, the judge verdicts and the scores.
 
-Türkçe özet: [README.tr.md](README.tr.md)
+Base model against base model: none of the six is a chat or fine-tuned version.
+
+Full write-up with charts: [Turkish](https://huntayazerturk.com/tr/guides/bilge-9b-base-benchmark-2026) ·
+[English](https://huntayazerturk.com/guides/bilge-9b-base-benchmark-2026). Türkçe özet: [README.tr.md](README.tr.md)
 
 ## What was measured
 
@@ -65,6 +68,9 @@ figures are in `results/summary.json`; `python -m bench.report.tables` prints th
 * One run per model with greedy decoding and a fixed seed. The intervals cover item sampling, not
   prompt or seed variation. Greedy decoding is not bit-reproducible under concurrent batching:
   Ministral's 5-shot GSM8K run was repeated with the same settings and moved by 0.5–0.6 points.
+* All six models were decoded greedily with their own default sampling settings switched off
+  (`--generation-config vllm`). Bilge's defaults include a repetition penalty of 1.1; a model may do
+  better with the settings its publisher recommends.
 * The Turkish versions of XQuAD, ARC, PIQA, HellaSwag and GSM8K are translations from English.
 * The open-ended set has 30 questions, drafted with AI assistance, and is scored by a model judge
   (Claude Opus 5.5) that does not see which model wrote an answer. A second blind reading and a
