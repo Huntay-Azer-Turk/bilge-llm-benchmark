@@ -69,9 +69,10 @@ figures are in `results/summary.json`; `python -m bench.report.tables` prints th
 * The open-ended set has 30 questions, drafted with AI assistance, and is scored by a model judge
   (Claude Opus 5.5) that does not see which model wrote an answer. A second blind reading and a
   second judge on two of the models agree with it (r = 0.91); no human rating was done.
-* Our zero-shot ARC-Challenge-TR scores are about ten points below the values on BİLGEM's model card
-  for both Bilge and Qwen3, while PIQA-TR and HellaSwag-TR match. BİLGEM has not published its
-  evaluation settings.
+* Our zero-shot ARC-Challenge-TR scores are about ten points below the values on BİLGEM's model card.
+  The difference is the evaluation setting: with 25 in-context examples and length-normalised accuracy
+  we get 52.9 for Qwen3 (model card: 52.9) and 54.9 for Bilge (model card: 54.4). The main tables keep
+  the zero-shot setting, which is the same for all six models.
 * Speed figures hold for one GPU, vLLM 0.36.0 and BF16 weights. Energy is GPU power only.
 * Code generation, long context, multi-turn dialogue, tool use and safety behaviour were not tested.
 
@@ -170,6 +171,8 @@ Run one GPU job at a time. Do not edit a shell script while it is running; repla
 * As a cross-check, Qwen3 was also scored through the vLLM server (`scripts/run_lm_eval_via_server.sh`):
   ARC-Challenge-TR 42.6 vs 42.2 and XCOPA-TR 65.0 vs 65.2 (`results/lm_eval_validation/`).
 
+* BİLGEM's published ARC-Challenge-TR values are reproduced with `scripts/run_arc_fewshot_check.sh`
+  (25-shot, `acc_norm`): Qwen3 52.9, Bilge 54.9 (`results/lm_eval_validation/arc_25shot/`).
 * GSM8K (5-shot, generated through the vLLM server) is reported with the harness's `strict-match` filter;
   the `flexible-extract` values are in the result files and differ by at most 0.3 points.
 * Multiple-choice tasks are zero-shot and scored by the log-likelihood of each option; the reported

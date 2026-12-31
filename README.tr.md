@@ -70,9 +70,10 @@ Güven aralıkları, eşli anlamlılık testleri ve hakemler arası uyum `result
 * Açık uçlu set 30 sorudur, sorular yapay zekâ yardımıyla hazırlanmıştır ve cevapları, hangi modelin
   yazdığını görmeyen bir hakem model (Claude Opus 5.5) puanlamıştır. İkinci bir kör okuma ve iki model
   üzerindeki ikinci hakem bununla uyumludur (r = 0,91); insan değerlendirmesi yapılmadı.
-* Örneksiz ARC-Challenge-TR puanlarımız, hem Bilge hem Qwen3 için BİLGEM'in model kartındaki değerlerin
-  yaklaşık on puan altındadır; PIQA-TR ve HellaSwag-TR ise uyumludur. BİLGEM değerlendirme ayarlarını
-  yayımlamadı.
+* Örneksiz ARC-Challenge-TR puanlarımız BİLGEM'in model kartındaki değerlerin yaklaşık on puan altındadır.
+  Fark değerlendirme ayarından geliyor: 25 örnekle ve uzunluğa göre normalize edilmiş doğrulukla Qwen3 için
+  52,9 (model kartında 52,9), Bilge için 54,9 (model kartında 54,4) elde ediyoruz. Ana tablolarda altı model
+  için de aynı olan örneksiz ayar korunmuştur.
 * Hız değerleri tek GPU, vLLM 0.36.0 ve BF16 ağırlıklar için geçerlidir. Enerji yalnızca GPU gücüdür.
 * Kod üretimi, uzun bağlam, çok turlu diyalog, araç kullanımı ve güvenlik davranışı ölçülmedi.
 
