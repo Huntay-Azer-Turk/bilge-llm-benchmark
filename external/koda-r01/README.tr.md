@@ -149,7 +149,7 @@ nedeni de belirlenmiş değil.
 
 Set ve protokol Murat Güney Larranaga'nın çalışmasıdır (KODA AI CORE / KODA AI Research,
 ORCID [0009-0008-1776-8581](https://orcid.org/0009-0008-1776-8581)). Teknik raporu:
-*Bilge-9B Ecosystem — Comparative Semantic Reliability Evaluation*,
+*KODA AI CORE — Semantic Reliability in the Bilge-9B Ecosystem: A Comparative Technical Evaluation (R02)*,
 https://doi.org/10.5281/zenodo.25818711.
 
 Seti bağımsız değerlendirme için paylaştı. Bu sayfadaki toplu sonuçlar onun izniyle yayımlanıyor

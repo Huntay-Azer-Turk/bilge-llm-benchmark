@@ -156,7 +156,7 @@ quantisation, and the cause of the missing label has not been established.
 
 The set and the protocol are the work of Murat Güney Larranaga (KODA AI CORE / KODA AI Research,
 ORCID [0009-0008-1776-8581](https://orcid.org/0009-0008-1776-8581)). His technical report:
-*Bilge-9B Ecosystem — Comparative Semantic Reliability Evaluation*,
+*KODA AI CORE — Semantic Reliability in the Bilge-9B Ecosystem: A Comparative Technical Evaluation (R02)*,
 https://doi.org/10.5281/zenodo.25818711.
 
 He shared the set for independent evaluation. The aggregated results on this page are published
